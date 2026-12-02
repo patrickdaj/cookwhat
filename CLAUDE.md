@@ -220,6 +220,19 @@ enough is the standard. A separate photo tracker reads them through
 - **Cross-check** against published nutrition in `data/recipes/`, or on the
   recipe page. When calories differ by more than 20%, say why in
   `assumptions`.
+- **Sync the tracker after every menu change (2026-12-02).** The photo
+  tracker is the **Plate Tally** artifact (https://claude.ai/artifact/FX7uLTevPnXq3jd1RuM5xe).
+  It can't read this repo: it reads its own database, collection `menus`, one
+  document per week with id = the week's Sunday. Whenever a menu file changes
+  (new week, swap, added lunch, edited estimate), run
+  `node bin/cookwhat.js nutrition <week> --tracker --out <file>` and write that
+  file to Plate Tally with ArtifactData `set` on `menus/<weekOf>` (read the doc
+  first and pin `if_version`; create it if it's missing). Do it in the same
+  turn as the commit, and say so. Skipping this is why the tracker "couldn't
+  find" Friday's steak and the Wednesday tagine.
+- **Log his lunches too.** Freezer portions and leftover lunches go on the
+  menu as `slot: "lunch"`, `role: "side"` entries with their own nutrition
+  block (servings 1), so the tracker can offer them on that day.
 - **Sodium rules:**
   - Count all added salt. In this household "to taste" is **zero** for his plate
     (Jami salts at the table), so record "no added salt" in `assumptions`.

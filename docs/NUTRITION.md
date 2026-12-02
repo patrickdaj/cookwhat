@@ -131,11 +131,17 @@ and target checks, and `plan check` lists it as skipped.
 - `cookwhat nutrition <week>` prints each meal's per-serving numbers and the
   per-day totals.
 - `cookwhat nutrition <week> --json` prints the same data for other tools.
+- `cookwhat nutrition <week> --tracker [--out FILE]` prints the week as the
+  Plate Tally tracker stores it (see below).
 
 ## Tracker contract
 
-The photo tracker is a separate project. It reads menu files (or `nutrition
---json`) and never writes to this repo.
+The photo tracker is the Plate Tally artifact. It can't read this repo: it
+reads a copy of each week's menu from its own database (collection `menus`,
+document id = the week's Sunday) and never writes to this repo. After every
+menu change, Claude runs `cookwhat nutrition <week> --tracker --out FILE` and
+writes that file to `menus/<weekOf>` in Plate Tally's database. A week that
+isn't synced shows nothing planned in the tracker.
 
 | It reads | Used for |
 | --- | --- |

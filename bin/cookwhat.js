@@ -41,6 +41,7 @@ import {
   PER_SERVING_KEYS,
   validateNutrition,
   checkNutrition,
+  trackerMenu,
 } from "../src/nutrition.js";
 
 const argv = process.argv.slice(2);
@@ -313,10 +314,26 @@ function assertValidNutrition(meals) {
 
 function cmdNutrition() {
   const cfg = loadConfig();
-  const { values, positionals } = flags({ json: { type: "boolean" }, week: { type: "string" } });
+  const { values, positionals } = flags({
+    json: { type: "boolean" },
+    tracker: { type: "boolean" },
+    out: { type: "string" },
+    week: { type: "string" },
+  });
   const week = weekOf(values.week || positionals[0]);
   const menu = loadMenu(week);
   if (!menu) die(`No menu for week ${week}.`);
+
+  if (values.tracker) {
+    const doc = trackerMenu(menu);
+    const text = JSON.stringify(doc, null, 2) + "\n";
+    if (values.out) {
+      fs.writeFileSync(values.out, text);
+      console.log(`Wrote the Plate Tally menu for week ${week} (${doc.meals.length} meals) to ${values.out}`);
+    } else process.stdout.write(text);
+    return;
+  }
+
   const n = checkNutrition(menu, cfg);
 
   if (values.json) {
@@ -829,6 +846,8 @@ ${c.bold("Recipes")}
 
 ${c.bold("Nutrition")}
   cookwhat nutrition [week] [--json]  Per-serving estimates and per-day totals
+  cookwhat nutrition [week] --tracker [--out FILE]
+                                      The week's menu as the Plate Tally tracker stores it
     --json    Machine-readable output (for the photo tracker)
 
 ${c.bold("Shopping")}

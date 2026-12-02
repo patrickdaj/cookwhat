@@ -262,5 +262,27 @@ test("plan import accepts valid blocks and nutrition --json returns the tracker 
   assert.doesNotMatch(check.stdout, /nutrition estimate/);
 });
 
+test("nutrition --tracker writes the Plate Tally menu document, lunches included", () => {
+  const f = writePlan("tracker.json", [
+    { id: "dinner-dish", day: "Wed", title: "Dinner", protein: "turkey", servings: 4, ingredients: [{ item: "ground turkey", qty: 1, unit: "lb" }], nutrition: block() },
+    { id: "lunch-dish", day: "Wed", slot: "lunch", role: "side", title: "Freezer lunch", servings: 1, nutrition: block({ servings: 1 }) },
+  ]);
+  const imp = cli("plan", "import", "--week", "2026-12-02", "--file", f);
+  assert.equal(imp.status, 0, imp.stdout + imp.stderr);
+  const out = path.join(tmp, "tracker-out.json");
+  const r = cli("nutrition", "2026-12-02", "--tracker", "--out", out);
+  assert.equal(r.status, 0, r.stderr);
+  const doc = JSON.parse(fs.readFileSync(out, "utf8"));
+  assert.equal(doc.weekOf, "2026-11-29");
+  assert.equal(doc.nutritionSchemaVersion, 1);
+  const lunch = doc.meals.find((m) => m.id === "lunch-dish");
+  assert.equal(lunch.day, "Wed");
+  assert.equal(lunch.slot, "lunch");
+  assert.ok(lunch.nutrition.perServing.calories > 0);
+  assert.ok(lunch.nutrition.servingDescription && lunch.nutrition.sodiumConfidence);
+  assert.equal(lunch.nutrition.assumptions, undefined);
+  assert.deepEqual(doc.meals.find((m) => m.id === "dinner-dish").ingredients, [{ item: "ground turkey", qty: 1, unit: "lb" }]);
+});
+
 console.log(`\n\x1b[32m${passed} nutrition tests passed\x1b[0m`);
 fs.rmSync(tmp, { recursive: true, force: true });

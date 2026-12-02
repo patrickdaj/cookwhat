@@ -240,3 +240,43 @@ export function checkNutrition(menu, cfg) {
 function fmt(n) {
   return Math.round(n).toLocaleString("en-US");
 }
+
+// The menu document the Plate Tally tracker keeps in its own database
+// (collection "menus", one document per week, id = weekOf). The tracker can't
+// read this repo, so this copy is written there after every menu change. It
+// keeps what the tracker uses: which meals are planned on which day, their
+// ingredients (for estimating a dish with no block) and the nutrition block.
+export function trackerMenu(menu) {
+  const pick = (n) => {
+    if (!isObj(n) || !isObj(n.perServing)) return null;
+    const out = { perServing: {} };
+    for (const k of PER_SERVING_KEYS) if (isNum(n.perServing[k])) out.perServing[k] = n.perServing[k];
+    for (const k of ["servingDescription", "confidence", "sodiumConfidence"]) if (n[k] != null) out[k] = n[k];
+    return out;
+  };
+  return {
+    weekOf: menu.weekOf,
+    nutritionSchemaVersion: menu.nutritionSchemaVersion ?? NUTRITION_SCHEMA_VERSION,
+    meals: (menu.meals || []).map((m) => {
+      const out = {
+        id: m.id,
+        day: m.day,
+        slot: m.slot || "dinner",
+        role: m.role || "main",
+        title: m.title,
+        servings: m.servings,
+        tags: m.tags || [],
+        ingredients: (m.ingredients || []).map((i) => {
+          const r = { item: i.item };
+          if (i.qty != null) r.qty = i.qty;
+          if (i.unit) r.unit = i.unit;
+          if (i.note) r.note = i.note;
+          return r;
+        }),
+      };
+      const n = pick(m.nutrition);
+      if (n) out.nutrition = n;
+      return out;
+    }),
+  };
+}
