@@ -1520,6 +1520,248 @@
         ],
         "estimatedAt": "2026-11-28"
       }
+    },
+    {
+      "id": "daube-lunch-mon",
+      "day": "Mon",
+      "slot": "lunch",
+      "role": "side",
+      "title": "Daube Provençale with garlic smashed baby reds (freezer lunch)",
+      "source": "Freezer: The Complete Mediterranean Cookbook (ATK) daube, cooked 2026-11-15",
+      "sourceUrl": "",
+      "cuisine": "mediterranean",
+      "protein": "beef",
+      "tags": [
+        "freezer",
+        "leftover",
+        "just-him"
+      ],
+      "activeTimeMin": 3,
+      "totalTimeMin": 5,
+      "servings": 1,
+      "ingredients": [],
+      "notes": "Freezer portion, thawed Saturday. Reheat covered with a splash of water.",
+      "nutrition": {
+        "perServing": {
+          "calories": 550,
+          "proteinG": 30,
+          "carbsG": 35,
+          "fatG": 26,
+          "saturatedFatG": 7,
+          "fiberG": 5,
+          "sodiumMg": 500,
+          "potassiumMg": 1200
+        },
+        "servings": 1,
+        "servingDescription": "1 freezer container: about 1 1/2 cups beef, carrots and sauce with about 3/4 cup smashed potatoes",
+        "method": "estimated",
+        "confidence": "low",
+        "sodiumConfidence": "low",
+        "sodiumDrivers": [
+          "salt used in the 11/15 daube (unknown)",
+          "green olives",
+          "smashed potatoes"
+        ],
+        "assumptions": [
+          "1/8 of the 11/15 batch: about 4 oz trimmed chuck with carrots, tomatoes and olives",
+          "Salt in the original cook not recorded",
+          "About 3/4 cup garlic smashed baby reds with olive oil"
+        ],
+        "estimatedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "spanish-chicken-lunch-tue",
+      "day": "Tue",
+      "slot": "lunch",
+      "role": "side",
+      "title": "Spanish Paprika Chicken (freezer lunch)",
+      "source": "Freezer: The Mediterranean Dish Spanish paprika chicken, cooked 2026-11-14",
+      "sourceUrl": "",
+      "cuisine": "mediterranean",
+      "protein": "chicken",
+      "tags": [
+        "freezer",
+        "leftover",
+        "just-him"
+      ],
+      "activeTimeMin": 3,
+      "totalTimeMin": 5,
+      "servings": 1,
+      "ingredients": [],
+      "notes": "Freezer portion, thawed Saturday. Reheat covered; brighten with sherry vinegar or lemon.",
+      "nutrition": {
+        "perServing": {
+          "calories": 370,
+          "proteinG": 46,
+          "carbsG": 12,
+          "fatG": 14,
+          "saturatedFatG": 3,
+          "fiberG": 3,
+          "sodiumMg": 220,
+          "potassiumMg": 860
+        },
+        "servings": 1,
+        "servingDescription": "1 large boneless thigh (about 5 1/2 oz cooked) with about 3/4 cup roasted tomatoes, onions and peppers",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "chicken thighs",
+          "bell peppers",
+          "tomatoes"
+        ],
+        "assumptions": [
+          "no added salt (the recipe's 1 tsp kosher salt was skipped, per Patrick)",
+          "plain smoked paprika with no salt; unenhanced chicken (no broth or salt solution)",
+          "3 lb boneless skinless thighs over 6 servings, about 8 oz raw each",
+          "cross-check: The Mediterranean Dish publishes 404 kcal and 120 mg sodium for bone-in, skin-on leg quarters over 4 servings; calories are lower here (skinless thighs), and sodium is higher because each portion has more chicken",
+          "One of the 6 portions from the 11/14 batch, frozen"
+        ],
+        "estimatedAt": "2026-11-21"
+      }
+    },
+    {
+      "id": "chicken-tagine-lunch-wed",
+      "day": "Wed",
+      "slot": "lunch",
+      "role": "side",
+      "title": "Chicken Tagine with Chickpeas and Apricots (freezer lunch)",
+      "source": "Freezer: The Complete Mediterranean Cookbook (ATK) p.303, cooked 2026-11-17",
+      "sourceUrl": "",
+      "cuisine": "mediterranean",
+      "protein": "chicken",
+      "tags": [
+        "freezer",
+        "leftover",
+        "just-him"
+      ],
+      "activeTimeMin": 3,
+      "totalTimeMin": 5,
+      "servings": 1,
+      "ingredients": [],
+      "notes": "Freezer portion, thawed Saturday; today is its last good day. Reheat covered with a splash of water.",
+      "nutrition": {
+        "perServing": {
+          "calories": 460,
+          "proteinG": 33,
+          "carbsG": 31,
+          "fatG": 21,
+          "saturatedFatG": 5,
+          "fiberG": 6,
+          "sodiumMg": 420,
+          "potassiumMg": 960
+        },
+        "servings": 1,
+        "servingDescription": "1 freezer container: about 2 pieces of chicken (thigh or drumstick) with about 1 cup carrots, chickpeas, apricots and sauce",
+        "method": "estimated",
+        "confidence": "low",
+        "sodiumConfidence": "low",
+        "sodiumDrivers": [
+          "salt used in the 11/17 tagine (unknown)",
+          "chicken",
+          "canned chickpeas (regular, rinsed)"
+        ],
+        "assumptions": [
+          "1/6 of the 11/17 batch: 3 lb bone-in thighs and drumsticks, about 4 oz cooked meat with some skin",
+          "Low-sodium broth; regular chickpeas, rinsed",
+          "Cooked before the lower-sodium rules: assumed about 1 tsp Diamond Crystal kosher in the pot",
+          "No published nutrition for the book recipe"
+        ],
+        "estimatedAt": "2026-12-02"
+      }
+    },
+    {
+      "id": "meatballs-rice-lunch-thu",
+      "day": "Thu",
+      "slot": "lunch",
+      "role": "side",
+      "title": "Turkey meatballs + Greek lemon rice (Wednesday leftovers)",
+      "source": "Leftovers: Wednesday's turkey meatballs and Greek lemon rice (The Mediterranean Dish)",
+      "sourceUrl": "",
+      "cuisine": "mediterranean",
+      "protein": "turkey",
+      "tags": [
+        "leftover",
+        "just-him"
+      ],
+      "activeTimeMin": 3,
+      "totalTimeMin": 5,
+      "servings": 1,
+      "ingredients": [],
+      "notes": "Fridge leftovers from Wednesday dinner. Reheat covered with a splash of water; lemon over the top.",
+      "nutrition": {
+        "perServing": {
+          "calories": 530,
+          "proteinG": 28,
+          "carbsG": 52,
+          "fatG": 21,
+          "saturatedFatG": 5,
+          "fiberG": 2,
+          "sodiumMg": 180,
+          "potassiumMg": 530
+        },
+        "servings": 1,
+        "servingDescription": "4 to 5 meatballs with about 3/4 cup lemon rice",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "ground turkey",
+          "whole-wheat bread",
+          "low-sodium broth"
+        ],
+        "assumptions": [
+          "Same per-serving numbers as Wednesday's meatballs (270 kcal) and lemon rice (260 kcal) entries"
+        ],
+        "estimatedAt": "2026-12-02"
+      }
+    },
+    {
+      "id": "meatballs-lunch-fri",
+      "day": "Fri",
+      "slot": "lunch",
+      "role": "side",
+      "title": "Turkey meatballs (Wednesday leftovers)",
+      "source": "Leftovers: Wednesday's turkey meatballs (The Mediterranean Dish)",
+      "sourceUrl": "",
+      "cuisine": "mediterranean",
+      "protein": "turkey",
+      "tags": [
+        "leftover",
+        "just-him"
+      ],
+      "activeTimeMin": 3,
+      "totalTimeMin": 5,
+      "servings": 1,
+      "ingredients": [],
+      "notes": "Fridge leftovers from Wednesday dinner. Add fruit or a piece of whole-wheat toast if you want a carb.",
+      "nutrition": {
+        "perServing": {
+          "calories": 270,
+          "proteinG": 23,
+          "carbsG": 6,
+          "fatG": 16,
+          "saturatedFatG": 4,
+          "fiberG": 1,
+          "sodiumMg": 140,
+          "potassiumMg": 430
+        },
+        "servings": 1,
+        "servingDescription": "4 to 5 golf-ball meatballs",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "ground turkey",
+          "whole-wheat bread",
+          "egg"
+        ],
+        "assumptions": [
+          "Same per-serving numbers as Wednesday's meatballs entry"
+        ],
+        "estimatedAt": "2026-12-02"
+      }
     }
   ],
   "setAt": "2026-11-28T14:29:05.353Z"
