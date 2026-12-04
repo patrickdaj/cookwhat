@@ -1,6 +1,6 @@
 {
   "weekOf": "2026-11-29",
-  "generatedAt": "2026-11-28T19:11:12.525Z",
+  "generatedAt": "2026-12-04T02:22:02.703Z",
   "targetServings": null,
   "sections": [
     {
@@ -41,18 +41,6 @@
           ],
           "hasUnquantified": false,
           "unit": "cup"
-        },
-        {
-          "item": "delicata squash",
-          "qty": 1,
-          "dim": "",
-          "unitLabel": "",
-          "category": "produce",
-          "fromMeals": [
-            "Roasted Delicata Squash with Honey and Pine Nuts"
-          ],
-          "hasUnquantified": false,
-          "unit": ""
         },
         {
           "item": "fennel bulb",
@@ -165,8 +153,7 @@
           "fromMeals": [
             "Roasted Radicchio, Fennel, and Parsnips with Lemon-Basil Sauce",
             "Braised Chicken with Mushrooms and Tomatoes",
-            "One-Pan Farro with Mushrooms and Peas",
-            "Roasted Delicata Squash with Honey and Pine Nuts"
+            "One-Pan Farro with Mushrooms and Peas"
           ],
           "hasUnquantified": false,
           "unit": "bunch"
@@ -498,18 +485,6 @@
           "unit": "tbsp"
         },
         {
-          "item": "honey",
-          "qty": 1,
-          "dim": "vol",
-          "unitLabel": "tbsp",
-          "category": "pantry",
-          "fromMeals": [
-            "Roasted Delicata Squash with Honey and Pine Nuts"
-          ],
-          "hasUnquantified": false,
-          "unit": "tbsp"
-        },
-        {
           "item": "orzo",
           "qty": 0.25,
           "dim": "vol",
@@ -532,18 +507,6 @@
           ],
           "hasUnquantified": false,
           "unit": "cup"
-        },
-        {
-          "item": "pine nuts",
-          "qty": 1,
-          "dim": "vol",
-          "unitLabel": "tbsp",
-          "category": "pantry",
-          "fromMeals": [
-            "Roasted Delicata Squash with Honey and Pine Nuts"
-          ],
-          "hasUnquantified": false,
-          "unit": "tbsp"
         },
         {
           "item": "shelled pistachios",
@@ -904,6 +867,37 @@
     "all-purpose flour",
     "sugar"
   ],
-  "pendingScans": [],
-  "totalItems": 68
+  "pendingScans": [
+    {
+      "title": "Daube Provençale with garlic smashed baby reds (freezer lunch)",
+      "day": "Mon",
+      "source": "Freezer: The Complete Mediterranean Cookbook (ATK) daube, cooked 2026-11-15",
+      "cookbook": true
+    },
+    {
+      "title": "Spanish Paprika Chicken (freezer lunch)",
+      "day": "Tue",
+      "source": "Freezer: The Mediterranean Dish Spanish paprika chicken, cooked 2026-11-14",
+      "cookbook": true
+    },
+    {
+      "title": "Chicken Tagine with Chickpeas and Apricots (freezer lunch)",
+      "day": "Wed",
+      "source": "Freezer: The Complete Mediterranean Cookbook (ATK) p.303, cooked 2026-11-17",
+      "cookbook": true
+    },
+    {
+      "title": "Turkey meatballs + Greek lemon rice (Wednesday leftovers)",
+      "day": "Thu",
+      "source": "Leftovers: Wednesday's turkey meatballs and Greek lemon rice (The Mediterranean Dish)",
+      "cookbook": true
+    },
+    {
+      "title": "Turkey meatballs (Wednesday leftovers)",
+      "day": "Fri",
+      "source": "Leftovers: Wednesday's turkey meatballs (The Mediterranean Dish)",
+      "cookbook": true
+    }
+  ],
+  "totalItems": 65
 }
