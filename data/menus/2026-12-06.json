@@ -6,10 +6,10 @@
   "nutritionSchemaVersion": 1,
   "meals": [
     {
-      "id": "braised-chicken-mushrooms-mon",
-      "day": "Mon",
-      "slot": "dinner",
-      "role": "main",
+      "id": "braised-chicken-mushrooms-lunch-sun",
+      "day": "Sun",
+      "slot": "lunch",
+      "role": "side",
       "title": "Braised Chicken with Mushrooms and Tomatoes",
       "source": "The Complete Mediterranean Cookbook (America's Test Kitchen) — p.296",
       "sourceUrl": "",
@@ -18,13 +18,12 @@
       "tags": [
         "book",
         "uncooked",
-        "batch",
-        "cooked-sunday",
-        "leftover-night"
+        "just-him",
+        "covers-mon"
       ],
       "activeTimeMin": 30,
       "totalTimeMin": 75,
-      "servings": 4,
+      "servings": 2,
       "ingredients": [
         {
           "item": "bone-in chicken thighs",
@@ -111,20 +110,20 @@
           "note": "with the onions and mushrooms; about half the book's salt"
         }
       ],
-      "notes": "Cooked Sunday at lunchtime (it didn't happen Friday), eaten Monday: therapy night, and the week's one leftover dinner together. Two servings Monday dinner, two for your Tue and Wed lunches. Oven 300°F; pat thighs dry, pepper only. Brown skin-side down in the oil 5-6 min a side; plate and DISCARD THE SKIN; pour off all but about 1/2 tbsp fat. Onion, mushrooms and the 1/4 tsp kosher salt 6-8 min; garlic and thyme 30 sec; flour 1 min; whisk in the wine; broth and tomatoes; nestle the thighs, cover, oven 35-40 min to 195°F. Stir in sage. Reheat Monday covered on the stove 15-20 min. No Parmesan rind (Jami). Salted light (1/4 tsp kosher in the pot): Jami, salt at the table.",
+      "notes": "Your lunch today and Monday, 2 thighs each. Oven 300°F; pat thighs dry, pepper only. Brown skin-side down in 1/2 tbsp oil 5-6 min a side; plate and DISCARD THE SKIN; pour off all but about 1/2 tbsp fat. Onion, mushrooms and the 1/4 tsp kosher salt 6-8 min; garlic and thyme 30 sec; flour 1 min; whisk in the wine; broth and tomatoes; nestle the thighs, cover, oven 35-40 min to 195°F. Stir in sage. Monday: reheat covered with a splash of water. No Parmesan rind (Jami). Salted light (1/4 tsp kosher in the pot): Jami, salt at the table.",
       "nutrition": {
         "perServing": {
-          "calories": 240,
-          "proteinG": 23,
-          "carbsG": 10,
-          "fatG": 11,
-          "saturatedFatG": 3,
-          "fiberG": 2,
-          "sodiumMg": 220,
-          "potassiumMg": 900
+          "calories": 480,
+          "proteinG": 46,
+          "carbsG": 20,
+          "fatG": 22,
+          "saturatedFatG": 6,
+          "fiberG": 4,
+          "sodiumMg": 440,
+          "potassiumMg": 1800
         },
-        "servings": 4,
-        "servingDescription": "1 skinless thigh with about 1/2 cup mushroom-tomato sauce",
+        "servings": 2,
+        "servingDescription": "2 skinless thighs with about 1 cup mushroom-tomato sauce",
         "method": "estimated",
         "confidence": "medium",
         "sodiumConfidence": "medium",
@@ -136,15 +135,16 @@
         "assumptions": [
           "Skin discarded after browning",
           "Mutti low-sodium tomatoes at 85 mg per 1/2 cup",
-          "No salt on the chicken"
+          "No salt on the chicken",
+          "Half batch (4 thighs) as two lunches of 2 thighs"
         ],
         "estimatedAt": "2026-12-06"
       }
     },
     {
-      "id": "one-pan-barley-mushrooms-peas-mon",
-      "day": "Mon",
-      "slot": "dinner",
+      "id": "one-pan-barley-mushrooms-peas-lunch-sun",
+      "day": "Sun",
+      "slot": "lunch",
       "role": "side",
       "title": "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)",
       "source": "The Mediterranean Dish",
@@ -155,8 +155,11 @@
         "web",
         "carb",
         "whole-grain",
-        "cooked-sunday",
-        "substitution"
+        "substitution",
+        "just-him",
+        "covers-mon",
+        "freezer-friendly",
+        "freeze-2"
       ],
       "activeTimeMin": 10,
       "totalTimeMin": 50,
@@ -233,7 +236,7 @@
           "note": "chopped, optional"
         }
       ],
-      "notes": "The farro recipe's method with pearled barley, since there's no farro. Green onions, mushrooms and peas in the oil 3-4 min; garlic; barley, paprika and thyme 4-5 min. Add 3 cups boiling low-sodium broth, cover on medium-low 35-40 min until tender (add a splash of water if it dries out; drain any extra). Mint at the end. Make it alongside the braise today. No barley? Whole-wheat couscous with the same mushrooms and peas: sauté them, add 1 cup couscous and 1 cup boiling broth, cover off the heat 7 min. No Parmesan, no salt: Jami, salt at the table.",
+      "notes": "The farro recipe's method with pearled barley, since there's no farro. Green onions, mushrooms and peas in the oil 3-4 min; garlic; barley, paprika and thyme 4-5 min. Add 3 cups boiling low-sodium broth, cover on medium-low 35-40 min until tender (add a splash of water if it dries out; drain any extra). Mint at the end. Make it alongside the braise today: a serving with today's and Monday's lunches, and 2 servings to freeze for later lunches. No barley? Whole-wheat couscous with the same mushrooms and peas: sauté them, add 1 cup couscous and 1 cup boiling broth, cover off the heat 7 min. No Parmesan, no salt: Jami, salt at the table.",
       "nutrition": {
         "perServing": {
           "calories": 270,
@@ -258,6 +261,159 @@
           "1 cup pearled barley over 4 servings",
           "3 cups low-sodium broth (about 140 mg a cup), mostly absorbed",
           "No salt, no Parmesan"
+        ],
+        "estimatedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "mediterranean-chicken-rice-mon",
+      "day": "Mon",
+      "slot": "dinner",
+      "role": "main",
+      "title": "Mediterranean Chicken and Rice",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/middle-eastern-chicken-and-rice/",
+      "cuisine": "levantine",
+      "protein": "chicken",
+      "tags": [
+        "web",
+        "new",
+        "weeknight",
+        "one-pot",
+        "batch",
+        "lunch-leftovers",
+        "freezer-friendly",
+        "freeze-2"
+      ],
+      "activeTimeMin": 20,
+      "totalTimeMin": 45,
+      "servings": 6,
+      "ingredients": [
+        {
+          "item": "boneless skinless chicken thighs",
+          "qty": 6,
+          "unit": "",
+          "category": "meat-seafood",
+          "note": "about 1 1/2 lb, unenhanced; buy today"
+        },
+        {
+          "item": "ground allspice",
+          "qty": 2,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "ground green cardamom",
+          "qty": 0.75,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "ground turmeric",
+          "qty": 0.25,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 3,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "yellow onion",
+          "qty": 0.5,
+          "unit": "",
+          "category": "produce",
+          "note": "large, chopped (1 cup)"
+        },
+        {
+          "item": "carrots",
+          "qty": 2,
+          "unit": "",
+          "category": "produce",
+          "note": "chopped"
+        },
+        {
+          "item": "frozen peas",
+          "qty": 1,
+          "unit": "cup",
+          "category": "frozen",
+          "note": "you have them"
+        },
+        {
+          "item": "no-salt-added chickpeas",
+          "qty": 1,
+          "unit": "cup",
+          "category": "canned",
+          "note": "drained and rinsed (most of a 15-oz can)"
+        },
+        {
+          "item": "basmati rice",
+          "qty": 2,
+          "unit": "cup",
+          "category": "pantry",
+          "note": "rinsed, soaked 15-20 min, drained"
+        },
+        {
+          "item": "cinnamon sticks",
+          "qty": 2,
+          "unit": "",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "bay leaf",
+          "qty": 1,
+          "unit": "",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "low-sodium chicken broth",
+          "qty": 2,
+          "unit": "cup",
+          "category": "canned",
+          "note": "boiling"
+        },
+        {
+          "item": "fresh parsley",
+          "qty": null,
+          "unit": "",
+          "category": "produce",
+          "note": "to garnish"
+        }
+      ],
+      "notes": "One pot, about 45 min with 20 hands-on. Makes 6: dinner for two, your Tue and Wed lunches, and 2 for the freezer. Soak the rice while you prep. Mix the allspice, cardamom, turmeric and 1 tsp black pepper. Cut the thighs in half, pat dry, coat with most of the spice mix (no salt: the recipe salts to taste). Brown in the oil in a deep lidded skillet, briefly on both sides; plate. Onion, carrots and peas 4 min; chickpeas, drained rice and the rest of the spice mix; chicken back in, cinnamon sticks, bay and the boiling broth. Boil, then cover on low about 20 min until the rice is tender and the chicken hits 165°F. Parsley on top. Salted light (no salt at all): Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 510,
+          "proteinG": 31,
+          "carbsG": 64,
+          "fatG": 13,
+          "saturatedFatG": 2,
+          "fiberG": 5,
+          "sodiumMg": 190,
+          "potassiumMg": 580
+        },
+        "servings": 6,
+        "servingDescription": "1 thigh (in two pieces) with about 1 1/4 cups rice, carrots, peas and chickpeas",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "chicken thighs",
+          "low-sodium broth",
+          "frozen peas"
+        ],
+        "assumptions": [
+          "No added salt",
+          "Low-sodium broth and no-salt-added chickpeas",
+          "Published 521 kcal; close"
         ],
         "estimatedAt": "2026-12-06"
       }
@@ -364,52 +520,6 @@
           "About half the searing oil left in the pan",
           "About 80% of the chermoula eaten",
           "No salt on the fish"
-        ],
-        "estimatedAt": "2026-12-06"
-      }
-    },
-    {
-      "id": "braise-barley-lunch-tue",
-      "day": "Tue",
-      "slot": "lunch",
-      "role": "side",
-      "title": "Braised chicken + barley (Monday leftovers)",
-      "source": "Leftovers: ATK p.296 braise and the barley",
-      "sourceUrl": "",
-      "cuisine": "mediterranean",
-      "protein": "chicken",
-      "tags": [
-        "leftover",
-        "just-him"
-      ],
-      "activeTimeMin": 3,
-      "totalTimeMin": 5,
-      "servings": 1,
-      "ingredients": [],
-      "notes": "Reheat covered with a splash of water.",
-      "nutrition": {
-        "perServing": {
-          "calories": 510,
-          "proteinG": 32,
-          "carbsG": 56,
-          "fatG": 17,
-          "saturatedFatG": 4,
-          "fiberG": 12,
-          "sodiumMg": 370,
-          "potassiumMg": 1300
-        },
-        "servings": 1,
-        "servingDescription": "1 thigh with sauce and about 1 cup barley",
-        "method": "estimated",
-        "confidence": "medium",
-        "sodiumConfidence": "medium",
-        "sodiumDrivers": [
-          "chicken thighs",
-          "kosher salt in the braise",
-          "low-sodium broth"
-        ],
-        "assumptions": [
-          "Same per-serving numbers as Monday's braise and barley entries"
         ],
         "estimatedAt": "2026-12-06"
       }
@@ -717,52 +827,6 @@
         "assumptions": [
           "1 1/2 lb ground lamb over 6 servings; about a quarter of the fat renders out",
           "Half the book's salt; sweet smoked paprika instead of hot"
-        ],
-        "estimatedAt": "2026-12-06"
-      }
-    },
-    {
-      "id": "braise-barley-lunch-wed",
-      "day": "Wed",
-      "slot": "lunch",
-      "role": "side",
-      "title": "Braised chicken + barley (Monday leftovers)",
-      "source": "Leftovers: ATK p.296 braise and the barley",
-      "sourceUrl": "",
-      "cuisine": "mediterranean",
-      "protein": "chicken",
-      "tags": [
-        "leftover",
-        "just-him"
-      ],
-      "activeTimeMin": 3,
-      "totalTimeMin": 5,
-      "servings": 1,
-      "ingredients": [],
-      "notes": "Reheat covered with a splash of water.",
-      "nutrition": {
-        "perServing": {
-          "calories": 510,
-          "proteinG": 32,
-          "carbsG": 56,
-          "fatG": 17,
-          "saturatedFatG": 4,
-          "fiberG": 12,
-          "sodiumMg": 370,
-          "potassiumMg": 1300
-        },
-        "servings": 1,
-        "servingDescription": "1 thigh with sauce and about 1 cup barley",
-        "method": "estimated",
-        "confidence": "medium",
-        "sodiumConfidence": "medium",
-        "sodiumDrivers": [
-          "chicken thighs",
-          "kosher salt in the braise",
-          "low-sodium broth"
-        ],
-        "assumptions": [
-          "Same per-serving numbers as Monday's braise and barley entries"
         ],
         "estimatedAt": "2026-12-06"
       }
@@ -1536,6 +1600,98 @@
         ],
         "assumptions": [
           "Half batch split 3 ways"
+        ],
+        "estimatedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "chicken-rice-lunch-tue",
+      "day": "Tue",
+      "slot": "lunch",
+      "role": "side",
+      "title": "Mediterranean chicken and rice (Monday leftovers)",
+      "source": "Leftovers: The Mediterranean Dish chicken and rice",
+      "sourceUrl": "",
+      "cuisine": "levantine",
+      "protein": "chicken",
+      "tags": [
+        "leftover",
+        "just-him"
+      ],
+      "activeTimeMin": 3,
+      "totalTimeMin": 5,
+      "servings": 1,
+      "ingredients": [],
+      "notes": "Reheat covered with a splash of water.",
+      "nutrition": {
+        "perServing": {
+          "calories": 510,
+          "proteinG": 31,
+          "carbsG": 64,
+          "fatG": 13,
+          "saturatedFatG": 2,
+          "fiberG": 5,
+          "sodiumMg": 190,
+          "potassiumMg": 580
+        },
+        "servings": 1,
+        "servingDescription": "1 thigh (in two pieces) with about 1 1/4 cups rice, carrots, peas and chickpeas",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "chicken thighs",
+          "low-sodium broth",
+          "frozen peas"
+        ],
+        "assumptions": [
+          "Same per-serving numbers as Monday's chicken and rice entry"
+        ],
+        "estimatedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "chicken-rice-lunch-wed",
+      "day": "Wed",
+      "slot": "lunch",
+      "role": "side",
+      "title": "Mediterranean chicken and rice (Monday leftovers)",
+      "source": "Leftovers: The Mediterranean Dish chicken and rice",
+      "sourceUrl": "",
+      "cuisine": "levantine",
+      "protein": "chicken",
+      "tags": [
+        "leftover",
+        "just-him"
+      ],
+      "activeTimeMin": 3,
+      "totalTimeMin": 5,
+      "servings": 1,
+      "ingredients": [],
+      "notes": "Reheat covered with a splash of water.",
+      "nutrition": {
+        "perServing": {
+          "calories": 510,
+          "proteinG": 31,
+          "carbsG": 64,
+          "fatG": 13,
+          "saturatedFatG": 2,
+          "fiberG": 5,
+          "sodiumMg": 190,
+          "potassiumMg": 580
+        },
+        "servings": 1,
+        "servingDescription": "1 thigh (in two pieces) with about 1 1/4 cups rice, carrots, peas and chickpeas",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "chicken thighs",
+          "low-sodium broth",
+          "frozen peas"
+        ],
+        "assumptions": [
+          "Same per-serving numbers as Monday's chicken and rice entry"
         ],
         "estimatedAt": "2026-12-06"
       }

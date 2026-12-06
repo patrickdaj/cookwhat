@@ -1,6 +1,6 @@
 {
   "weekOf": "2026-12-06",
-  "generatedAt": "2026-12-06T17:02:25.947Z",
+  "generatedAt": "2026-12-06T17:08:01.844Z",
   "targetServings": null,
   "sections": [
     {
@@ -41,6 +41,18 @@
           ],
           "hasUnquantified": false,
           "unit": "lb"
+        },
+        {
+          "item": "carrots",
+          "qty": 2,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Mediterranean Chicken and Rice"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
         },
         {
           "item": "carrots",
@@ -122,6 +134,7 @@
           "unitLabel": "bunch",
           "category": "produce",
           "fromMeals": [
+            "Mediterranean Chicken and Rice",
             "Grilled Lamb Kofte",
             "Kisir (Turkish Bulgur Salad)",
             "Lemony Roasted Baby Potatoes"
@@ -256,12 +269,13 @@
         },
         {
           "item": "yellow onion",
-          "qty": 3,
+          "qty": 3.5,
           "dim": "",
           "unitLabel": "",
           "category": "produce",
           "fromMeals": [
             "Braised Chicken with Mushrooms and Tomatoes",
+            "Mediterranean Chicken and Rice",
             "Grilled Lamb Kofte",
             "Spanakorizo (Greek Spinach Rice)",
             "Basque Chicken and Peppers (Pollo al Chilindrón)"
@@ -297,6 +311,18 @@
           ],
           "hasUnquantified": false,
           "unit": "lb"
+        },
+        {
+          "item": "boneless skinless chicken thighs",
+          "qty": 6,
+          "dim": "",
+          "unitLabel": "",
+          "category": "meat-seafood",
+          "fromMeals": [
+            "Mediterranean Chicken and Rice"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
         },
         {
           "item": "ground lamb",
@@ -373,6 +399,18 @@
     {
       "category": "pantry",
       "items": [
+        {
+          "item": "basmati rice",
+          "qty": 2,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "pantry",
+          "fromMeals": [
+            "Mediterranean Chicken and Rice"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        },
         {
           "item": "fine bulgur",
           "qty": 1,
@@ -488,13 +526,14 @@
       "items": [
         {
           "item": "low-sodium chicken broth",
-          "qty": 62,
+          "qty": 94,
           "dim": "vol",
           "unitLabel": "cup",
           "category": "canned",
           "fromMeals": [
             "Braised Chicken with Mushrooms and Tomatoes",
             "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)",
+            "Mediterranean Chicken and Rice",
             "Lemony Roasted Baby Potatoes"
           ],
           "hasUnquantified": false,
@@ -523,6 +562,18 @@
           ],
           "hasUnquantified": false,
           "unit": "can"
+        },
+        {
+          "item": "no-salt-added chickpeas",
+          "qty": 1,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "canned",
+          "fromMeals": [
+            "Mediterranean Chicken and Rice"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
         },
         {
           "item": "tomato paste",
@@ -556,12 +607,25 @@
         },
         {
           "item": "bay leaf",
-          "qty": 1,
+          "qty": 2,
           "dim": "",
           "unitLabel": "",
           "category": "spices",
           "fromMeals": [
+            "Mediterranean Chicken and Rice",
             "Basque Chicken and Peppers (Pollo al Chilindrón)"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "cinnamon sticks",
+          "qty": 2,
+          "dim": "",
+          "unitLabel": "",
+          "category": "spices",
+          "fromMeals": [
+            "Mediterranean Chicken and Rice"
           ],
           "hasUnquantified": false,
           "unit": ""
@@ -627,6 +691,18 @@
           "unit": "tsp"
         },
         {
+          "item": "ground allspice",
+          "qty": 0.67,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Mediterranean Chicken and Rice"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
           "item": "ground cinnamon",
           "qty": 0.13,
           "dim": "vol",
@@ -678,6 +754,18 @@
           "unit": "tbsp"
         },
         {
+          "item": "ground green cardamom",
+          "qty": 0.25,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Mediterranean Chicken and Rice"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
           "item": "ground nutmeg",
           "qty": 0.13,
           "dim": "vol",
@@ -685,6 +773,18 @@
           "category": "spices",
           "fromMeals": [
             "Grilled Lamb Kofte"
+          ],
+          "hasUnquantified": false,
+          "unit": "tsp"
+        },
+        {
+          "item": "ground turmeric",
+          "qty": 0.25,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Mediterranean Chicken and Rice"
           ],
           "hasUnquantified": false,
           "unit": "tsp"
@@ -746,12 +846,13 @@
       "items": [
         {
           "item": "frozen peas",
-          "qty": 1,
+          "qty": 2,
           "dim": "vol",
           "unitLabel": "cup",
           "category": "frozen",
           "fromMeals": [
-            "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)"
+            "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)",
+            "Mediterranean Chicken and Rice"
           ],
           "hasUnquantified": false,
           "unit": "cup"
@@ -814,18 +915,6 @@
   ],
   "pendingScans": [
     {
-      "title": "Braised chicken + barley (Monday leftovers)",
-      "day": "Tue",
-      "source": "Leftovers: ATK p.296 braise and the barley",
-      "cookbook": true
-    },
-    {
-      "title": "Braised chicken + barley (Monday leftovers)",
-      "day": "Wed",
-      "source": "Leftovers: ATK p.296 braise and the barley",
-      "cookbook": true
-    },
-    {
       "title": "Lamb kofte + kisir + tahini sauce (Wednesday leftovers)",
       "day": "Thu",
       "source": "Leftovers: ATK p.321 kofte, TMD kisir, ATK p.233 sauce",
@@ -836,7 +925,19 @@
       "day": "Fri",
       "source": "Leftovers: ATK p.321 kofte, TMD kisir, ATK p.233 sauce",
       "cookbook": true
+    },
+    {
+      "title": "Mediterranean chicken and rice (Monday leftovers)",
+      "day": "Tue",
+      "source": "Leftovers: The Mediterranean Dish chicken and rice",
+      "cookbook": true
+    },
+    {
+      "title": "Mediterranean chicken and rice (Monday leftovers)",
+      "day": "Wed",
+      "source": "Leftovers: The Mediterranean Dish chicken and rice",
+      "cookbook": true
     }
   ],
-  "totalItems": 60
+  "totalItems": 68
 }
