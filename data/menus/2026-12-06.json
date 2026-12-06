@@ -237,23 +237,22 @@
       }
     },
     {
-      "id": "basmati-pilaf-peas-lunch-sun",
+      "id": "plain-basmati-lunch-sun",
       "day": "Sun",
       "slot": "lunch",
       "role": "side",
-      "title": "Basmati Rice Pilaf with Peas, Scallions, and Lemon",
-      "source": "The Complete Mediterranean Cookbook (America's Test Kitchen) — p.102",
+      "title": "Plain basmati rice",
+      "source": "Pantry staple (plain rice as the carb)",
       "sourceUrl": "",
       "cuisine": "italian",
       "protein": "vegetarian",
       "tags": [
-        "book",
         "carb",
         "just-him",
         "covers-mon"
       ],
-      "activeTimeMin": 10,
-      "totalTimeMin": 35,
+      "activeTimeMin": 5,
+      "totalTimeMin": 25,
       "servings": 2,
       "ingredients": [
         {
@@ -261,74 +260,30 @@
           "qty": 0.75,
           "unit": "cup",
           "category": "pantry",
-          "note": "rinsed (half the book's 1 1/2 cups)"
-        },
-        {
-          "item": "extra-virgin olive oil",
-          "qty": 0.5,
-          "unit": "tbsp",
-          "category": "pantry",
-          "note": ""
-        },
-        {
-          "item": "yellow onion",
-          "qty": 0.5,
-          "unit": "",
-          "category": "produce",
-          "note": "small, chopped fine"
-        },
-        {
-          "item": "garlic",
-          "qty": 1,
-          "unit": "clove",
-          "category": "produce",
-          "note": "minced"
-        },
-        {
-          "item": "lemon",
-          "qty": 0.5,
-          "unit": "",
-          "category": "produce",
-          "note": "1/2 tsp zest + 1/2 tbsp juice"
-        },
-        {
-          "item": "frozen peas",
-          "qty": 0.25,
-          "unit": "cup",
-          "category": "frozen",
-          "note": "you have them"
-        },
-        {
-          "item": "green onions",
-          "qty": 1,
-          "unit": "",
-          "category": "produce",
-          "note": "sliced thin"
+          "note": "rinsed"
         }
       ],
-      "notes": "The simpler side in place of the barley. Half batch for your two lunches. Onion in the oil 5 min; rice, garlic and lemon zest 3 min until the edges turn translucent; 1 1/8 cups water, simmer covered on low 16-18 min; off heat scatter the peas over, towel under the lid 10 min; green onions and lemon juice, fluff. Skip the red pepper flakes. No salt (the half batch's 1/8 tsp, halved, is a pinch): Jami, salt at the table.",
+      "notes": "Simple basmati for your two lunches: rinse 3/4 cup, simmer covered in 1 1/8 cups water on low 16-18 min, rest 10 min, fluff. No salt in the water: Jami, salt at the table.",
       "nutrition": {
         "perServing": {
-          "calories": 300,
-          "proteinG": 6,
-          "carbsG": 62,
-          "fatG": 4,
-          "saturatedFatG": 1,
-          "fiberG": 2,
-          "sodiumMg": 20,
-          "potassiumMg": 130
+          "calories": 250,
+          "proteinG": 5,
+          "carbsG": 55,
+          "fatG": 1,
+          "saturatedFatG": 0,
+          "fiberG": 1,
+          "sodiumMg": 0,
+          "potassiumMg": 80
         },
         "servings": 2,
-        "servingDescription": "About 1 1/4 cups pilaf",
+        "servingDescription": "About 1 1/4 cups cooked basmati",
         "method": "estimated",
         "confidence": "high",
         "sodiumConfidence": "high",
-        "sodiumDrivers": [
-          "frozen peas"
-        ],
+        "sodiumDrivers": [],
         "assumptions": [
-          "Half batch split between two lunches",
-          "No added salt"
+          "3/4 cup dry basmati split between two lunches",
+          "No salt in the water"
         ],
         "estimatedAt": "2026-12-06"
       }

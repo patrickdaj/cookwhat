@@ -1,6 +1,6 @@
 {
   "weekOf": "2026-12-06",
-  "generatedAt": "2026-12-06T18:57:43.457Z",
+  "generatedAt": "2026-12-06T18:59:08.420Z",
   "targetServings": null,
   "sections": [
     {
@@ -168,13 +168,12 @@
         },
         {
           "item": "garlic",
-          "qty": 17,
+          "qty": 16,
           "dim": "clove",
           "unitLabel": "clove",
           "category": "produce",
           "fromMeals": [
             "Braised Chicken with Mushrooms and Tomatoes",
-            "Basmati Rice Pilaf with Peas, Scallions, and Lemon",
             "Pan-Roasted Halibut with Chermoula",
             "Roasted Pork Tenderloin with Herb and Pistachio Salsa",
             "Greek Salmon",
@@ -187,12 +186,11 @@
         },
         {
           "item": "green onions",
-          "qty": 5,
+          "qty": 4,
           "dim": "",
           "unitLabel": "",
           "category": "produce",
           "fromMeals": [
-            "Basmati Rice Pilaf with Peas, Scallions, and Lemon",
             "Kisir (Turkish Bulgur Salad)",
             "Greek Salmon"
           ],
@@ -213,12 +211,11 @@
         },
         {
           "item": "lemon",
-          "qty": 5,
+          "qty": 4.5,
           "dim": "",
           "unitLabel": "",
           "category": "produce",
           "fromMeals": [
-            "Basmati Rice Pilaf with Peas, Scallions, and Lemon",
             "Pan-Roasted Halibut with Chermoula",
             "Roasted Pork Tenderloin with Herb and Pistachio Salsa",
             "Kisir (Turkish Bulgur Salad)",
@@ -267,13 +264,12 @@
         },
         {
           "item": "yellow onion",
-          "qty": 3,
+          "qty": 2.5,
           "dim": "",
           "unitLabel": "",
           "category": "produce",
           "fromMeals": [
             "Braised Chicken with Mushrooms and Tomatoes",
-            "Basmati Rice Pilaf with Peas, Scallions, and Lemon",
             "Mediterranean Chicken and Rice",
             "Spanakorizo (Greek Spinach Rice)",
             "Basque Chicken and Peppers (Pollo al Chilindrón)"
@@ -387,7 +383,7 @@
           "unitLabel": "cup",
           "category": "pantry",
           "fromMeals": [
-            "Basmati Rice Pilaf with Peas, Scallions, and Lemon",
+            "Plain basmati rice",
             "Mediterranean Chicken and Rice"
           ],
           "hasUnquantified": false,
@@ -755,12 +751,11 @@
       "items": [
         {
           "item": "frozen peas",
-          "qty": 1.25,
+          "qty": 1,
           "dim": "vol",
           "unitLabel": "cup",
           "category": "frozen",
           "fromMeals": [
-            "Basmati Rice Pilaf with Peas, Scallions, and Lemon",
             "Mediterranean Chicken and Rice"
           ],
           "hasUnquantified": false,
