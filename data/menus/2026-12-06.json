@@ -6,6 +6,98 @@
   "nutritionSchemaVersion": 1,
   "meals": [
     {
+      "id": "birthday-veggie-pizza-sun",
+      "day": "Sun",
+      "slot": "dinner",
+      "role": "main",
+      "title": "Veggie pizza, 2 slices, outer crust left (mom's birthday)",
+      "source": "Birthday dinner",
+      "sourceUrl": "",
+      "cuisine": "italian",
+      "protein": "vegetarian",
+      "tags": [
+        "celebration",
+        "takeout"
+      ],
+      "activeTimeMin": 0,
+      "totalTimeMin": 0,
+      "servings": 1,
+      "ingredients": [],
+      "notes": "Your mom's birthday: a celebration night, so no sodium target warning. Two slices of a large veggie pizza, outer crust edge left on the plate.",
+      "nutrition": {
+        "perServing": {
+          "calories": 480,
+          "proteinG": 20,
+          "carbsG": 52,
+          "fatG": 20,
+          "saturatedFatG": 9,
+          "fiberG": 4,
+          "sodiumMg": 1100,
+          "potassiumMg": 440
+        },
+        "servings": 1,
+        "servingDescription": "2 slices of a large veggie pizza without the outer crust edge",
+        "method": "estimated",
+        "confidence": "low",
+        "sodiumConfidence": "low",
+        "sodiumDrivers": [
+          "mozzarella",
+          "pizza sauce",
+          "crust"
+        ],
+        "assumptions": [
+          "Typical large (14-inch) veggie slice about 280 kcal and 640 mg; leaving the outer crust edge takes off about 15%",
+          "Restaurant pizza varies a lot"
+        ],
+        "estimatedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "birthday-greek-salad-sun",
+      "day": "Sun",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Greek salad, no feta or olives, dressing on the side",
+      "source": "Birthday dinner",
+      "sourceUrl": "",
+      "cuisine": "greek",
+      "protein": "vegetarian",
+      "tags": [
+        "celebration",
+        "takeout"
+      ],
+      "activeTimeMin": 0,
+      "totalTimeMin": 0,
+      "servings": 1,
+      "ingredients": [],
+      "notes": "Cucumber, tomato, peppers and onion; about a tablespoon of the dressing used.",
+      "nutrition": {
+        "perServing": {
+          "calories": 110,
+          "proteinG": 2,
+          "carbsG": 8,
+          "fatG": 8,
+          "saturatedFatG": 1,
+          "fiberG": 2,
+          "sodiumMg": 160,
+          "potassiumMg": 400
+        },
+        "servings": 1,
+        "servingDescription": "A side salad with about 1 tablespoon vinaigrette",
+        "method": "estimated",
+        "confidence": "low",
+        "sodiumConfidence": "low",
+        "sodiumDrivers": [
+          "vinaigrette"
+        ],
+        "assumptions": [
+          "About 1 tbsp of a red-wine vinaigrette used",
+          "No feta, no olives"
+        ],
+        "estimatedAt": "2026-12-06"
+      }
+    },
+    {
       "id": "braised-chicken-mushrooms-lunch-sun",
       "day": "Sun",
       "slot": "lunch",
