@@ -6,11 +6,11 @@
   "nutritionSchemaVersion": 1,
   "meals": [
     {
-      "id": "yogurt-bowl-pear-walnut-mon",
+      "id": "yogurt-bowl-berry-walnut-mon",
       "day": "Mon",
       "slot": "breakfast",
       "role": "side",
-      "title": "Yogurt bowl: pear, walnut, cinnamon and flax",
+      "title": "Yogurt bowl: blueberries, walnuts and honey",
       "source": "",
       "sourceUrl": "",
       "cuisine": "mediterranean",
@@ -32,11 +32,11 @@
           "note": ""
         },
         {
-          "item": "pear",
+          "item": "frozen or fresh blueberries",
           "qty": 0.5,
-          "unit": "",
+          "unit": "cup",
           "category": "produce",
-          "note": "diced; the Boscs in your basket"
+          "note": ""
         },
         {
           "item": "walnuts",
@@ -46,41 +46,27 @@
           "note": ""
         },
         {
-          "item": "ground flaxseed",
-          "qty": 1,
-          "unit": "tbsp",
-          "category": "pantry",
-          "note": "optional; soluble fiber for the LDL"
-        },
-        {
           "item": "honey",
           "qty": 1,
           "unit": "tsp",
           "category": "pantry",
           "note": ""
-        },
-        {
-          "item": "ground cinnamon",
-          "qty": null,
-          "unit": "",
-          "category": "spices",
-          "note": "a shake"
         }
       ],
-      "notes": "Diced pear over the yogurt, walnuts, a shake of cinnamon, flax and a thin drizzle of honey.",
+      "notes": "Your classic: berries straight from the freezer (or fresh), walnuts, a drizzle of honey.",
       "nutrition": {
         "perServing": {
-          "calories": 270,
-          "proteinG": 12,
-          "carbsG": 34,
-          "fatG": 11,
+          "calories": 225,
+          "proteinG": 11,
+          "carbsG": 29,
+          "fatG": 8,
           "saturatedFatG": 2,
-          "fiberG": 5,
+          "fiberG": 2,
           "sodiumMg": 130,
-          "potassiumMg": 600
+          "potassiumMg": 500
         },
         "servings": 1,
-        "servingDescription": "3/4 cup yogurt with half a pear, walnuts and flax",
+        "servingDescription": "3/4 cup yogurt with 1/2 cup blueberries and walnuts",
         "method": "estimated",
         "confidence": "high",
         "sodiumConfidence": "high",
@@ -168,11 +154,11 @@
       }
     },
     {
-      "id": "yogurt-bowl-pomegranate-pistachio-wed",
+      "id": "yogurt-bowl-berry-walnut-wed",
       "day": "Wed",
       "slot": "breakfast",
       "role": "side",
-      "title": "Yogurt bowl: pomegranate, pistachio and orange zest",
+      "title": "Yogurt bowl: blueberries, walnuts and honey",
       "source": "",
       "sourceUrl": "",
       "cuisine": "mediterranean",
@@ -194,25 +180,18 @@
           "note": ""
         },
         {
-          "item": "pomegranate arils",
-          "qty": 0.25,
+          "item": "frozen or fresh blueberries",
+          "qty": 0.5,
           "unit": "cup",
           "category": "produce",
-          "note": "in season now; cups of arils in the produce case"
+          "note": ""
         },
         {
-          "item": "unsalted shelled pistachios",
+          "item": "walnuts",
           "qty": 1,
           "unit": "tbsp",
           "category": "pantry",
-          "note": "same bag as Wednesday's salsa"
-        },
-        {
-          "item": "orange",
-          "qty": null,
-          "unit": "",
-          "category": "produce",
-          "note": "a little zest"
+          "note": ""
         },
         {
           "item": "honey",
@@ -222,20 +201,20 @@
           "note": ""
         }
       ],
-      "notes": "Pomegranate and chopped pistachios over the yogurt, a little orange zest, a drizzle of honey.",
+      "notes": "Your classic: berries straight from the freezer (or fresh), walnuts, a drizzle of honey.",
       "nutrition": {
         "perServing": {
-          "calories": 220,
-          "proteinG": 12,
-          "carbsG": 26,
-          "fatG": 7,
+          "calories": 225,
+          "proteinG": 11,
+          "carbsG": 29,
+          "fatG": 8,
           "saturatedFatG": 2,
           "fiberG": 2,
           "sodiumMg": 130,
-          "potassiumMg": 560
+          "potassiumMg": 500
         },
         "servings": 1,
-        "servingDescription": "3/4 cup yogurt with 1/4 cup pomegranate and pistachios",
+        "servingDescription": "3/4 cup yogurt with 1/2 cup blueberries and walnuts",
         "method": "estimated",
         "confidence": "high",
         "sodiumConfidence": "high",
@@ -243,8 +222,7 @@
           "yogurt"
         ],
         "assumptions": [
-          "Low-fat plain yogurt",
-          "Unsalted pistachios"
+          "Low-fat plain yogurt"
         ],
         "estimatedAt": "2026-12-06"
       }
@@ -324,11 +302,11 @@
       }
     },
     {
-      "id": "oatmeal-apple-cinnamon-fri",
+      "id": "oatmeal-banana-fri",
       "day": "Fri",
       "slot": "breakfast",
       "role": "side",
-      "title": "Microwave oatmeal with apple, cinnamon and walnuts",
+      "title": "Microwave oatmeal with banana and cinnamon",
       "source": "",
       "sourceUrl": "",
       "cuisine": "mediterranean",
@@ -350,11 +328,11 @@
           "note": ""
         },
         {
-          "item": "apple",
+          "item": "banana",
           "qty": 0.5,
           "unit": "",
           "category": "produce",
-          "note": "diced, cooked in with the oats"
+          "note": "sliced"
         },
         {
           "item": "ground cinnamon",
@@ -368,30 +346,23 @@
           "qty": 1,
           "unit": "tbsp",
           "category": "pantry",
-          "note": ""
-        },
-        {
-          "item": "honey",
-          "qty": 1,
-          "unit": "tsp",
-          "category": "pantry",
-          "note": "or maple"
+          "note": "optional"
         }
       ],
-      "notes": "Stir the diced apple and cinnamon into 1/2 cup oats + 1 cup water, microwave 2-3 min; walnuts and a little honey on top. No salt.",
+      "notes": "1/2 cup oats + 1 cup water, microwave 2-3 min in a big bowl; banana, cinnamon and walnuts on top. No salt.",
       "nutrition": {
         "perServing": {
-          "calories": 265,
+          "calories": 250,
           "proteinG": 6,
-          "carbsG": 43,
+          "carbsG": 41,
           "fatG": 7,
           "saturatedFatG": 1,
           "fiberG": 6,
           "sodiumMg": 0,
-          "potassiumMg": 280
+          "potassiumMg": 360
         },
         "servings": 1,
-        "servingDescription": "1 bowl (1/2 cup dry oats) with half an apple and walnuts",
+        "servingDescription": "1 bowl (1/2 cup dry oats) with half a banana",
         "method": "estimated",
         "confidence": "high",
         "sodiumConfidence": "high",

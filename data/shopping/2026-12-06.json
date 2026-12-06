@@ -1,23 +1,11 @@
 {
   "weekOf": "2026-12-06",
-  "generatedAt": "2026-12-06T22:57:57.064Z",
+  "generatedAt": "2026-12-06T22:59:29.901Z",
   "targetServings": null,
   "sections": [
     {
       "category": "produce",
       "items": [
-        {
-          "item": "apple",
-          "qty": 0.5,
-          "dim": "",
-          "unitLabel": "",
-          "category": "produce",
-          "fromMeals": [
-            "Microwave oatmeal with apple, cinnamon and walnuts"
-          ],
-          "hasUnquantified": false,
-          "unit": ""
-        },
         {
           "item": "baby bella mushrooms",
           "qty": 8,
@@ -56,7 +44,7 @@
         },
         {
           "item": "banana",
-          "qty": 0.5,
+          "qty": 1,
           "dim": "",
           "unitLabel": "",
           "category": "produce",
@@ -192,7 +180,7 @@
         },
         {
           "item": "frozen or fresh blueberries",
-          "qty": 0.5,
+          "qty": 1.5,
           "dim": "vol",
           "unitLabel": "cup",
           "category": "produce",
@@ -269,35 +257,10 @@
           "unitLabel": "",
           "category": "produce",
           "fromMeals": [
-            "Yogurt bowl: pomegranate, pistachio and orange zest",
             "Honey Glazed Carrots with Orange and Cumin"
           ],
-          "hasUnquantified": true,
-          "unit": ""
-        },
-        {
-          "item": "pear",
-          "qty": 0.5,
-          "dim": "",
-          "unitLabel": "",
-          "category": "produce",
-          "fromMeals": [
-            "Yogurt bowl: pear, walnut, cinnamon and flax"
-          ],
           "hasUnquantified": false,
           "unit": ""
-        },
-        {
-          "item": "pomegranate arils",
-          "qty": 0.25,
-          "dim": "vol",
-          "unitLabel": "cup",
-          "category": "produce",
-          "fromMeals": [
-            "Yogurt bowl: pomegranate, pistachio and orange zest"
-          ],
-          "hasUnquantified": false,
-          "unit": "cup"
         },
         {
           "item": "red bell peppers",
@@ -427,8 +390,6 @@
           "unitLabel": "cup",
           "category": "dairy",
           "fromMeals": [
-            "Yogurt bowl: pear, walnut, cinnamon and flax",
-            "Yogurt bowl: pomegranate, pistachio and orange zest",
             "Yogurt bowl: blueberries, walnuts and honey"
           ],
           "hasUnquantified": false,
@@ -477,28 +438,13 @@
           "unit": "cup"
         },
         {
-          "item": "ground flaxseed",
-          "qty": 1,
-          "dim": "vol",
-          "unitLabel": "tbsp",
-          "category": "pantry",
-          "fromMeals": [
-            "Yogurt bowl: pear, walnut, cinnamon and flax"
-          ],
-          "hasUnquantified": false,
-          "unit": "tbsp"
-        },
-        {
           "item": "honey",
-          "qty": 2.33,
+          "qty": 2,
           "dim": "vol",
           "unitLabel": "tsp",
           "category": "pantry",
           "fromMeals": [
-            "Yogurt bowl: pear, walnut, cinnamon and flax",
-            "Yogurt bowl: pomegranate, pistachio and orange zest",
             "Yogurt bowl: blueberries, walnuts and honey",
-            "Microwave oatmeal with apple, cinnamon and walnuts",
             "Honey Glazed Carrots with Orange and Cumin"
           ],
           "hasUnquantified": false,
@@ -523,8 +469,7 @@
           "unitLabel": "cup",
           "category": "pantry",
           "fromMeals": [
-            "Microwave oatmeal with banana and cinnamon",
-            "Microwave oatmeal with apple, cinnamon and walnuts"
+            "Microwave oatmeal with banana and cinnamon"
           ],
           "hasUnquantified": false,
           "unit": "cup"
@@ -566,31 +511,17 @@
           "unit": "tbsp"
         },
         {
-          "item": "unsalted shelled pistachios",
-          "qty": 1,
+          "item": "walnuts",
+          "qty": 5,
           "dim": "vol",
           "unitLabel": "tbsp",
           "category": "pantry",
           "fromMeals": [
-            "Yogurt bowl: pomegranate, pistachio and orange zest"
+            "Yogurt bowl: blueberries, walnuts and honey",
+            "Microwave oatmeal with banana and cinnamon"
           ],
           "hasUnquantified": false,
           "unit": "tbsp"
-        },
-        {
-          "item": "walnuts",
-          "qty": 0.25,
-          "dim": "vol",
-          "unitLabel": "tbsp",
-          "category": "pantry",
-          "fromMeals": [
-            "Yogurt bowl: pear, walnut, cinnamon and flax",
-            "Microwave oatmeal with banana and cinnamon",
-            "Yogurt bowl: blueberries, walnuts and honey",
-            "Microwave oatmeal with apple, cinnamon and walnuts"
-          ],
-          "hasUnquantified": false,
-          "unit": "cup"
         },
         {
           "item": "whole-wheat couscous",
@@ -795,9 +726,7 @@
           "unitLabel": "",
           "category": "spices",
           "fromMeals": [
-            "Yogurt bowl: pear, walnut, cinnamon and flax",
-            "Microwave oatmeal with banana and cinnamon",
-            "Microwave oatmeal with apple, cinnamon and walnuts"
+            "Microwave oatmeal with banana and cinnamon"
           ],
           "hasUnquantified": true,
           "unit": ""
@@ -983,5 +912,5 @@
       "cookbook": true
     }
   ],
-  "totalItems": 71
+  "totalItems": 66
 }
