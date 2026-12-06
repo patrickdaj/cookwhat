@@ -10,7 +10,7 @@
       "day": "Sun",
       "slot": "dinner",
       "role": "main",
-      "title": "Veggie pizza, 2 slices, outer crust left (mom's birthday)",
+      "title": "Wiseguys veggie pizza, 2 slices, no Parmesan, outer crust left (mom's birthday)",
       "source": "Birthday dinner",
       "sourceUrl": "",
       "cuisine": "italian",
@@ -26,17 +26,17 @@
       "notes": "Your mom's birthday: a celebration night, so no sodium target warning. Two slices of a large veggie pizza, outer crust edge left on the plate.",
       "nutrition": {
         "perServing": {
-          "calories": 480,
-          "proteinG": 20,
+          "calories": 460,
+          "proteinG": 19,
           "carbsG": 52,
-          "fatG": 20,
-          "saturatedFatG": 9,
+          "fatG": 19,
+          "saturatedFatG": 8,
           "fiberG": 4,
-          "sodiumMg": 1100,
+          "sodiumMg": 1000,
           "potassiumMg": 440
         },
         "servings": 1,
-        "servingDescription": "2 slices of a large veggie pizza without the outer crust edge",
+        "servingDescription": "2 slices of a large veggie pizza, no Parmesan, without the outer crust edge",
         "method": "estimated",
         "confidence": "low",
         "sodiumConfidence": "low",
@@ -47,7 +47,8 @@
         ],
         "assumptions": [
           "Typical large (14-inch) veggie slice about 280 kcal and 640 mg; leaving the outer crust edge takes off about 15%",
-          "Restaurant pizza varies a lot"
+          "Restaurant pizza varies a lot",
+          "No Parmesan on top saves about 50 mg a slice"
         ],
         "estimatedAt": "2026-12-06"
       }
@@ -57,7 +58,7 @@
       "day": "Sun",
       "slot": "dinner",
       "role": "side",
-      "title": "Greek salad, no feta or olives, dressing on the side",
+      "title": "Wiseguys Greek salad, no feta or olives, dressing on the side",
       "source": "Birthday dinner",
       "sourceUrl": "",
       "cuisine": "greek",
@@ -70,7 +71,7 @@
       "totalTimeMin": 0,
       "servings": 1,
       "ingredients": [],
-      "notes": "Cucumber, tomato, peppers and onion; about a tablespoon of the dressing used.",
+      "notes": "Romaine, tomato and red onion with Greek vinaigrette on the side; feta and Kalamatas left off. Pepperoncini and croutons add about 250 mg if they stay on.",
       "nutrition": {
         "perServing": {
           "calories": 110,
@@ -92,7 +93,8 @@
         ],
         "assumptions": [
           "About 1 tbsp of a red-wine vinaigrette used",
-          "No feta, no olives"
+          "No feta, no olives",
+          "Pepperoncini and croutons left off"
         ],
         "estimatedAt": "2026-12-06"
       }
