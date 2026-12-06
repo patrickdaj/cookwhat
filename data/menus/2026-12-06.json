@@ -442,15 +442,15 @@
       }
     },
     {
-      "id": "halibut-chermoula-tue",
+      "id": "snapper-chermoula-tue",
       "day": "Tue",
       "slot": "dinner",
       "role": "main",
-      "title": "Pan-Roasted Halibut with Chermoula",
+      "title": "Pan-Roasted Red Snapper with Chermoula",
       "source": "The Complete Mediterranean Cookbook (America's Test Kitchen) — p.250",
       "sourceUrl": "",
       "cuisine": "moroccan",
-      "protein": "halibut",
+      "protein": "snapper",
       "tags": [
         "book",
         "uncooked",
@@ -462,11 +462,11 @@
       "servings": 2,
       "ingredients": [
         {
-          "item": "skin-on halibut fillets",
+          "item": "skin-on red snapper fillets",
           "qty": 2,
           "unit": "",
           "category": "meat-seafood",
-          "note": "about 6 oz each, 1 to 1 1/2 inches thick (the book uses two big steaks for 4); cod works too"
+          "note": "about 6 oz each; the book's halibut recipe made with snapper (sea bass or cod also work)"
         },
         {
           "item": "fresh cilantro",
@@ -518,11 +518,11 @@
           "note": "in the chermoula; half the half batch's 1/4 tsp"
         }
       ],
-      "notes": "Fresh fish for two. Half the book's chermoula, no cayenne (Jami). Chermoula first: process cilantro, 2 1/2 tbsp oil, lemon juice, garlic, cumin, paprika and the 1/8 tsp salt until smooth. Oven 325°F. Pat the fish dry, pepper only (to taste means none). Sear skin-side up in 1 tbsp oil in an ovensafe nonstick skillet until well browned, about 5 min; flip gently with two spatulas; into the oven 6-9 min to 140°F. Rest 5 min, chermoula over the top. Salted light (1/8 tsp in the chermoula): Jami, salt at the table.",
+      "notes": "The book's halibut recipe made with red snapper. Fresh fish for two. Half the book's chermoula, no cayenne (Jami). Chermoula first: process cilantro, 2 1/2 tbsp oil, lemon juice, garlic, cumin, paprika and the 1/8 tsp salt until smooth. Oven 325°F. Pat the fish dry, pepper only (to taste means none). Sear skin-side up in 1 tbsp oil in an ovensafe nonstick skillet until well browned, about 5 min; flip gently with two spatulas; into the oven 4-6 min to 140°F (snapper fillets are thinner than halibut steaks). Rest 5 min, chermoula over the top. Salted light (1/8 tsp in the chermoula): Jami, salt at the table.",
       "nutrition": {
         "perServing": {
-          "calories": 330,
-          "proteinG": 32,
+          "calories": 340,
+          "proteinG": 35,
           "carbsG": 2,
           "fatG": 22,
           "saturatedFatG": 3,
@@ -531,18 +531,19 @@
           "potassiumMg": 950
         },
         "servings": 2,
-        "servingDescription": "1 halibut fillet (6 oz raw) with half the chermoula",
+        "servingDescription": "1 snapper fillet (6 oz raw) with half the chermoula",
         "method": "estimated",
         "confidence": "medium",
         "sodiumConfidence": "medium",
         "sodiumDrivers": [
           "table salt in the chermoula (1/8 tsp)",
-          "halibut"
+          "red snapper"
         ],
         "assumptions": [
           "About half the searing oil left in the pan",
           "About 80% of the chermoula eaten",
-          "No salt on the fish"
+          "No salt on the fish",
+          "Red snapper in place of halibut"
         ],
         "estimatedAt": "2026-12-06"
       }

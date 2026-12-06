@@ -1,6 +1,6 @@
 {
   "weekOf": "2026-12-06",
-  "generatedAt": "2026-12-06T22:35:19.196Z",
+  "generatedAt": "2026-12-06T22:52:07.434Z",
   "targetServings": null,
   "sections": [
     {
@@ -85,7 +85,7 @@
           "unitLabel": "bunch",
           "category": "produce",
           "fromMeals": [
-            "Pan-Roasted Halibut with Chermoula"
+            "Pan-Roasted Red Snapper with Chermoula"
           ],
           "hasUnquantified": false,
           "unit": "bunch"
@@ -174,7 +174,7 @@
           "category": "produce",
           "fromMeals": [
             "Braised Chicken with Mushrooms and Tomatoes",
-            "Pan-Roasted Halibut with Chermoula",
+            "Pan-Roasted Red Snapper with Chermoula",
             "Roasted Pork Tenderloin with Herb and Pistachio Salsa",
             "Greek Salmon",
             "Spanakorizo (Greek Spinach Rice)",
@@ -216,7 +216,7 @@
           "unitLabel": "",
           "category": "produce",
           "fromMeals": [
-            "Pan-Roasted Halibut with Chermoula",
+            "Pan-Roasted Red Snapper with Chermoula",
             "Roasted Pork Tenderloin with Herb and Pistachio Salsa",
             "Kisir (Turkish Bulgur Salad)",
             "Greek Salmon",
@@ -343,13 +343,13 @@
           "unit": ""
         },
         {
-          "item": "skin-on halibut fillets",
+          "item": "skin-on red snapper fillets",
           "qty": 2,
           "dim": "",
           "unitLabel": "",
           "category": "meat-seafood",
           "fromMeals": [
-            "Pan-Roasted Halibut with Chermoula"
+            "Pan-Roasted Red Snapper with Chermoula"
           ],
           "hasUnquantified": false,
           "unit": ""
@@ -671,7 +671,7 @@
           "unitLabel": "tsp",
           "category": "spices",
           "fromMeals": [
-            "Pan-Roasted Halibut with Chermoula",
+            "Pan-Roasted Red Snapper with Chermoula",
             "Kisir (Turkish Bulgur Salad)",
             "Lemony Roasted Baby Potatoes"
           ],
@@ -709,7 +709,7 @@
           "unitLabel": "tsp",
           "category": "spices",
           "fromMeals": [
-            "Pan-Roasted Halibut with Chermoula"
+            "Pan-Roasted Red Snapper with Chermoula"
           ],
           "hasUnquantified": false,
           "unit": "tsp"
