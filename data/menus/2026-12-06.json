@@ -1,0 +1,1545 @@
+{
+  "weekOf": "2026-12-06",
+  "createdAt": "2026-12-06T17:02:20.648Z",
+  "status": "set",
+  "servingsDefault": 2,
+  "nutritionSchemaVersion": 1,
+  "meals": [
+    {
+      "id": "braised-chicken-mushrooms-mon",
+      "day": "Mon",
+      "slot": "dinner",
+      "role": "main",
+      "title": "Braised Chicken with Mushrooms and Tomatoes",
+      "source": "The Complete Mediterranean Cookbook (America's Test Kitchen) — p.296",
+      "sourceUrl": "",
+      "cuisine": "italian",
+      "protein": "chicken",
+      "tags": [
+        "book",
+        "uncooked",
+        "batch",
+        "cooked-sunday",
+        "leftover-night"
+      ],
+      "activeTimeMin": 30,
+      "totalTimeMin": 75,
+      "servings": 4,
+      "ingredients": [
+        {
+          "item": "bone-in chicken thighs",
+          "qty": 4,
+          "unit": "",
+          "category": "meat-seafood",
+          "note": "5-7 oz each, trimmed (half the book's 8); you have them"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 0.5,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "yellow onion",
+          "qty": 0.5,
+          "unit": "",
+          "category": "produce",
+          "note": "chopped"
+        },
+        {
+          "item": "portobello mushroom caps",
+          "qty": 6,
+          "unit": "oz",
+          "category": "produce",
+          "note": "3/4-inch pieces"
+        },
+        {
+          "item": "garlic",
+          "qty": 2,
+          "unit": "clove",
+          "category": "produce",
+          "note": "minced"
+        },
+        {
+          "item": "fresh thyme",
+          "qty": 1,
+          "unit": "tsp",
+          "category": "produce",
+          "note": "minced"
+        },
+        {
+          "item": "fresh sage",
+          "qty": 1,
+          "unit": "tsp",
+          "category": "produce",
+          "note": "minced, stirred in at the end"
+        },
+        {
+          "item": "all-purpose flour",
+          "qty": 0.75,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "dry red wine",
+          "qty": 0.75,
+          "unit": "cup",
+          "category": "beverages",
+          "note": ""
+        },
+        {
+          "item": "low-sodium chicken broth",
+          "qty": 0.25,
+          "unit": "cup",
+          "category": "canned",
+          "note": ""
+        },
+        {
+          "item": "Mutti low-sodium baby Roma tomatoes",
+          "qty": 1,
+          "unit": "cup",
+          "category": "canned",
+          "note": "lightly drained"
+        },
+        {
+          "item": "Diamond Crystal kosher salt",
+          "qty": 0.25,
+          "unit": "tsp",
+          "category": "spices",
+          "note": "with the onions and mushrooms; about half the book's salt"
+        }
+      ],
+      "notes": "Cooked Sunday at lunchtime (it didn't happen Friday), eaten Monday: therapy night, and the week's one leftover dinner together. Two servings Monday dinner, two for your Tue and Wed lunches. Oven 300°F; pat thighs dry, pepper only. Brown skin-side down in the oil 5-6 min a side; plate and DISCARD THE SKIN; pour off all but about 1/2 tbsp fat. Onion, mushrooms and the 1/4 tsp kosher salt 6-8 min; garlic and thyme 30 sec; flour 1 min; whisk in the wine; broth and tomatoes; nestle the thighs, cover, oven 35-40 min to 195°F. Stir in sage. Reheat Monday covered on the stove 15-20 min. No Parmesan rind (Jami). Salted light (1/4 tsp kosher in the pot): Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 240,
+          "proteinG": 23,
+          "carbsG": 10,
+          "fatG": 11,
+          "saturatedFatG": 3,
+          "fiberG": 2,
+          "sodiumMg": 220,
+          "potassiumMg": 900
+        },
+        "servings": 4,
+        "servingDescription": "1 skinless thigh with about 1/2 cup mushroom-tomato sauce",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "Diamond Crystal kosher salt (1/4 tsp)",
+          "chicken thighs",
+          "Mutti low-sodium tomatoes"
+        ],
+        "assumptions": [
+          "Skin discarded after browning",
+          "Mutti low-sodium tomatoes at 85 mg per 1/2 cup",
+          "No salt on the chicken"
+        ],
+        "estimatedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "one-pan-barley-mushrooms-peas-mon",
+      "day": "Mon",
+      "slot": "dinner",
+      "role": "side",
+      "title": "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/one-pan-farro-recipe-with-mushrooms-and-peas/",
+      "cuisine": "italian",
+      "protein": "vegetarian",
+      "tags": [
+        "web",
+        "carb",
+        "whole-grain",
+        "cooked-sunday",
+        "substitution"
+      ],
+      "activeTimeMin": 10,
+      "totalTimeMin": 50,
+      "servings": 4,
+      "ingredients": [
+        {
+          "item": "pearled barley",
+          "qty": 1,
+          "unit": "cup",
+          "category": "pantry",
+          "note": "in place of the recipe's farro; any grocery, near the rice and dried beans"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 1.5,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "green onions",
+          "qty": 3,
+          "unit": "",
+          "category": "produce",
+          "note": "chopped"
+        },
+        {
+          "item": "baby bella mushrooms",
+          "qty": 8,
+          "unit": "oz",
+          "category": "produce",
+          "note": "sliced; you have mushrooms"
+        },
+        {
+          "item": "frozen peas",
+          "qty": 1,
+          "unit": "cup",
+          "category": "frozen",
+          "note": "you have them"
+        },
+        {
+          "item": "garlic",
+          "qty": 1,
+          "unit": "clove",
+          "category": "produce",
+          "note": "chopped"
+        },
+        {
+          "item": "sweet paprika",
+          "qty": 1,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "fresh thyme",
+          "qty": 2,
+          "unit": "sprig",
+          "category": "produce",
+          "note": "leaves only"
+        },
+        {
+          "item": "low-sodium chicken broth",
+          "qty": 3,
+          "unit": "cup",
+          "category": "canned",
+          "note": "boiling; barley needs more liquid than farro"
+        },
+        {
+          "item": "fresh mint",
+          "qty": 0.25,
+          "unit": "cup",
+          "category": "produce",
+          "note": "chopped, optional"
+        }
+      ],
+      "notes": "The farro recipe's method with pearled barley, since there's no farro. Green onions, mushrooms and peas in the oil 3-4 min; garlic; barley, paprika and thyme 4-5 min. Add 3 cups boiling low-sodium broth, cover on medium-low 35-40 min until tender (add a splash of water if it dries out; drain any extra). Mint at the end. Make it alongside the braise today. No barley? Whole-wheat couscous with the same mushrooms and peas: sauté them, add 1 cup couscous and 1 cup boiling broth, cover off the heat 7 min. No Parmesan, no salt: Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 270,
+          "proteinG": 9,
+          "carbsG": 46,
+          "fatG": 6,
+          "saturatedFatG": 1,
+          "fiberG": 10,
+          "sodiumMg": 150,
+          "potassiumMg": 400
+        },
+        "servings": 4,
+        "servingDescription": "About 1 cup barley with mushrooms and peas",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "low-sodium chicken broth",
+          "frozen peas"
+        ],
+        "assumptions": [
+          "1 cup pearled barley over 4 servings",
+          "3 cups low-sodium broth (about 140 mg a cup), mostly absorbed",
+          "No salt, no Parmesan"
+        ],
+        "estimatedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "halibut-chermoula-tue",
+      "day": "Tue",
+      "slot": "dinner",
+      "role": "main",
+      "title": "Pan-Roasted Halibut with Chermoula",
+      "source": "The Complete Mediterranean Cookbook (America's Test Kitchen) — p.250",
+      "sourceUrl": "",
+      "cuisine": "moroccan",
+      "protein": "halibut",
+      "tags": [
+        "book",
+        "uncooked",
+        "weeknight",
+        "fresh-fish"
+      ],
+      "activeTimeMin": 25,
+      "totalTimeMin": 30,
+      "servings": 2,
+      "ingredients": [
+        {
+          "item": "skin-on halibut fillets",
+          "qty": 2,
+          "unit": "",
+          "category": "meat-seafood",
+          "note": "about 6 oz each, 1 to 1 1/2 inches thick (the book uses two big steaks for 4); cod works too"
+        },
+        {
+          "item": "fresh cilantro",
+          "qty": 0.25,
+          "unit": "cup",
+          "category": "produce",
+          "note": "leaves, for the chermoula"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 3.5,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": "2 1/2 tbsp chermoula + 1 tbsp to sear"
+        },
+        {
+          "item": "lemon",
+          "qty": 1,
+          "unit": "",
+          "category": "produce",
+          "note": "1 1/2 tbsp juice"
+        },
+        {
+          "item": "garlic",
+          "qty": 2,
+          "unit": "clove",
+          "category": "produce",
+          "note": "minced"
+        },
+        {
+          "item": "ground cumin",
+          "qty": 0.5,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "paprika",
+          "qty": 0.25,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "table salt",
+          "qty": 0.125,
+          "unit": "tsp",
+          "category": "spices",
+          "note": "in the chermoula; half the half batch's 1/4 tsp"
+        }
+      ],
+      "notes": "Fresh fish for two. Half the book's chermoula, no cayenne (Jami). Chermoula first: process cilantro, 2 1/2 tbsp oil, lemon juice, garlic, cumin, paprika and the 1/8 tsp salt until smooth. Oven 325°F. Pat the fish dry, pepper only (to taste means none). Sear skin-side up in 1 tbsp oil in an ovensafe nonstick skillet until well browned, about 5 min; flip gently with two spatulas; into the oven 6-9 min to 140°F. Rest 5 min, chermoula over the top. Salted light (1/8 tsp in the chermoula): Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 330,
+          "proteinG": 32,
+          "carbsG": 2,
+          "fatG": 22,
+          "saturatedFatG": 3,
+          "fiberG": 0,
+          "sodiumMg": 260,
+          "potassiumMg": 950
+        },
+        "servings": 2,
+        "servingDescription": "1 halibut fillet (6 oz raw) with half the chermoula",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "table salt in the chermoula (1/8 tsp)",
+          "halibut"
+        ],
+        "assumptions": [
+          "About half the searing oil left in the pan",
+          "About 80% of the chermoula eaten",
+          "No salt on the fish"
+        ],
+        "estimatedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "braise-barley-lunch-tue",
+      "day": "Tue",
+      "slot": "lunch",
+      "role": "side",
+      "title": "Braised chicken + barley (Monday leftovers)",
+      "source": "Leftovers: ATK p.296 braise and the barley",
+      "sourceUrl": "",
+      "cuisine": "mediterranean",
+      "protein": "chicken",
+      "tags": [
+        "leftover",
+        "just-him"
+      ],
+      "activeTimeMin": 3,
+      "totalTimeMin": 5,
+      "servings": 1,
+      "ingredients": [],
+      "notes": "Reheat covered with a splash of water.",
+      "nutrition": {
+        "perServing": {
+          "calories": 510,
+          "proteinG": 32,
+          "carbsG": 56,
+          "fatG": 17,
+          "saturatedFatG": 4,
+          "fiberG": 12,
+          "sodiumMg": 370,
+          "potassiumMg": 1300
+        },
+        "servings": 1,
+        "servingDescription": "1 thigh with sauce and about 1 cup barley",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "chicken thighs",
+          "kosher salt in the braise",
+          "low-sodium broth"
+        ],
+        "assumptions": [
+          "Same per-serving numbers as Monday's braise and barley entries"
+        ],
+        "estimatedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "honey-glazed-carrots-tue",
+      "day": "Tue",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Honey Glazed Carrots with Orange and Cumin",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/honey-glazed-carrots-with-orange-and-cumin/",
+      "cuisine": "moroccan",
+      "protein": "vegetarian",
+      "tags": [
+        "web",
+        "new",
+        "veg"
+      ],
+      "activeTimeMin": 10,
+      "totalTimeMin": 40,
+      "servings": 2,
+      "ingredients": [
+        {
+          "item": "carrots",
+          "qty": 1,
+          "unit": "lb",
+          "category": "produce",
+          "note": "half the recipe"
+        },
+        {
+          "item": "orange",
+          "qty": 1,
+          "unit": "",
+          "category": "produce",
+          "note": "zest + 2 tbsp juice; you have oranges"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 1,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "honey",
+          "qty": 1,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "cumin seeds",
+          "qty": 1,
+          "unit": "tsp",
+          "category": "spices",
+          "note": "or 3/4 tsp ground cumin"
+        },
+        {
+          "item": "Aleppo pepper",
+          "qty": 0.25,
+          "unit": "tsp",
+          "category": "spices",
+          "note": "optional; mild, or leave out (Jami)"
+        }
+      ],
+      "notes": "Oven 425°F (roast these first, then drop to 325°F for the fish). Peel, cut into 2-inch pieces, halve thick ones. Whisk orange zest and juice, oil, honey, cumin and pepper; toss; roast in one layer 30-40 min, tossing halfway. No salt (the recipe's pinch is unmeasured, so none): Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 190,
+          "proteinG": 2,
+          "carbsG": 32,
+          "fatG": 7,
+          "saturatedFatG": 1,
+          "fiberG": 6,
+          "sodiumMg": 160,
+          "potassiumMg": 760
+        },
+        "servings": 2,
+        "servingDescription": "Half a pound of glazed carrots, about 1 cup",
+        "method": "estimated",
+        "confidence": "high",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "carrots"
+        ],
+        "assumptions": [
+          "No added salt",
+          "Half batch split two ways"
+        ],
+        "estimatedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "simple-couscous-tue",
+      "day": "Tue",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Simple Couscous (whole-wheat)",
+      "source": "The Complete Mediterranean Cookbook (America's Test Kitchen) — p.161",
+      "sourceUrl": "",
+      "cuisine": "moroccan",
+      "protein": "vegetarian",
+      "tags": [
+        "book",
+        "carb",
+        "weeknight",
+        "quick"
+      ],
+      "activeTimeMin": 5,
+      "totalTimeMin": 12,
+      "servings": 2,
+      "ingredients": [
+        {
+          "item": "whole-wheat couscous",
+          "qty": 0.75,
+          "unit": "cup",
+          "category": "pantry",
+          "note": "the box at home"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 0.75,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        }
+      ],
+      "notes": "Toast the couscous in the oil 3-5 min; 3/4 cup water (instead of broth), simmer, cover, off heat 7 min; fluff. No salt: Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 280,
+          "proteinG": 8,
+          "carbsG": 46,
+          "fatG": 5,
+          "saturatedFatG": 1,
+          "fiberG": 6,
+          "sodiumMg": 10,
+          "potassiumMg": 160
+        },
+        "servings": 2,
+        "servingDescription": "About 1 cup couscous",
+        "method": "estimated",
+        "confidence": "high",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "whole-wheat couscous"
+        ],
+        "assumptions": [
+          "Water instead of broth; no salt"
+        ],
+        "estimatedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "lamb-kofte-wed",
+      "day": "Wed",
+      "slot": "dinner",
+      "role": "main",
+      "title": "Grilled Lamb Kofte",
+      "source": "The Complete Mediterranean Cookbook (America's Test Kitchen) — p.321",
+      "sourceUrl": "",
+      "cuisine": "turkish",
+      "protein": "lamb",
+      "tags": [
+        "book",
+        "uncooked",
+        "weeknight",
+        "red-meat-night",
+        "lunch-leftovers",
+        "freezer-friendly"
+      ],
+      "activeTimeMin": 30,
+      "totalTimeMin": 95,
+      "servings": 6,
+      "ingredients": [
+        {
+          "item": "ground lamb",
+          "qty": 1.5,
+          "unit": "lb",
+          "category": "meat-seafood",
+          "note": "buy Sunday and freeze; fridge Tuesday night"
+        },
+        {
+          "item": "pine nuts",
+          "qty": 0.5,
+          "unit": "cup",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "garlic",
+          "qty": 4,
+          "unit": "clove",
+          "category": "produce",
+          "note": "smashed"
+        },
+        {
+          "item": "sweet smoked paprika",
+          "qty": 1.5,
+          "unit": "tsp",
+          "category": "spices",
+          "note": "the book says hot; sweet for Jami"
+        },
+        {
+          "item": "table salt",
+          "qty": 0.5,
+          "unit": "tsp",
+          "category": "spices",
+          "note": "half the book's 1 tsp"
+        },
+        {
+          "item": "ground cumin",
+          "qty": 1,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "ground coriander",
+          "qty": 0.25,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "ground cloves",
+          "qty": 0.25,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "ground nutmeg",
+          "qty": 0.125,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "ground cinnamon",
+          "qty": 0.125,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "yellow onion",
+          "qty": 1,
+          "unit": "",
+          "category": "produce",
+          "note": "grated and drained (1/2 cup)"
+        },
+        {
+          "item": "fresh parsley",
+          "qty": 0.33,
+          "unit": "cup",
+          "category": "produce",
+          "note": "minced"
+        },
+        {
+          "item": "fresh mint",
+          "qty": 0.33,
+          "unit": "cup",
+          "category": "produce",
+          "note": "minced"
+        },
+        {
+          "item": "unflavored gelatin",
+          "qty": 1.5,
+          "unit": "tsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "metal skewers",
+          "qty": 8,
+          "unit": "",
+          "category": "other",
+          "note": "12-inch; or shape into logs and broil"
+        }
+      ],
+      "notes": "This week's one red-meat night. Makes 8 skewers: 2 tonight (about 1 1/3 each), 2 for your Thu and Fri lunches, 2 to freeze for lunches. Morning or lunch: process pine nuts, garlic, paprika, salt and spices to a paste; knead with lamb, onion, parsley, mint and gelatin 2 min; shape 8 five-inch logs on skewers; fridge at least 1 hour. Gas grill on high 15 min (or broiler, rack 4 in from the element); grill 4-7 min, flip, 4-7 min more to 160°F. Serve with the tahini-yogurt sauce and kisir. Salted light (1/2 tsp table salt in 1 1/2 lb): Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 330,
+          "proteinG": 23,
+          "carbsG": 3,
+          "fatG": 25,
+          "saturatedFatG": 8,
+          "fiberG": 1,
+          "sodiumMg": 260,
+          "potassiumMg": 330
+        },
+        "servings": 6,
+        "servingDescription": "1 1/3 kofte skewers (about 3 oz cooked lamb)",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "table salt (1/2 tsp in the batch)",
+          "ground lamb",
+          "pine nuts"
+        ],
+        "assumptions": [
+          "1 1/2 lb ground lamb over 6 servings; about a quarter of the fat renders out",
+          "Half the book's salt; sweet smoked paprika instead of hot"
+        ],
+        "estimatedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "braise-barley-lunch-wed",
+      "day": "Wed",
+      "slot": "lunch",
+      "role": "side",
+      "title": "Braised chicken + barley (Monday leftovers)",
+      "source": "Leftovers: ATK p.296 braise and the barley",
+      "sourceUrl": "",
+      "cuisine": "mediterranean",
+      "protein": "chicken",
+      "tags": [
+        "leftover",
+        "just-him"
+      ],
+      "activeTimeMin": 3,
+      "totalTimeMin": 5,
+      "servings": 1,
+      "ingredients": [],
+      "notes": "Reheat covered with a splash of water.",
+      "nutrition": {
+        "perServing": {
+          "calories": 510,
+          "proteinG": 32,
+          "carbsG": 56,
+          "fatG": 17,
+          "saturatedFatG": 4,
+          "fiberG": 12,
+          "sodiumMg": 370,
+          "potassiumMg": 1300
+        },
+        "servings": 1,
+        "servingDescription": "1 thigh with sauce and about 1 cup barley",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "chicken thighs",
+          "kosher salt in the braise",
+          "low-sodium broth"
+        ],
+        "assumptions": [
+          "Same per-serving numbers as Monday's braise and barley entries"
+        ],
+        "estimatedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "kisir-bulgur-salad-wed",
+      "day": "Wed",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Kisir (Turkish Bulgur Salad)",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/kisir-bulgur-salad/",
+      "cuisine": "turkish",
+      "protein": "vegetarian",
+      "tags": [
+        "web",
+        "new",
+        "carb",
+        "veg",
+        "make-ahead"
+      ],
+      "activeTimeMin": 20,
+      "totalTimeMin": 45,
+      "servings": 4,
+      "ingredients": [
+        {
+          "item": "fine bulgur",
+          "qty": 1,
+          "unit": "cup",
+          "category": "pantry",
+          "note": "fine or extra fine (half the recipe)"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 2,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "tomato paste",
+          "qty": 3,
+          "unit": "tbsp",
+          "category": "canned",
+          "note": "2 tbsp + 1 more in place of the Turkish red pepper paste"
+        },
+        {
+          "item": "sweet paprika",
+          "qty": 0.5,
+          "unit": "tsp",
+          "category": "spices",
+          "note": "with the extra tomato paste, in place of the pepper paste"
+        },
+        {
+          "item": "ground cumin",
+          "qty": 0.25,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "pomegranate molasses",
+          "qty": 1,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "lemon",
+          "qty": 0.5,
+          "unit": "",
+          "category": "produce",
+          "note": "juiced"
+        },
+        {
+          "item": "green onions",
+          "qty": 3,
+          "unit": "",
+          "category": "produce",
+          "note": "finely chopped"
+        },
+        {
+          "item": "Roma tomatoes",
+          "qty": 2,
+          "unit": "",
+          "category": "produce",
+          "note": "diced"
+        },
+        {
+          "item": "fresh parsley",
+          "qty": 0.5,
+          "unit": "cup",
+          "category": "produce",
+          "note": "chopped"
+        }
+      ],
+      "notes": "Covers the carb and the vegetable. Half the recipe: pour 1 cup boiling water over the bulgur, cover until absorbed. Warm the oil with the tomato paste, paprika and cumin until melted together; stir into the bulgur with the pomegranate molasses and lemon. Cool, then fold in green onions, tomatoes and parsley. No Turkish pepper paste (salty and hot) and no Urfa (Jami; put flakes on the table). Keeps 3-4 days for your lunches. No salt (the recipe's dash is unmeasured, so none): Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 210,
+          "proteinG": 5,
+          "carbsG": 33,
+          "fatG": 8,
+          "saturatedFatG": 1,
+          "fiberG": 7,
+          "sodiumMg": 40,
+          "potassiumMg": 350
+        },
+        "servings": 4,
+        "servingDescription": "About 3/4 cup kisir",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "tomato paste",
+          "pomegranate molasses"
+        ],
+        "assumptions": [
+          "Turkish pepper paste left out",
+          "No added salt"
+        ],
+        "estimatedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "tahini-yogurt-sauce-wed",
+      "day": "Wed",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Tahini-Yogurt Sauce",
+      "source": "The Complete Mediterranean Cookbook (America's Test Kitchen) — p.233",
+      "sourceUrl": "",
+      "cuisine": "turkish",
+      "protein": "vegetarian",
+      "tags": [
+        "book",
+        "uncooked",
+        "sauce",
+        "make-ahead"
+      ],
+      "activeTimeMin": 5,
+      "totalTimeMin": 35,
+      "servings": 6,
+      "ingredients": [
+        {
+          "item": "tahini",
+          "qty": 0.33,
+          "unit": "cup",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "plain Greek yogurt",
+          "qty": 0.33,
+          "unit": "cup",
+          "category": "dairy",
+          "note": "fine cooked into sauces"
+        },
+        {
+          "item": "lemon",
+          "qty": 1,
+          "unit": "",
+          "category": "produce",
+          "note": "3 tbsp juice"
+        },
+        {
+          "item": "garlic",
+          "qty": 1,
+          "unit": "clove",
+          "category": "produce",
+          "note": "minced"
+        },
+        {
+          "item": "Diamond Crystal kosher salt",
+          "qty": 0.75,
+          "unit": "tsp",
+          "category": "spices",
+          "note": "about half the sodium of the book's 3/4 tsp table salt"
+        }
+      ],
+      "notes": "Whisk tahini, yogurt, 1/4 cup water, lemon juice, garlic and the salt; rest 30 min. Keeps 4 days, so the extra goes with your kofte lunches. Salted light: Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 90,
+          "proteinG": 4,
+          "carbsG": 4,
+          "fatG": 8,
+          "saturatedFatG": 1,
+          "fiberG": 1,
+          "sodiumMg": 140,
+          "potassiumMg": 80
+        },
+        "servings": 6,
+        "servingDescription": "About 2 1/2 tablespoons sauce",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "Diamond Crystal kosher salt (3/4 tsp in the batch)",
+          "tahini"
+        ],
+        "assumptions": [
+          "Batch of about 1 cup split 6 ways"
+        ],
+        "estimatedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "greek-salmon-thu",
+      "day": "Thu",
+      "slot": "dinner",
+      "role": "main",
+      "title": "Greek Salmon",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/easy-greek-salmon/",
+      "cuisine": "greek",
+      "protein": "salmon",
+      "tags": [
+        "web",
+        "new",
+        "weeknight",
+        "fresh-fish",
+        "omega-3"
+      ],
+      "activeTimeMin": 10,
+      "totalTimeMin": 20,
+      "servings": 2,
+      "ingredients": [
+        {
+          "item": "salmon fillets",
+          "qty": 2,
+          "unit": "",
+          "category": "meat-seafood",
+          "note": "about 6 oz each, center cut; buy Thursday"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 2,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": "less than the recipe's 1/3 cup"
+        },
+        {
+          "item": "lemon",
+          "qty": 1,
+          "unit": "",
+          "category": "produce",
+          "note": "zest and juice"
+        },
+        {
+          "item": "garlic",
+          "qty": 1,
+          "unit": "clove",
+          "category": "produce",
+          "note": "minced"
+        },
+        {
+          "item": "dried Greek oregano",
+          "qty": 1,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "fresh dill",
+          "qty": 2,
+          "unit": "tbsp",
+          "category": "produce",
+          "note": "chopped"
+        },
+        {
+          "item": "green onions",
+          "qty": 1,
+          "unit": "",
+          "category": "produce",
+          "note": "chopped"
+        },
+        {
+          "item": "cherry tomatoes",
+          "qty": 0.5,
+          "unit": "cup",
+          "category": "produce",
+          "note": ""
+        }
+      ],
+      "notes": "Fresh fish for two. Oven 400°F; oil a baking dish. Whisk lemon juice, half the zest, garlic, oregano, dill and 2 tbsp oil. Pat salmon dry, pepper only (no salt: to taste means none); scatter green onions and tomatoes; spoon the sauce over. Bake about 10 min to 140°F; rest of the zest and dill on top. Start the spanakorizo 40 min ahead. Salted light (no salt at all): Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 460,
+          "proteinG": 35,
+          "carbsG": 4,
+          "fatG": 33,
+          "saturatedFatG": 7,
+          "fiberG": 1,
+          "sodiumMg": 110,
+          "potassiumMg": 760
+        },
+        "servings": 2,
+        "servingDescription": "1 salmon fillet (6 oz raw) with tomatoes and herb sauce",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "salmon"
+        ],
+        "assumptions": [
+          "2 tbsp oil instead of 1/3 cup, most of it eaten",
+          "No added salt"
+        ],
+        "estimatedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "kofte-kisir-lunch-thu",
+      "day": "Thu",
+      "slot": "lunch",
+      "role": "side",
+      "title": "Lamb kofte + kisir + tahini sauce (Wednesday leftovers)",
+      "source": "Leftovers: ATK p.321 kofte, TMD kisir, ATK p.233 sauce",
+      "sourceUrl": "",
+      "cuisine": "mediterranean",
+      "protein": "lamb",
+      "tags": [
+        "leftover",
+        "just-him"
+      ],
+      "activeTimeMin": 3,
+      "totalTimeMin": 5,
+      "servings": 1,
+      "ingredients": [],
+      "notes": "Kofte warmed in the microwave or a skillet; kisir cold.",
+      "nutrition": {
+        "perServing": {
+          "calories": 630,
+          "proteinG": 32,
+          "carbsG": 40,
+          "fatG": 41,
+          "saturatedFatG": 10,
+          "fiberG": 9,
+          "sodiumMg": 440,
+          "potassiumMg": 760
+        },
+        "servings": 1,
+        "servingDescription": "1 1/3 skewers, about 3/4 cup kisir and 2 1/2 tbsp sauce",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "salt in the kofte",
+          "salt in the tahini sauce",
+          "ground lamb"
+        ],
+        "assumptions": [
+          "Same per-serving numbers as Wednesday's three entries"
+        ],
+        "estimatedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "spanakorizo-thu",
+      "day": "Thu",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Spanakorizo (Greek Spinach Rice)",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/spanakorizo-greek-spinach-rice/",
+      "cuisine": "greek",
+      "protein": "vegetarian",
+      "tags": [
+        "web",
+        "new",
+        "carb",
+        "veg",
+        "rice"
+      ],
+      "activeTimeMin": 20,
+      "totalTimeMin": 50,
+      "servings": 2,
+      "ingredients": [
+        {
+          "item": "medium-grain rice",
+          "qty": 0.5,
+          "unit": "cup",
+          "category": "pantry",
+          "note": "half the recipe; or arborio"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 2,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "yellow onion",
+          "qty": 0.5,
+          "unit": "",
+          "category": "produce",
+          "note": "chopped"
+        },
+        {
+          "item": "baby spinach",
+          "qty": 8,
+          "unit": "oz",
+          "category": "produce",
+          "note": ""
+        },
+        {
+          "item": "lemon",
+          "qty": 0.5,
+          "unit": "",
+          "category": "produce",
+          "note": "juiced"
+        },
+        {
+          "item": "garlic",
+          "qty": 1,
+          "unit": "clove",
+          "category": "produce",
+          "note": "minced"
+        },
+        {
+          "item": "tomato paste",
+          "qty": 1,
+          "unit": "tbsp",
+          "category": "canned",
+          "note": ""
+        },
+        {
+          "item": "dried mint",
+          "qty": 0.75,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "dried dill",
+          "qty": 0.5,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        }
+      ],
+      "notes": "Covers the carb and the vegetable. Rinse the rice, soak 20 min. Onion in the oil 5 min; add spinach in handfuls with lemon juice, garlic and tomato paste until wilted; drained rice and 3/4 cup warm water; boil 3 min, then cover on low 20 min; rest 10 min. Mint and dill in with the spinach. No feta (Jami), no salt (the recipe's big pinch is unmeasured): Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 340,
+          "proteinG": 7,
+          "carbsG": 50,
+          "fatG": 14,
+          "saturatedFatG": 2,
+          "fiberG": 4,
+          "sodiumMg": 110,
+          "potassiumMg": 750
+        },
+        "servings": 2,
+        "servingDescription": "About 1 1/4 cups spinach rice",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "spinach",
+          "tomato paste"
+        ],
+        "assumptions": [
+          "Half batch split two ways (1/4 cup dry rice each)",
+          "No feta, no salt"
+        ],
+        "estimatedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "pollo-al-chilindron-fri",
+      "day": "Fri",
+      "slot": "dinner",
+      "role": "main",
+      "title": "Basque Chicken and Peppers (Pollo al Chilindrón)",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/basque-chicken-and-peppers-pollo-al-chilindron/",
+      "cuisine": "spanish",
+      "protein": "chicken",
+      "tags": [
+        "web",
+        "new",
+        "batch",
+        "freezer-friendly",
+        "freeze-3"
+      ],
+      "activeTimeMin": 30,
+      "totalTimeMin": 70,
+      "servings": 6,
+      "ingredients": [
+        {
+          "item": "bone-in chicken thighs",
+          "qty": 2,
+          "unit": "lb",
+          "category": "meat-seafood",
+          "note": "buy Sunday and freeze; fridge Thursday morning"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 2,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "yellow onion",
+          "qty": 1,
+          "unit": "",
+          "category": "produce",
+          "note": "thinly sliced"
+        },
+        {
+          "item": "red bell peppers",
+          "qty": 3,
+          "unit": "",
+          "category": "produce",
+          "note": "thinly sliced (one more than the recipe, for more vegetable)"
+        },
+        {
+          "item": "jamón serrano",
+          "qty": 1,
+          "unit": "oz",
+          "category": "deli",
+          "note": "diced; about a third of the recipe's 3 1/2 oz (cured, salty); or prosciutto"
+        },
+        {
+          "item": "garlic",
+          "qty": 4,
+          "unit": "clove",
+          "category": "produce",
+          "note": "thinly sliced"
+        },
+        {
+          "item": "smoked Spanish paprika",
+          "qty": 0.5,
+          "unit": "tsp",
+          "category": "spices",
+          "note": "sweet"
+        },
+        {
+          "item": "Mutti low-sodium baby Roma tomatoes",
+          "qty": 1,
+          "unit": "can",
+          "category": "canned",
+          "note": "in place of fire-roasted tomatoes"
+        },
+        {
+          "item": "dry white wine",
+          "qty": 0.5,
+          "unit": "cup",
+          "category": "beverages",
+          "note": ""
+        },
+        {
+          "item": "sugar",
+          "qty": 1,
+          "unit": "tsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "bay leaf",
+          "qty": 1,
+          "unit": "",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "fresh thyme",
+          "qty": 3,
+          "unit": "sprig",
+          "category": "produce",
+          "note": ""
+        }
+      ],
+      "notes": "Makes 6: Friday dinner for two, your Saturday lunch, and 3 to freeze for lunches. Pat the chicken dry, pepper only. Sear skin-side down in the oil 3-4 min a side; pull off and discard the skin; pour off all but 2 tbsp fat. Onion, peppers, jamón and garlic 8-10 min; paprika 30 sec; tomatoes, wine, sugar, bay and thyme, scraping the pan; nestle the chicken, simmer covered on low about 40 min until tender. No salt (the recipe salts to taste, so none); the jamón seasons it: Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 260,
+          "proteinG": 23,
+          "carbsG": 10,
+          "fatG": 13,
+          "saturatedFatG": 3,
+          "fiberG": 2,
+          "sodiumMg": 200,
+          "potassiumMg": 550
+        },
+        "servings": 6,
+        "servingDescription": "1 to 2 skinless thighs (about 3 oz meat) with about 3/4 cup peppers and sauce",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "jamón serrano (1 oz)",
+          "chicken thighs",
+          "Mutti low-sodium tomatoes"
+        ],
+        "assumptions": [
+          "Skin removed after searing; a third of the jamón; Mutti low-sodium tomatoes",
+          "Published 452 kcal is skin-on with 3 1/2 oz jamón, so this runs lower",
+          "No added salt"
+        ],
+        "estimatedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "kofte-kisir-lunch-fri",
+      "day": "Fri",
+      "slot": "lunch",
+      "role": "side",
+      "title": "Lamb kofte + kisir + tahini sauce (Wednesday leftovers)",
+      "source": "Leftovers: ATK p.321 kofte, TMD kisir, ATK p.233 sauce",
+      "sourceUrl": "",
+      "cuisine": "mediterranean",
+      "protein": "lamb",
+      "tags": [
+        "leftover",
+        "just-him"
+      ],
+      "activeTimeMin": 3,
+      "totalTimeMin": 5,
+      "servings": 1,
+      "ingredients": [],
+      "notes": "Kofte warmed in the microwave or a skillet; kisir cold.",
+      "nutrition": {
+        "perServing": {
+          "calories": 630,
+          "proteinG": 32,
+          "carbsG": 40,
+          "fatG": 41,
+          "saturatedFatG": 10,
+          "fiberG": 9,
+          "sodiumMg": 440,
+          "potassiumMg": 760
+        },
+        "servings": 1,
+        "servingDescription": "1 1/3 skewers, about 3/4 cup kisir and 2 1/2 tbsp sauce",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "salt in the kofte",
+          "salt in the tahini sauce",
+          "ground lamb"
+        ],
+        "assumptions": [
+          "Same per-serving numbers as Wednesday's three entries"
+        ],
+        "estimatedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "lemony-roasted-baby-potatoes-fri",
+      "day": "Fri",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Lemony Roasted Baby Potatoes",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/lemony-roasted-baby-potatoes/",
+      "cuisine": "spanish",
+      "protein": "vegetarian",
+      "tags": [
+        "web",
+        "new",
+        "carb"
+      ],
+      "activeTimeMin": 15,
+      "totalTimeMin": 45,
+      "servings": 3,
+      "ingredients": [
+        {
+          "item": "baby Yukon Gold potatoes",
+          "qty": 1,
+          "unit": "lb",
+          "category": "produce",
+          "note": "halved (half the recipe)"
+        },
+        {
+          "item": "dried oregano",
+          "qty": 0.5,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "ground cumin",
+          "qty": 0.25,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "sweet paprika",
+          "qty": 0.25,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "Diamond Crystal kosher salt",
+          "qty": 0.125,
+          "unit": "tsp",
+          "category": "spices",
+          "note": "half the half batch's 1/4 tsp"
+        },
+        {
+          "item": "garlic",
+          "qty": 3,
+          "unit": "clove",
+          "category": "produce",
+          "note": "minced"
+        },
+        {
+          "item": "fresh ginger",
+          "qty": 0.5,
+          "unit": "tsp",
+          "category": "produce",
+          "note": "grated"
+        },
+        {
+          "item": "lemon",
+          "qty": 0.5,
+          "unit": "",
+          "category": "produce",
+          "note": "zest and juice"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 2,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "low-sodium chicken broth",
+          "qty": 0.625,
+          "unit": "cup",
+          "category": "canned",
+          "note": "a generous 1/2 cup"
+        },
+        {
+          "item": "fresh parsley",
+          "qty": 0.25,
+          "unit": "cup",
+          "category": "produce",
+          "note": "chopped"
+        }
+      ],
+      "notes": "Half batch: two tonight, one with your Saturday lunch. Oven 400°F. Toss the potatoes with the spices, salt, garlic, ginger, lemon and oil in a broiler-safe dish; pour the broth around them; cover with foil and bake 30-40 min; uncover and broil 3 min until golden. Parsley on top. Salted light (1/8 tsp kosher): Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 200,
+          "proteinG": 3,
+          "carbsG": 27,
+          "fatG": 9,
+          "saturatedFatG": 1,
+          "fiberG": 3,
+          "sodiumMg": 80,
+          "potassiumMg": 620
+        },
+        "servings": 3,
+        "servingDescription": "About 3/4 cup potatoes",
+        "method": "estimated",
+        "confidence": "high",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "low-sodium broth",
+          "Diamond Crystal kosher salt (1/8 tsp)"
+        ],
+        "assumptions": [
+          "Half batch split 3 ways"
+        ],
+        "estimatedAt": "2026-12-06"
+      }
+    }
+  ],
+  "setAt": "2026-12-06T17:02:25.897Z"
+}

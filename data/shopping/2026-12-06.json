@@ -1,0 +1,842 @@
+{
+  "weekOf": "2026-12-06",
+  "generatedAt": "2026-12-06T17:02:25.947Z",
+  "targetServings": null,
+  "sections": [
+    {
+      "category": "produce",
+      "items": [
+        {
+          "item": "baby bella mushrooms",
+          "qty": 8,
+          "dim": "oz",
+          "unitLabel": "oz",
+          "category": "produce",
+          "fromMeals": [
+            "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)"
+          ],
+          "hasUnquantified": false,
+          "unit": "oz"
+        },
+        {
+          "item": "baby spinach",
+          "qty": 8,
+          "dim": "oz",
+          "unitLabel": "oz",
+          "category": "produce",
+          "fromMeals": [
+            "Spanakorizo (Greek Spinach Rice)"
+          ],
+          "hasUnquantified": false,
+          "unit": "oz"
+        },
+        {
+          "item": "baby Yukon Gold potatoes",
+          "qty": 1,
+          "dim": "lb",
+          "unitLabel": "lb",
+          "category": "produce",
+          "fromMeals": [
+            "Lemony Roasted Baby Potatoes"
+          ],
+          "hasUnquantified": false,
+          "unit": "lb"
+        },
+        {
+          "item": "carrots",
+          "qty": 1,
+          "dim": "lb",
+          "unitLabel": "lb",
+          "category": "produce",
+          "fromMeals": [
+            "Honey Glazed Carrots with Orange and Cumin"
+          ],
+          "hasUnquantified": false,
+          "unit": "lb"
+        },
+        {
+          "item": "cherry tomatoes",
+          "qty": 0.5,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "produce",
+          "fromMeals": [
+            "Greek Salmon"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        },
+        {
+          "item": "fresh cilantro",
+          "qty": 1,
+          "dim": "bunch",
+          "unitLabel": "bunch",
+          "category": "produce",
+          "fromMeals": [
+            "Pan-Roasted Halibut with Chermoula"
+          ],
+          "hasUnquantified": false,
+          "unit": "bunch"
+        },
+        {
+          "item": "fresh dill",
+          "qty": 1,
+          "dim": "bunch",
+          "unitLabel": "bunch",
+          "category": "produce",
+          "fromMeals": [
+            "Greek Salmon"
+          ],
+          "hasUnquantified": false,
+          "unit": "bunch"
+        },
+        {
+          "item": "fresh ginger",
+          "qty": 0.5,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "produce",
+          "fromMeals": [
+            "Lemony Roasted Baby Potatoes"
+          ],
+          "hasUnquantified": false,
+          "unit": "tsp"
+        },
+        {
+          "item": "fresh mint",
+          "qty": 1,
+          "dim": "bunch",
+          "unitLabel": "bunch",
+          "category": "produce",
+          "fromMeals": [
+            "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)",
+            "Grilled Lamb Kofte"
+          ],
+          "hasUnquantified": false,
+          "unit": "bunch"
+        },
+        {
+          "item": "fresh parsley",
+          "qty": 1,
+          "dim": "bunch",
+          "unitLabel": "bunch",
+          "category": "produce",
+          "fromMeals": [
+            "Grilled Lamb Kofte",
+            "Kisir (Turkish Bulgur Salad)",
+            "Lemony Roasted Baby Potatoes"
+          ],
+          "hasUnquantified": false,
+          "unit": "bunch"
+        },
+        {
+          "item": "fresh sage",
+          "qty": 1,
+          "dim": "bunch",
+          "unitLabel": "bunch",
+          "category": "produce",
+          "fromMeals": [
+            "Braised Chicken with Mushrooms and Tomatoes"
+          ],
+          "hasUnquantified": false,
+          "unit": "bunch"
+        },
+        {
+          "item": "fresh thyme",
+          "qty": 1,
+          "dim": "bunch",
+          "unitLabel": "bunch",
+          "category": "produce",
+          "fromMeals": [
+            "Braised Chicken with Mushrooms and Tomatoes",
+            "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)",
+            "Basque Chicken and Peppers (Pollo al Chilindrón)"
+          ],
+          "hasUnquantified": false,
+          "unit": "bunch"
+        },
+        {
+          "item": "garlic",
+          "qty": 19,
+          "dim": "clove",
+          "unitLabel": "clove",
+          "category": "produce",
+          "fromMeals": [
+            "Braised Chicken with Mushrooms and Tomatoes",
+            "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)",
+            "Pan-Roasted Halibut with Chermoula",
+            "Grilled Lamb Kofte",
+            "Tahini-Yogurt Sauce",
+            "Greek Salmon",
+            "Spanakorizo (Greek Spinach Rice)",
+            "Basque Chicken and Peppers (Pollo al Chilindrón)",
+            "Lemony Roasted Baby Potatoes"
+          ],
+          "hasUnquantified": false,
+          "unit": "clove"
+        },
+        {
+          "item": "green onions",
+          "qty": 7,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)",
+            "Kisir (Turkish Bulgur Salad)",
+            "Greek Salmon"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "lemon",
+          "qty": 4.5,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Pan-Roasted Halibut with Chermoula",
+            "Kisir (Turkish Bulgur Salad)",
+            "Tahini-Yogurt Sauce",
+            "Greek Salmon",
+            "Spanakorizo (Greek Spinach Rice)",
+            "Lemony Roasted Baby Potatoes"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "orange",
+          "qty": 1,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Honey Glazed Carrots with Orange and Cumin"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "portobello mushroom caps",
+          "qty": 6,
+          "dim": "oz",
+          "unitLabel": "oz",
+          "category": "produce",
+          "fromMeals": [
+            "Braised Chicken with Mushrooms and Tomatoes"
+          ],
+          "hasUnquantified": false,
+          "unit": "oz"
+        },
+        {
+          "item": "red bell peppers",
+          "qty": 3,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Basque Chicken and Peppers (Pollo al Chilindrón)"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "Roma tomatoes",
+          "qty": 2,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Kisir (Turkish Bulgur Salad)"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "yellow onion",
+          "qty": 3,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Braised Chicken with Mushrooms and Tomatoes",
+            "Grilled Lamb Kofte",
+            "Spanakorizo (Greek Spinach Rice)",
+            "Basque Chicken and Peppers (Pollo al Chilindrón)"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        }
+      ]
+    },
+    {
+      "category": "meat-seafood",
+      "items": [
+        {
+          "item": "bone-in chicken thighs",
+          "qty": 4,
+          "dim": "",
+          "unitLabel": "",
+          "category": "meat-seafood",
+          "fromMeals": [
+            "Braised Chicken with Mushrooms and Tomatoes"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "bone-in chicken thighs",
+          "qty": 2,
+          "dim": "lb",
+          "unitLabel": "lb",
+          "category": "meat-seafood",
+          "fromMeals": [
+            "Basque Chicken and Peppers (Pollo al Chilindrón)"
+          ],
+          "hasUnquantified": false,
+          "unit": "lb"
+        },
+        {
+          "item": "ground lamb",
+          "qty": 1.5,
+          "dim": "lb",
+          "unitLabel": "lb",
+          "category": "meat-seafood",
+          "fromMeals": [
+            "Grilled Lamb Kofte"
+          ],
+          "hasUnquantified": false,
+          "unit": "lb"
+        },
+        {
+          "item": "salmon fillets",
+          "qty": 2,
+          "dim": "",
+          "unitLabel": "",
+          "category": "meat-seafood",
+          "fromMeals": [
+            "Greek Salmon"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "skin-on halibut fillets",
+          "qty": 2,
+          "dim": "",
+          "unitLabel": "",
+          "category": "meat-seafood",
+          "fromMeals": [
+            "Pan-Roasted Halibut with Chermoula"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        }
+      ]
+    },
+    {
+      "category": "dairy",
+      "items": [
+        {
+          "item": "plain Greek yogurt",
+          "qty": 0.33,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "dairy",
+          "fromMeals": [
+            "Tahini-Yogurt Sauce"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        }
+      ]
+    },
+    {
+      "category": "deli",
+      "items": [
+        {
+          "item": "jamón serrano",
+          "qty": 1,
+          "dim": "oz",
+          "unitLabel": "oz",
+          "category": "deli",
+          "fromMeals": [
+            "Basque Chicken and Peppers (Pollo al Chilindrón)"
+          ],
+          "hasUnquantified": false,
+          "unit": "oz"
+        }
+      ]
+    },
+    {
+      "category": "pantry",
+      "items": [
+        {
+          "item": "fine bulgur",
+          "qty": 1,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "pantry",
+          "fromMeals": [
+            "Kisir (Turkish Bulgur Salad)"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        },
+        {
+          "item": "honey",
+          "qty": 1,
+          "dim": "vol",
+          "unitLabel": "tbsp",
+          "category": "pantry",
+          "fromMeals": [
+            "Honey Glazed Carrots with Orange and Cumin"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "medium-grain rice",
+          "qty": 0.5,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "pantry",
+          "fromMeals": [
+            "Spanakorizo (Greek Spinach Rice)"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        },
+        {
+          "item": "pearled barley",
+          "qty": 1,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "pantry",
+          "fromMeals": [
+            "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        },
+        {
+          "item": "pine nuts",
+          "qty": 0.5,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "pantry",
+          "fromMeals": [
+            "Grilled Lamb Kofte"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        },
+        {
+          "item": "pomegranate molasses",
+          "qty": 1,
+          "dim": "vol",
+          "unitLabel": "tbsp",
+          "category": "pantry",
+          "fromMeals": [
+            "Kisir (Turkish Bulgur Salad)"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "tahini",
+          "qty": 0.33,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "pantry",
+          "fromMeals": [
+            "Tahini-Yogurt Sauce"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        },
+        {
+          "item": "unflavored gelatin",
+          "qty": 0.5,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "pantry",
+          "fromMeals": [
+            "Grilled Lamb Kofte"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "whole-wheat couscous",
+          "qty": 0.75,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "pantry",
+          "fromMeals": [
+            "Simple Couscous (whole-wheat)"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        }
+      ]
+    },
+    {
+      "category": "canned",
+      "items": [
+        {
+          "item": "low-sodium chicken broth",
+          "qty": 62,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "canned",
+          "fromMeals": [
+            "Braised Chicken with Mushrooms and Tomatoes",
+            "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)",
+            "Lemony Roasted Baby Potatoes"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "Mutti low-sodium baby Roma tomatoes",
+          "qty": 1,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "canned",
+          "fromMeals": [
+            "Braised Chicken with Mushrooms and Tomatoes"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        },
+        {
+          "item": "Mutti low-sodium baby Roma tomatoes",
+          "qty": 1,
+          "dim": "can",
+          "unitLabel": "can",
+          "category": "canned",
+          "fromMeals": [
+            "Basque Chicken and Peppers (Pollo al Chilindrón)"
+          ],
+          "hasUnquantified": false,
+          "unit": "can"
+        },
+        {
+          "item": "tomato paste",
+          "qty": 0.25,
+          "dim": "vol",
+          "unitLabel": "tbsp",
+          "category": "canned",
+          "fromMeals": [
+            "Kisir (Turkish Bulgur Salad)",
+            "Spanakorizo (Greek Spinach Rice)"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        }
+      ]
+    },
+    {
+      "category": "spices",
+      "items": [
+        {
+          "item": "Aleppo pepper",
+          "qty": 0.25,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Honey Glazed Carrots with Orange and Cumin"
+          ],
+          "hasUnquantified": false,
+          "unit": "tsp"
+        },
+        {
+          "item": "bay leaf",
+          "qty": 1,
+          "dim": "",
+          "unitLabel": "",
+          "category": "spices",
+          "fromMeals": [
+            "Basque Chicken and Peppers (Pollo al Chilindrón)"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "cumin seeds",
+          "qty": 0.33,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Honey Glazed Carrots with Orange and Cumin"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "dried dill",
+          "qty": 0.5,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Spanakorizo (Greek Spinach Rice)"
+          ],
+          "hasUnquantified": false,
+          "unit": "tsp"
+        },
+        {
+          "item": "dried Greek oregano",
+          "qty": 0.33,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Greek Salmon"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "dried mint",
+          "qty": 0.25,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Spanakorizo (Greek Spinach Rice)"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "dried oregano",
+          "qty": 0.5,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Lemony Roasted Baby Potatoes"
+          ],
+          "hasUnquantified": false,
+          "unit": "tsp"
+        },
+        {
+          "item": "ground cinnamon",
+          "qty": 0.13,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Grilled Lamb Kofte"
+          ],
+          "hasUnquantified": false,
+          "unit": "tsp"
+        },
+        {
+          "item": "ground cloves",
+          "qty": 0.25,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Grilled Lamb Kofte"
+          ],
+          "hasUnquantified": false,
+          "unit": "tsp"
+        },
+        {
+          "item": "ground coriander",
+          "qty": 0.25,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Grilled Lamb Kofte"
+          ],
+          "hasUnquantified": false,
+          "unit": "tsp"
+        },
+        {
+          "item": "ground cumin",
+          "qty": 0.67,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Pan-Roasted Halibut with Chermoula",
+            "Grilled Lamb Kofte",
+            "Kisir (Turkish Bulgur Salad)",
+            "Lemony Roasted Baby Potatoes"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "ground nutmeg",
+          "qty": 0.13,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Grilled Lamb Kofte"
+          ],
+          "hasUnquantified": false,
+          "unit": "tsp"
+        },
+        {
+          "item": "paprika",
+          "qty": 0.25,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Pan-Roasted Halibut with Chermoula"
+          ],
+          "hasUnquantified": false,
+          "unit": "tsp"
+        },
+        {
+          "item": "smoked Spanish paprika",
+          "qty": 0.5,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Basque Chicken and Peppers (Pollo al Chilindrón)"
+          ],
+          "hasUnquantified": false,
+          "unit": "tsp"
+        },
+        {
+          "item": "sweet paprika",
+          "qty": 1.75,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)",
+            "Kisir (Turkish Bulgur Salad)",
+            "Lemony Roasted Baby Potatoes"
+          ],
+          "hasUnquantified": false,
+          "unit": "tsp"
+        },
+        {
+          "item": "sweet smoked paprika",
+          "qty": 0.5,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Grilled Lamb Kofte"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        }
+      ]
+    },
+    {
+      "category": "frozen",
+      "items": [
+        {
+          "item": "frozen peas",
+          "qty": 1,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "frozen",
+          "fromMeals": [
+            "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        }
+      ]
+    },
+    {
+      "category": "beverages",
+      "items": [
+        {
+          "item": "dry red wine",
+          "qty": 0.75,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "beverages",
+          "fromMeals": [
+            "Braised Chicken with Mushrooms and Tomatoes"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        },
+        {
+          "item": "dry white wine",
+          "qty": 0.5,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "beverages",
+          "fromMeals": [
+            "Basque Chicken and Peppers (Pollo al Chilindrón)"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        }
+      ]
+    },
+    {
+      "category": "other",
+      "items": [
+        {
+          "item": "metal skewers",
+          "qty": 8,
+          "dim": "",
+          "unitLabel": "",
+          "category": "other",
+          "fromMeals": [
+            "Grilled Lamb Kofte"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        }
+      ]
+    }
+  ],
+  "excludedStaples": [
+    "extra-virgin olive oil",
+    "all-purpose flour",
+    "Diamond Crystal kosher salt",
+    "table salt",
+    "sugar"
+  ],
+  "pendingScans": [
+    {
+      "title": "Braised chicken + barley (Monday leftovers)",
+      "day": "Tue",
+      "source": "Leftovers: ATK p.296 braise and the barley",
+      "cookbook": true
+    },
+    {
+      "title": "Braised chicken + barley (Monday leftovers)",
+      "day": "Wed",
+      "source": "Leftovers: ATK p.296 braise and the barley",
+      "cookbook": true
+    },
+    {
+      "title": "Lamb kofte + kisir + tahini sauce (Wednesday leftovers)",
+      "day": "Thu",
+      "source": "Leftovers: ATK p.321 kofte, TMD kisir, ATK p.233 sauce",
+      "cookbook": true
+    },
+    {
+      "title": "Lamb kofte + kisir + tahini sauce (Wednesday leftovers)",
+      "day": "Fri",
+      "source": "Leftovers: ATK p.321 kofte, TMD kisir, ATK p.233 sauce",
+      "cookbook": true
+    }
+  ],
+  "totalItems": 60
+}
