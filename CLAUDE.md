@@ -559,6 +559,12 @@ ribs, a birthday steak) still flex — just don't stack the rich ones.
   so fish nights lean on salmon, trout and white fish (cod, snapper, sea bass,
   halibut; about 100–150 mg per 6 oz). When shrimp is on, plan 5–6 oz per person,
   skip the measured salt and let garlic, lemon, herbs and wine carry it.
+- **Cod and salmon are his favorites (2026-12-06): "Love cod and salmon
+  always."** Default fish nights to cod or salmon; repeating them week to week
+  is welcome and doesn't count as a near-duplicate (vary the technique and
+  sides instead). Skip halibut ("we don't want halibut"), and avoid fish his
+  stores rarely carry, like snapper; if a recipe calls for another white fish,
+  make it with cod.
 - **Fiber from oats / whole grains / veg / fruit — NOT beans.** Normally you'd
   push legumes for LDL, but this user keeps bean use low, so get soluble fiber
   from oats, barley, farro, brown rice, quinoa, and lots of vegetables/fruit
