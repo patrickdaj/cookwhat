@@ -1,6 +1,6 @@
 {
   "weekOf": "2026-12-06",
-  "generatedAt": "2026-12-06T17:08:01.844Z",
+  "generatedAt": "2026-12-06T18:37:40.123Z",
   "targetServings": null,
   "sections": [
     {
@@ -122,7 +122,7 @@
           "category": "produce",
           "fromMeals": [
             "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)",
-            "Grilled Lamb Kofte"
+            "Roasted Pork Tenderloin with Herb and Pistachio Salsa"
           ],
           "hasUnquantified": false,
           "unit": "bunch"
@@ -135,7 +135,7 @@
           "category": "produce",
           "fromMeals": [
             "Mediterranean Chicken and Rice",
-            "Grilled Lamb Kofte",
+            "Roasted Pork Tenderloin with Herb and Pistachio Salsa",
             "Kisir (Turkish Bulgur Salad)",
             "Lemony Roasted Baby Potatoes"
           ],
@@ -170,7 +170,7 @@
         },
         {
           "item": "garlic",
-          "qty": 19,
+          "qty": 17,
           "dim": "clove",
           "unitLabel": "clove",
           "category": "produce",
@@ -178,8 +178,7 @@
             "Braised Chicken with Mushrooms and Tomatoes",
             "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)",
             "Pan-Roasted Halibut with Chermoula",
-            "Grilled Lamb Kofte",
-            "Tahini-Yogurt Sauce",
+            "Roasted Pork Tenderloin with Herb and Pistachio Salsa",
             "Greek Salmon",
             "Spanakorizo (Greek Spinach Rice)",
             "Basque Chicken and Peppers (Pollo al Chilindrón)",
@@ -203,6 +202,18 @@
           "unit": ""
         },
         {
+          "item": "jalapeño",
+          "qty": 0.5,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Roasted Pork Tenderloin with Herb and Pistachio Salsa"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
           "item": "lemon",
           "qty": 4.5,
           "dim": "",
@@ -210,8 +221,8 @@
           "category": "produce",
           "fromMeals": [
             "Pan-Roasted Halibut with Chermoula",
+            "Roasted Pork Tenderloin with Herb and Pistachio Salsa",
             "Kisir (Turkish Bulgur Salad)",
-            "Tahini-Yogurt Sauce",
             "Greek Salmon",
             "Spanakorizo (Greek Spinach Rice)",
             "Lemony Roasted Baby Potatoes"
@@ -269,14 +280,13 @@
         },
         {
           "item": "yellow onion",
-          "qty": 3.5,
+          "qty": 2.5,
           "dim": "",
           "unitLabel": "",
           "category": "produce",
           "fromMeals": [
             "Braised Chicken with Mushrooms and Tomatoes",
             "Mediterranean Chicken and Rice",
-            "Grilled Lamb Kofte",
             "Spanakorizo (Greek Spinach Rice)",
             "Basque Chicken and Peppers (Pollo al Chilindrón)"
           ],
@@ -325,16 +335,16 @@
           "unit": ""
         },
         {
-          "item": "ground lamb",
-          "qty": 1.5,
-          "dim": "lb",
-          "unitLabel": "lb",
+          "item": "pork tenderloin",
+          "qty": 1,
+          "dim": "",
+          "unitLabel": "",
           "category": "meat-seafood",
           "fromMeals": [
-            "Grilled Lamb Kofte"
+            "Roasted Pork Tenderloin with Herb and Pistachio Salsa"
           ],
           "hasUnquantified": false,
-          "unit": "lb"
+          "unit": ""
         },
         {
           "item": "salmon fillets",
@@ -359,23 +369,6 @@
           ],
           "hasUnquantified": false,
           "unit": ""
-        }
-      ]
-    },
-    {
-      "category": "dairy",
-      "items": [
-        {
-          "item": "plain Greek yogurt",
-          "qty": 0.33,
-          "dim": "vol",
-          "unitLabel": "cup",
-          "category": "dairy",
-          "fromMeals": [
-            "Tahini-Yogurt Sauce"
-          ],
-          "hasUnquantified": false,
-          "unit": "cup"
         }
       ]
     },
@@ -410,6 +403,18 @@
           ],
           "hasUnquantified": false,
           "unit": "cup"
+        },
+        {
+          "item": "Dijon mustard",
+          "qty": 0.5,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "pantry",
+          "fromMeals": [
+            "Roasted Pork Tenderloin with Herb and Pistachio Salsa"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
         },
         {
           "item": "fine bulgur",
@@ -460,18 +465,6 @@
           "unit": "cup"
         },
         {
-          "item": "pine nuts",
-          "qty": 0.5,
-          "dim": "vol",
-          "unitLabel": "cup",
-          "category": "pantry",
-          "fromMeals": [
-            "Grilled Lamb Kofte"
-          ],
-          "hasUnquantified": false,
-          "unit": "cup"
-        },
-        {
           "item": "pomegranate molasses",
           "qty": 1,
           "dim": "vol",
@@ -484,25 +477,13 @@
           "unit": "tbsp"
         },
         {
-          "item": "tahini",
-          "qty": 0.33,
+          "item": "shelled unsalted pistachios",
+          "qty": 3,
           "dim": "vol",
-          "unitLabel": "cup",
+          "unitLabel": "tbsp",
           "category": "pantry",
           "fromMeals": [
-            "Tahini-Yogurt Sauce"
-          ],
-          "hasUnquantified": false,
-          "unit": "cup"
-        },
-        {
-          "item": "unflavored gelatin",
-          "qty": 0.5,
-          "dim": "vol",
-          "unitLabel": "tsp",
-          "category": "pantry",
-          "fromMeals": [
-            "Grilled Lamb Kofte"
+            "Roasted Pork Tenderloin with Herb and Pistachio Salsa"
           ],
           "hasUnquantified": false,
           "unit": "tbsp"
@@ -595,12 +576,13 @@
       "items": [
         {
           "item": "Aleppo pepper",
-          "qty": 0.25,
+          "qty": 0.5,
           "dim": "vol",
           "unitLabel": "tsp",
           "category": "spices",
           "fromMeals": [
-            "Honey Glazed Carrots with Orange and Cumin"
+            "Honey Glazed Carrots with Orange and Cumin",
+            "Roasted Pork Tenderloin with Herb and Pistachio Salsa"
           ],
           "hasUnquantified": false,
           "unit": "tsp"
@@ -656,11 +638,12 @@
         },
         {
           "item": "dried Greek oregano",
-          "qty": 0.33,
+          "qty": 0.67,
           "dim": "vol",
           "unitLabel": "tsp",
           "category": "spices",
           "fromMeals": [
+            "Roasted Pork Tenderloin with Herb and Pistachio Salsa",
             "Greek Salmon"
           ],
           "hasUnquantified": false,
@@ -703,50 +686,25 @@
           "unit": "tbsp"
         },
         {
-          "item": "ground cinnamon",
-          "qty": 0.13,
-          "dim": "vol",
-          "unitLabel": "tsp",
-          "category": "spices",
-          "fromMeals": [
-            "Grilled Lamb Kofte"
-          ],
-          "hasUnquantified": false,
-          "unit": "tsp"
-        },
-        {
-          "item": "ground cloves",
-          "qty": 0.25,
-          "dim": "vol",
-          "unitLabel": "tsp",
-          "category": "spices",
-          "fromMeals": [
-            "Grilled Lamb Kofte"
-          ],
-          "hasUnquantified": false,
-          "unit": "tsp"
-        },
-        {
           "item": "ground coriander",
-          "qty": 0.25,
+          "qty": 0.5,
           "dim": "vol",
           "unitLabel": "tsp",
           "category": "spices",
           "fromMeals": [
-            "Grilled Lamb Kofte"
+            "Roasted Pork Tenderloin with Herb and Pistachio Salsa"
           ],
           "hasUnquantified": false,
           "unit": "tsp"
         },
         {
           "item": "ground cumin",
-          "qty": 0.67,
+          "qty": 0.33,
           "dim": "vol",
           "unitLabel": "tsp",
           "category": "spices",
           "fromMeals": [
             "Pan-Roasted Halibut with Chermoula",
-            "Grilled Lamb Kofte",
             "Kisir (Turkish Bulgur Salad)",
             "Lemony Roasted Baby Potatoes"
           ],
@@ -764,18 +722,6 @@
           ],
           "hasUnquantified": false,
           "unit": "tbsp"
-        },
-        {
-          "item": "ground nutmeg",
-          "qty": 0.13,
-          "dim": "vol",
-          "unitLabel": "tsp",
-          "category": "spices",
-          "fromMeals": [
-            "Grilled Lamb Kofte"
-          ],
-          "hasUnquantified": false,
-          "unit": "tsp"
         },
         {
           "item": "ground turmeric",
@@ -826,18 +772,6 @@
           ],
           "hasUnquantified": false,
           "unit": "tsp"
-        },
-        {
-          "item": "sweet smoked paprika",
-          "qty": 0.5,
-          "dim": "vol",
-          "unitLabel": "tsp",
-          "category": "spices",
-          "fromMeals": [
-            "Grilled Lamb Kofte"
-          ],
-          "hasUnquantified": false,
-          "unit": "tbsp"
         }
       ]
     },
@@ -887,23 +821,6 @@
           "unit": "cup"
         }
       ]
-    },
-    {
-      "category": "other",
-      "items": [
-        {
-          "item": "metal skewers",
-          "qty": 8,
-          "dim": "",
-          "unitLabel": "",
-          "category": "other",
-          "fromMeals": [
-            "Grilled Lamb Kofte"
-          ],
-          "hasUnquantified": false,
-          "unit": ""
-        }
-      ]
     }
   ],
   "excludedStaples": [
@@ -915,15 +832,27 @@
   ],
   "pendingScans": [
     {
-      "title": "Lamb kofte + kisir + tahini sauce (Wednesday leftovers)",
-      "day": "Thu",
-      "source": "Leftovers: ATK p.321 kofte, TMD kisir, ATK p.233 sauce",
+      "title": "Wiseguys veggie pizza, 2 slices, no Parmesan, outer crust left (mom's birthday)",
+      "day": "Sun",
+      "source": "Birthday dinner",
       "cookbook": true
     },
     {
-      "title": "Lamb kofte + kisir + tahini sauce (Wednesday leftovers)",
+      "title": "Wiseguys Greek salad, no feta or olives, dressing on the side",
+      "day": "Sun",
+      "source": "Birthday dinner",
+      "cookbook": true
+    },
+    {
+      "title": "Pork tenderloin + kisir (Wednesday leftovers)",
+      "day": "Thu",
+      "source": "Leftovers: TMD pork tenderloin and kisir",
+      "cookbook": true
+    },
+    {
+      "title": "Pork tenderloin + kisir (Wednesday leftovers)",
       "day": "Fri",
-      "source": "Leftovers: ATK p.321 kofte, TMD kisir, ATK p.233 sauce",
+      "source": "Leftovers: TMD pork tenderloin and kisir",
       "cookbook": true
     },
     {
@@ -939,5 +868,5 @@
       "cookbook": true
     }
   ],
-  "totalItems": 68
+  "totalItems": 62
 }

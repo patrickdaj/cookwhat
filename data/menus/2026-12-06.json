@@ -769,64 +769,50 @@
       }
     },
     {
-      "id": "lamb-kofte-wed",
+      "id": "pork-tenderloin-pistachio-salsa-wed",
       "day": "Wed",
       "slot": "dinner",
       "role": "main",
-      "title": "Grilled Lamb Kofte",
-      "source": "The Complete Mediterranean Cookbook (America's Test Kitchen) — p.321",
-      "sourceUrl": "",
-      "cuisine": "turkish",
-      "protein": "lamb",
+      "title": "Roasted Pork Tenderloin with Herb and Pistachio Salsa",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/roasted-pork-tenderloin-with-herb-and-pistachio-salsa/",
+      "cuisine": "mediterranean",
+      "protein": "pork",
       "tags": [
-        "book",
-        "uncooked",
+        "web",
+        "new",
         "weeknight",
-        "red-meat-night",
+        "marinate-ahead",
         "lunch-leftovers",
-        "freezer-friendly"
+        "lean"
       ],
-      "activeTimeMin": 30,
-      "totalTimeMin": 95,
-      "servings": 6,
+      "activeTimeMin": 20,
+      "totalTimeMin": 40,
+      "servings": 4,
       "ingredients": [
         {
-          "item": "ground lamb",
-          "qty": 1.5,
-          "unit": "lb",
+          "item": "pork tenderloin",
+          "qty": 1,
+          "unit": "",
           "category": "meat-seafood",
-          "note": "buy Sunday and freeze; fridge Tuesday night"
-        },
-        {
-          "item": "pine nuts",
-          "qty": 0.5,
-          "unit": "cup",
-          "category": "pantry",
-          "note": ""
+          "note": "1 to 1 1/4 lb (half the recipe's two); buy Tuesday or freeze and thaw Tuesday night"
         },
         {
           "item": "garlic",
-          "qty": 4,
+          "qty": 3,
           "unit": "clove",
           "category": "produce",
-          "note": "smashed"
+          "note": "minced"
         },
         {
-          "item": "sweet smoked paprika",
+          "item": "Dijon mustard",
           "qty": 1.5,
           "unit": "tsp",
-          "category": "spices",
-          "note": "the book says hot; sweet for Jami"
+          "category": "pantry",
+          "note": "half the recipe's tablespoon"
         },
         {
-          "item": "table salt",
-          "qty": 0.5,
-          "unit": "tsp",
-          "category": "spices",
-          "note": "half the book's 1 tsp"
-        },
-        {
-          "item": "ground cumin",
+          "item": "dried Greek oregano",
           "qty": 1,
           "unit": "tsp",
           "category": "spices",
@@ -834,93 +820,88 @@
         },
         {
           "item": "ground coriander",
+          "qty": 0.5,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "Aleppo pepper",
           "qty": 0.25,
           "unit": "tsp",
           "category": "spices",
-          "note": ""
+          "note": "half the half batch; mild"
         },
         {
-          "item": "ground cloves",
-          "qty": 0.25,
-          "unit": "tsp",
-          "category": "spices",
-          "note": ""
+          "item": "extra-virgin olive oil",
+          "qty": 0.5,
+          "unit": "cup",
+          "category": "pantry",
+          "note": "1/4 cup marinade (most stays in the dish) + 1 tbsp to sear + about 3 tbsp in the salsa"
         },
         {
-          "item": "ground nutmeg",
-          "qty": 0.125,
-          "unit": "tsp",
-          "category": "spices",
-          "note": ""
-        },
-        {
-          "item": "ground cinnamon",
-          "qty": 0.125,
-          "unit": "tsp",
-          "category": "spices",
-          "note": ""
-        },
-        {
-          "item": "yellow onion",
-          "qty": 1,
+          "item": "jalapeño",
+          "qty": 0.5,
           "unit": "",
           "category": "produce",
-          "note": "grated and drained (1/2 cup)"
+          "note": "seeded, finely chopped; optional (Jami)"
         },
         {
           "item": "fresh parsley",
-          "qty": 0.33,
+          "qty": 0.25,
           "unit": "cup",
           "category": "produce",
-          "note": "minced"
+          "note": "chopped"
         },
         {
           "item": "fresh mint",
-          "qty": 0.33,
+          "qty": 0.25,
           "unit": "cup",
           "category": "produce",
-          "note": "minced"
+          "note": "chopped"
         },
         {
-          "item": "unflavored gelatin",
-          "qty": 1.5,
-          "unit": "tsp",
+          "item": "shelled unsalted pistachios",
+          "qty": 3,
+          "unit": "tbsp",
           "category": "pantry",
-          "note": ""
+          "note": "chopped"
         },
         {
-          "item": "metal skewers",
-          "qty": 8,
+          "item": "lemon",
+          "qty": 1,
           "unit": "",
-          "category": "other",
-          "note": "12-inch; or shape into logs and broil"
+          "category": "produce",
+          "note": "zest and juice"
         }
       ],
-      "notes": "This week's one red-meat night. Makes 8 skewers: 2 tonight (about 1 1/3 each), 2 for your Thu and Fri lunches, 2 to freeze for lunches. Morning or lunch: process pine nuts, garlic, paprika, salt and spices to a paste; knead with lamb, onion, parsley, mint and gelatin 2 min; shape 8 five-inch logs on skewers; fridge at least 1 hour. Gas grill on high 15 min (or broiler, rack 4 in from the element); grill 4-7 min, flip, 4-7 min more to 160°F. Serve with the tahini-yogurt sauce and kisir. Salted light (1/2 tsp table salt in 1 1/2 lb): Jami, salt at the table.",
+      "notes": "This week's one red-meat night, and a lean one: pork tenderloin is about as lean as chicken breast. Makes 4: dinner for two, your Thu and Fri lunches (sliced, with the kisir). Morning or lunch: whisk garlic, Dijon, oregano, coriander, Aleppo and 1/4 cup oil; rub over the pork, fridge at least 3 hours. Evening: oven 375°F; let the pork sit out while it heats. Salsa: jalapeño (seeded, or leave it out for Jami), parsley, mint, pistachios, lemon zest and juice, about 3 tbsp oil. Sear the pork in 1 tbsp oil on all sides, roast 18-20 min to 145°F, rest 3 min, slice, pan juices and salsa over. No salt (the recipe salts the pork and salsa to taste, so none); the Dijon seasons it: Jami, salt at the table.",
       "nutrition": {
         "perServing": {
-          "calories": 330,
-          "proteinG": 23,
+          "calories": 300,
+          "proteinG": 28,
           "carbsG": 3,
-          "fatG": 25,
-          "saturatedFatG": 8,
+          "fatG": 20,
+          "saturatedFatG": 3,
           "fiberG": 1,
-          "sodiumMg": 260,
-          "potassiumMg": 330
+          "sodiumMg": 120,
+          "potassiumMg": 600
         },
-        "servings": 6,
-        "servingDescription": "1 1/3 kofte skewers (about 3 oz cooked lamb)",
+        "servings": 4,
+        "servingDescription": "About 4 oz sliced pork tenderloin with a quarter of the salsa",
         "method": "estimated",
         "confidence": "medium",
         "sodiumConfidence": "high",
         "sodiumDrivers": [
-          "table salt (1/2 tsp in the batch)",
-          "ground lamb",
-          "pine nuts"
+          "pork tenderloin",
+          "Dijon mustard (1 1/2 tsp)"
         ],
         "assumptions": [
-          "1 1/2 lb ground lamb over 6 servings; about a quarter of the fat renders out",
-          "Half the book's salt; sweet smoked paprika instead of hot"
+          "One tenderloin over 4 servings",
+          "About 1 tbsp of the marinade oil clings; the rest stays in the dish",
+          "About 80% of the salsa oil eaten",
+          "No added salt",
+          "Published 152 kcal for 8 servings counts little of the oil"
         ],
         "estimatedAt": "2026-12-06"
       }
@@ -1046,89 +1027,6 @@
       }
     },
     {
-      "id": "tahini-yogurt-sauce-wed",
-      "day": "Wed",
-      "slot": "dinner",
-      "role": "side",
-      "title": "Tahini-Yogurt Sauce",
-      "source": "The Complete Mediterranean Cookbook (America's Test Kitchen) — p.233",
-      "sourceUrl": "",
-      "cuisine": "turkish",
-      "protein": "vegetarian",
-      "tags": [
-        "book",
-        "uncooked",
-        "sauce",
-        "make-ahead"
-      ],
-      "activeTimeMin": 5,
-      "totalTimeMin": 35,
-      "servings": 6,
-      "ingredients": [
-        {
-          "item": "tahini",
-          "qty": 0.33,
-          "unit": "cup",
-          "category": "pantry",
-          "note": ""
-        },
-        {
-          "item": "plain Greek yogurt",
-          "qty": 0.33,
-          "unit": "cup",
-          "category": "dairy",
-          "note": "fine cooked into sauces"
-        },
-        {
-          "item": "lemon",
-          "qty": 1,
-          "unit": "",
-          "category": "produce",
-          "note": "3 tbsp juice"
-        },
-        {
-          "item": "garlic",
-          "qty": 1,
-          "unit": "clove",
-          "category": "produce",
-          "note": "minced"
-        },
-        {
-          "item": "Diamond Crystal kosher salt",
-          "qty": 0.75,
-          "unit": "tsp",
-          "category": "spices",
-          "note": "about half the sodium of the book's 3/4 tsp table salt"
-        }
-      ],
-      "notes": "Whisk tahini, yogurt, 1/4 cup water, lemon juice, garlic and the salt; rest 30 min. Keeps 4 days, so the extra goes with your kofte lunches. Salted light: Jami, salt at the table.",
-      "nutrition": {
-        "perServing": {
-          "calories": 90,
-          "proteinG": 4,
-          "carbsG": 4,
-          "fatG": 8,
-          "saturatedFatG": 1,
-          "fiberG": 1,
-          "sodiumMg": 140,
-          "potassiumMg": 80
-        },
-        "servings": 6,
-        "servingDescription": "About 2 1/2 tablespoons sauce",
-        "method": "estimated",
-        "confidence": "medium",
-        "sodiumConfidence": "high",
-        "sodiumDrivers": [
-          "Diamond Crystal kosher salt (3/4 tsp in the batch)",
-          "tahini"
-        ],
-        "assumptions": [
-          "Batch of about 1 cup split 6 ways"
-        ],
-        "estimatedAt": "2026-12-06"
-      }
-    },
-    {
       "id": "greek-salmon-thu",
       "day": "Thu",
       "slot": "dinner",
@@ -1234,15 +1132,15 @@
       }
     },
     {
-      "id": "kofte-kisir-lunch-thu",
+      "id": "pork-kisir-lunch-thu",
       "day": "Thu",
       "slot": "lunch",
       "role": "side",
-      "title": "Lamb kofte + kisir + tahini sauce (Wednesday leftovers)",
-      "source": "Leftovers: ATK p.321 kofte, TMD kisir, ATK p.233 sauce",
+      "title": "Pork tenderloin + kisir (Wednesday leftovers)",
+      "source": "Leftovers: TMD pork tenderloin and kisir",
       "sourceUrl": "",
       "cuisine": "mediterranean",
-      "protein": "lamb",
+      "protein": "pork",
       "tags": [
         "leftover",
         "just-him"
@@ -1251,30 +1149,30 @@
       "totalTimeMin": 5,
       "servings": 1,
       "ingredients": [],
-      "notes": "Kofte warmed in the microwave or a skillet; kisir cold.",
+      "notes": "Pork sliced cold or warmed briefly; kisir cold.",
       "nutrition": {
         "perServing": {
-          "calories": 630,
-          "proteinG": 32,
-          "carbsG": 40,
-          "fatG": 41,
-          "saturatedFatG": 10,
-          "fiberG": 9,
-          "sodiumMg": 440,
-          "potassiumMg": 760
+          "calories": 510,
+          "proteinG": 33,
+          "carbsG": 36,
+          "fatG": 28,
+          "saturatedFatG": 4,
+          "fiberG": 8,
+          "sodiumMg": 160,
+          "potassiumMg": 950
         },
         "servings": 1,
-        "servingDescription": "1 1/3 skewers, about 3/4 cup kisir and 2 1/2 tbsp sauce",
+        "servingDescription": "About 4 oz sliced pork with salsa and about 3/4 cup kisir",
         "method": "estimated",
         "confidence": "medium",
         "sodiumConfidence": "medium",
         "sodiumDrivers": [
-          "salt in the kofte",
-          "salt in the tahini sauce",
-          "ground lamb"
+          "pork tenderloin",
+          "Dijon in the marinade",
+          "tomato paste in the kisir"
         ],
         "assumptions": [
-          "Same per-serving numbers as Wednesday's three entries"
+          "Same per-serving numbers as Wednesday's pork and kisir entries"
         ],
         "estimatedAt": "2026-12-06"
       }
@@ -1529,15 +1427,15 @@
       }
     },
     {
-      "id": "kofte-kisir-lunch-fri",
+      "id": "pork-kisir-lunch-fri",
       "day": "Fri",
       "slot": "lunch",
       "role": "side",
-      "title": "Lamb kofte + kisir + tahini sauce (Wednesday leftovers)",
-      "source": "Leftovers: ATK p.321 kofte, TMD kisir, ATK p.233 sauce",
+      "title": "Pork tenderloin + kisir (Wednesday leftovers)",
+      "source": "Leftovers: TMD pork tenderloin and kisir",
       "sourceUrl": "",
       "cuisine": "mediterranean",
-      "protein": "lamb",
+      "protein": "pork",
       "tags": [
         "leftover",
         "just-him"
@@ -1546,30 +1444,30 @@
       "totalTimeMin": 5,
       "servings": 1,
       "ingredients": [],
-      "notes": "Kofte warmed in the microwave or a skillet; kisir cold.",
+      "notes": "Pork sliced cold or warmed briefly; kisir cold.",
       "nutrition": {
         "perServing": {
-          "calories": 630,
-          "proteinG": 32,
-          "carbsG": 40,
-          "fatG": 41,
-          "saturatedFatG": 10,
-          "fiberG": 9,
-          "sodiumMg": 440,
-          "potassiumMg": 760
+          "calories": 510,
+          "proteinG": 33,
+          "carbsG": 36,
+          "fatG": 28,
+          "saturatedFatG": 4,
+          "fiberG": 8,
+          "sodiumMg": 160,
+          "potassiumMg": 950
         },
         "servings": 1,
-        "servingDescription": "1 1/3 skewers, about 3/4 cup kisir and 2 1/2 tbsp sauce",
+        "servingDescription": "About 4 oz sliced pork with salsa and about 3/4 cup kisir",
         "method": "estimated",
         "confidence": "medium",
         "sodiumConfidence": "medium",
         "sodiumDrivers": [
-          "salt in the kofte",
-          "salt in the tahini sauce",
-          "ground lamb"
+          "pork tenderloin",
+          "Dijon in the marinade",
+          "tomato paste in the kisir"
         ],
         "assumptions": [
-          "Same per-serving numbers as Wednesday's three entries"
+          "Same per-serving numbers as Wednesday's pork and kisir entries"
         ],
         "estimatedAt": "2026-12-06"
       }
