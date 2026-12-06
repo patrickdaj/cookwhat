@@ -141,11 +141,11 @@
           "note": "chopped"
         },
         {
-          "item": "portobello mushroom caps",
-          "qty": 6,
+          "item": "baby bella mushrooms",
+          "qty": 8,
           "unit": "oz",
           "category": "produce",
-          "note": "3/4-inch pieces"
+          "note": "quartered (the portobellos went bad); use the whole 8-oz pack"
         },
         {
           "item": "garlic",
@@ -204,7 +204,7 @@
           "note": "with the onions and mushrooms; about half the book's salt"
         }
       ],
-      "notes": "Your lunch today and Monday, 2 thighs each. Oven 300°F; pat thighs dry, pepper only. Brown skin-side down in 1/2 tbsp oil 5-6 min a side; plate and DISCARD THE SKIN; pour off all but about 1/2 tbsp fat. Onion, mushrooms and the 1/4 tsp kosher salt 6-8 min; garlic and thyme 30 sec; flour 1 min; whisk in the wine; broth and tomatoes; nestle the thighs, cover, oven 35-40 min to 195°F. Stir in sage. Monday: reheat covered with a splash of water. No Parmesan rind (Jami). Salted light (1/4 tsp kosher in the pot): Jami, salt at the table.",
+      "notes": "Your lunch today and Monday, 2 thighs each. Oven 300°F; pat thighs dry, pepper only. Brown skin-side down in 1/2 tbsp oil 5-6 min a side; plate and DISCARD THE SKIN; pour off all but about 1/2 tbsp fat. Onion, the baby bellas (in for the portobellos) and the 1/4 tsp kosher salt 6-8 min; garlic and thyme 30 sec; flour 1 min; whisk in the wine; broth and tomatoes; nestle the thighs, cover, oven 35-40 min to 195°F. Stir in sage. Monday: reheat covered with a splash of water. No Parmesan rind (Jami). Salted light (1/4 tsp kosher in the pot): Jami, salt at the table.",
       "nutrition": {
         "perServing": {
           "calories": 480,
@@ -230,131 +230,105 @@
           "Skin discarded after browning",
           "Mutti low-sodium tomatoes at 85 mg per 1/2 cup",
           "No salt on the chicken",
-          "Half batch (4 thighs) as two lunches of 2 thighs"
+          "Half batch (4 thighs) as two lunches of 2 thighs",
+          "Baby bella mushrooms in place of portobello caps; same numbers"
         ],
         "estimatedAt": "2026-12-06"
       }
     },
     {
-      "id": "one-pan-barley-mushrooms-peas-lunch-sun",
+      "id": "basmati-pilaf-peas-lunch-sun",
       "day": "Sun",
       "slot": "lunch",
       "role": "side",
-      "title": "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)",
-      "source": "The Mediterranean Dish",
-      "sourceUrl": "https://www.themediterraneandish.com/one-pan-farro-recipe-with-mushrooms-and-peas/",
+      "title": "Basmati Rice Pilaf with Peas, Scallions, and Lemon",
+      "source": "The Complete Mediterranean Cookbook (America's Test Kitchen) — p.102",
+      "sourceUrl": "",
       "cuisine": "italian",
       "protein": "vegetarian",
       "tags": [
-        "web",
+        "book",
         "carb",
-        "whole-grain",
-        "substitution",
         "just-him",
-        "covers-mon",
-        "freezer-friendly",
-        "freeze-2"
+        "covers-mon"
       ],
       "activeTimeMin": 10,
-      "totalTimeMin": 50,
-      "servings": 4,
+      "totalTimeMin": 35,
+      "servings": 2,
       "ingredients": [
         {
-          "item": "pearled barley",
-          "qty": 1,
+          "item": "basmati rice",
+          "qty": 0.75,
           "unit": "cup",
           "category": "pantry",
-          "note": "in place of the recipe's farro; any grocery, near the rice and dried beans"
+          "note": "rinsed (half the book's 1 1/2 cups)"
         },
         {
           "item": "extra-virgin olive oil",
-          "qty": 1.5,
+          "qty": 0.5,
           "unit": "tbsp",
           "category": "pantry",
           "note": ""
         },
         {
-          "item": "green onions",
-          "qty": 3,
+          "item": "yellow onion",
+          "qty": 0.5,
           "unit": "",
           "category": "produce",
-          "note": "chopped"
-        },
-        {
-          "item": "baby bella mushrooms",
-          "qty": 8,
-          "unit": "oz",
-          "category": "produce",
-          "note": "sliced; you have mushrooms"
-        },
-        {
-          "item": "frozen peas",
-          "qty": 1,
-          "unit": "cup",
-          "category": "frozen",
-          "note": "you have them"
+          "note": "small, chopped fine"
         },
         {
           "item": "garlic",
           "qty": 1,
           "unit": "clove",
           "category": "produce",
-          "note": "chopped"
+          "note": "minced"
         },
         {
-          "item": "sweet paprika",
-          "qty": 1,
-          "unit": "tsp",
-          "category": "spices",
-          "note": ""
-        },
-        {
-          "item": "fresh thyme",
-          "qty": 2,
-          "unit": "sprig",
+          "item": "lemon",
+          "qty": 0.5,
+          "unit": "",
           "category": "produce",
-          "note": "leaves only"
+          "note": "1/2 tsp zest + 1/2 tbsp juice"
         },
         {
-          "item": "low-sodium chicken broth",
-          "qty": 3,
-          "unit": "cup",
-          "category": "canned",
-          "note": "boiling; barley needs more liquid than farro"
-        },
-        {
-          "item": "fresh mint",
+          "item": "frozen peas",
           "qty": 0.25,
           "unit": "cup",
+          "category": "frozen",
+          "note": "you have them"
+        },
+        {
+          "item": "green onions",
+          "qty": 1,
+          "unit": "",
           "category": "produce",
-          "note": "chopped, optional"
+          "note": "sliced thin"
         }
       ],
-      "notes": "The farro recipe's method with pearled barley, since there's no farro. Green onions, mushrooms and peas in the oil 3-4 min; garlic; barley, paprika and thyme 4-5 min. Add 3 cups boiling low-sodium broth, cover on medium-low 35-40 min until tender (add a splash of water if it dries out; drain any extra). Mint at the end. Make it alongside the braise today: a serving with today's and Monday's lunches, and 2 servings to freeze for later lunches. No barley? Whole-wheat couscous with the same mushrooms and peas: sauté them, add 1 cup couscous and 1 cup boiling broth, cover off the heat 7 min. No Parmesan, no salt: Jami, salt at the table.",
+      "notes": "The simpler side in place of the barley. Half batch for your two lunches. Onion in the oil 5 min; rice, garlic and lemon zest 3 min until the edges turn translucent; 1 1/8 cups water, simmer covered on low 16-18 min; off heat scatter the peas over, towel under the lid 10 min; green onions and lemon juice, fluff. Skip the red pepper flakes. No salt (the half batch's 1/8 tsp, halved, is a pinch): Jami, salt at the table.",
       "nutrition": {
         "perServing": {
-          "calories": 270,
-          "proteinG": 9,
-          "carbsG": 46,
-          "fatG": 6,
+          "calories": 300,
+          "proteinG": 6,
+          "carbsG": 62,
+          "fatG": 4,
           "saturatedFatG": 1,
-          "fiberG": 10,
-          "sodiumMg": 150,
-          "potassiumMg": 400
+          "fiberG": 2,
+          "sodiumMg": 20,
+          "potassiumMg": 130
         },
-        "servings": 4,
-        "servingDescription": "About 1 cup barley with mushrooms and peas",
+        "servings": 2,
+        "servingDescription": "About 1 1/4 cups pilaf",
         "method": "estimated",
-        "confidence": "medium",
-        "sodiumConfidence": "medium",
+        "confidence": "high",
+        "sodiumConfidence": "high",
         "sodiumDrivers": [
-          "low-sodium chicken broth",
           "frozen peas"
         ],
         "assumptions": [
-          "1 cup pearled barley over 4 servings",
-          "3 cups low-sodium broth (about 140 mg a cup), mostly absorbed",
-          "No salt, no Parmesan"
+          "Half batch split between two lunches",
+          "No added salt"
         ],
         "estimatedAt": "2026-12-06"
       }

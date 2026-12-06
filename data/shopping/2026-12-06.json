@@ -1,6 +1,6 @@
 {
   "weekOf": "2026-12-06",
-  "generatedAt": "2026-12-06T18:37:40.123Z",
+  "generatedAt": "2026-12-06T18:57:43.457Z",
   "targetServings": null,
   "sections": [
     {
@@ -13,7 +13,7 @@
           "unitLabel": "oz",
           "category": "produce",
           "fromMeals": [
-            "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)"
+            "Braised Chicken with Mushrooms and Tomatoes"
           ],
           "hasUnquantified": false,
           "unit": "oz"
@@ -121,7 +121,6 @@
           "unitLabel": "bunch",
           "category": "produce",
           "fromMeals": [
-            "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)",
             "Roasted Pork Tenderloin with Herb and Pistachio Salsa"
           ],
           "hasUnquantified": false,
@@ -162,7 +161,6 @@
           "category": "produce",
           "fromMeals": [
             "Braised Chicken with Mushrooms and Tomatoes",
-            "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)",
             "Basque Chicken and Peppers (Pollo al Chilindrón)"
           ],
           "hasUnquantified": false,
@@ -176,7 +174,7 @@
           "category": "produce",
           "fromMeals": [
             "Braised Chicken with Mushrooms and Tomatoes",
-            "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)",
+            "Basmati Rice Pilaf with Peas, Scallions, and Lemon",
             "Pan-Roasted Halibut with Chermoula",
             "Roasted Pork Tenderloin with Herb and Pistachio Salsa",
             "Greek Salmon",
@@ -189,12 +187,12 @@
         },
         {
           "item": "green onions",
-          "qty": 7,
+          "qty": 5,
           "dim": "",
           "unitLabel": "",
           "category": "produce",
           "fromMeals": [
-            "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)",
+            "Basmati Rice Pilaf with Peas, Scallions, and Lemon",
             "Kisir (Turkish Bulgur Salad)",
             "Greek Salmon"
           ],
@@ -215,11 +213,12 @@
         },
         {
           "item": "lemon",
-          "qty": 4.5,
+          "qty": 5,
           "dim": "",
           "unitLabel": "",
           "category": "produce",
           "fromMeals": [
+            "Basmati Rice Pilaf with Peas, Scallions, and Lemon",
             "Pan-Roasted Halibut with Chermoula",
             "Roasted Pork Tenderloin with Herb and Pistachio Salsa",
             "Kisir (Turkish Bulgur Salad)",
@@ -241,18 +240,6 @@
           ],
           "hasUnquantified": false,
           "unit": ""
-        },
-        {
-          "item": "portobello mushroom caps",
-          "qty": 6,
-          "dim": "oz",
-          "unitLabel": "oz",
-          "category": "produce",
-          "fromMeals": [
-            "Braised Chicken with Mushrooms and Tomatoes"
-          ],
-          "hasUnquantified": false,
-          "unit": "oz"
         },
         {
           "item": "red bell peppers",
@@ -280,12 +267,13 @@
         },
         {
           "item": "yellow onion",
-          "qty": 2.5,
+          "qty": 3,
           "dim": "",
           "unitLabel": "",
           "category": "produce",
           "fromMeals": [
             "Braised Chicken with Mushrooms and Tomatoes",
+            "Basmati Rice Pilaf with Peas, Scallions, and Lemon",
             "Mediterranean Chicken and Rice",
             "Spanakorizo (Greek Spinach Rice)",
             "Basque Chicken and Peppers (Pollo al Chilindrón)"
@@ -394,11 +382,12 @@
       "items": [
         {
           "item": "basmati rice",
-          "qty": 2,
+          "qty": 2.75,
           "dim": "vol",
           "unitLabel": "cup",
           "category": "pantry",
           "fromMeals": [
+            "Basmati Rice Pilaf with Peas, Scallions, and Lemon",
             "Mediterranean Chicken and Rice"
           ],
           "hasUnquantified": false,
@@ -453,18 +442,6 @@
           "unit": "cup"
         },
         {
-          "item": "pearled barley",
-          "qty": 1,
-          "dim": "vol",
-          "unitLabel": "cup",
-          "category": "pantry",
-          "fromMeals": [
-            "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)"
-          ],
-          "hasUnquantified": false,
-          "unit": "cup"
-        },
-        {
           "item": "pomegranate molasses",
           "qty": 1,
           "dim": "vol",
@@ -507,13 +484,12 @@
       "items": [
         {
           "item": "low-sodium chicken broth",
-          "qty": 94,
+          "qty": 46,
           "dim": "vol",
           "unitLabel": "cup",
           "category": "canned",
           "fromMeals": [
             "Braised Chicken with Mushrooms and Tomatoes",
-            "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)",
             "Mediterranean Chicken and Rice",
             "Lemony Roasted Baby Potatoes"
           ],
@@ -761,17 +737,16 @@
         },
         {
           "item": "sweet paprika",
-          "qty": 1.75,
+          "qty": 0.25,
           "dim": "vol",
           "unitLabel": "tsp",
           "category": "spices",
           "fromMeals": [
-            "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)",
             "Kisir (Turkish Bulgur Salad)",
             "Lemony Roasted Baby Potatoes"
           ],
           "hasUnquantified": false,
-          "unit": "tsp"
+          "unit": "tbsp"
         }
       ]
     },
@@ -780,12 +755,12 @@
       "items": [
         {
           "item": "frozen peas",
-          "qty": 2,
+          "qty": 1.25,
           "dim": "vol",
           "unitLabel": "cup",
           "category": "frozen",
           "fromMeals": [
-            "One-Pan Barley with Mushrooms and Peas (farro recipe, made with barley)",
+            "Basmati Rice Pilaf with Peas, Scallions, and Lemon",
             "Mediterranean Chicken and Rice"
           ],
           "hasUnquantified": false,
@@ -868,5 +843,5 @@
       "cookbook": true
     }
   ],
-  "totalItems": 62
+  "totalItems": 60
 }
