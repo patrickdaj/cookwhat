@@ -1,6 +1,6 @@
 {
   "weekOf": "2026-12-06",
-  "generatedAt": "2026-12-06T18:59:08.420Z",
+  "generatedAt": "2026-12-06T22:35:19.196Z",
   "targetServings": null,
   "sections": [
     {
@@ -168,7 +168,7 @@
         },
         {
           "item": "garlic",
-          "qty": 16,
+          "qty": 17,
           "dim": "clove",
           "unitLabel": "clove",
           "category": "produce",
@@ -357,23 +357,6 @@
       ]
     },
     {
-      "category": "deli",
-      "items": [
-        {
-          "item": "jamón serrano",
-          "qty": 1,
-          "dim": "oz",
-          "unitLabel": "oz",
-          "category": "deli",
-          "fromMeals": [
-            "Basque Chicken and Peppers (Pollo al Chilindrón)"
-          ],
-          "hasUnquantified": false,
-          "unit": "oz"
-        }
-      ]
-    },
-    {
       "category": "pantry",
       "items": [
         {
@@ -457,6 +440,18 @@
           "category": "pantry",
           "fromMeals": [
             "Roasted Pork Tenderloin with Herb and Pistachio Salsa"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "sherry vinegar",
+          "qty": 0.33,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "pantry",
+          "fromMeals": [
+            "Basque Chicken and Peppers (Pollo al Chilindrón)"
           ],
           "hasUnquantified": false,
           "unit": "tbsp"
@@ -721,7 +716,7 @@
         },
         {
           "item": "smoked Spanish paprika",
-          "qty": 0.5,
+          "qty": 0.33,
           "dim": "vol",
           "unitLabel": "tsp",
           "category": "spices",
@@ -729,7 +724,7 @@
             "Basque Chicken and Peppers (Pollo al Chilindrón)"
           ],
           "hasUnquantified": false,
-          "unit": "tsp"
+          "unit": "tbsp"
         },
         {
           "item": "sweet paprika",
