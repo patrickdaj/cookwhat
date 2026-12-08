@@ -673,10 +673,7 @@
         "new",
         "weeknight",
         "one-pot",
-        "batch",
-        "lunch-leftovers",
-        "freezer-friendly",
-        "freeze-2"
+        "batch"
       ],
       "activeTimeMin": 20,
       "totalTimeMin": 45,
@@ -781,7 +778,7 @@
           "note": "to garnish"
         }
       ],
-      "notes": "One pot, about 45 min with 20 hands-on. Makes 6: dinner for two, your Tue and Wed lunches, and 2 for the freezer. Soak the rice while you prep. Mix the allspice, cardamom, turmeric and 1 tsp black pepper. Cut the thighs in half, pat dry, coat with most of the spice mix (no salt: the recipe salts to taste). Brown in the oil in a deep lidded skillet, briefly on both sides; plate. Onion, carrots and peas 4 min; chickpeas, drained rice and the rest of the spice mix; chicken back in, cinnamon sticks, bay and the boiling broth. Boil, then cover on low about 20 min until the rice is tender and the chicken hits 165°F. Parsley on top. Salted light (no salt at all): Jami, salt at the table.",
+      "notes": "One pot, about 45 min with 20 hands-on. Makes 6: dinner for two, your Tue and Wed lunches, and 2 for the freezer. Soak the rice while you prep. Mix the allspice, cardamom, turmeric and 1 tsp black pepper. Cut the thighs in half, pat dry, coat with most of the spice mix (no salt: the recipe salts to taste). Brown in the oil in a deep lidded skillet, briefly on both sides; plate. Onion, carrots and peas 4 min; chickpeas, drained rice and the rest of the spice mix; chicken back in, cinnamon sticks, bay and the boiling broth. Boil, then cover on low about 20 min until the rice is tender and the chicken hits 165°F. Parsley on top. Salted light (no salt at all): Jami, salt at the table. (Rated 1: gross; the leftovers were thrown out, so no Tue/Wed lunches or freezer portions from it.)",
       "nutrition": {
         "perServing": {
           "calories": 510,
@@ -1892,98 +1889,6 @@
         ],
         "assumptions": [
           "Half batch split 3 ways"
-        ],
-        "estimatedAt": "2026-12-06"
-      }
-    },
-    {
-      "id": "chicken-rice-lunch-tue",
-      "day": "Tue",
-      "slot": "lunch",
-      "role": "side",
-      "title": "Mediterranean chicken and rice (Monday leftovers)",
-      "source": "Leftovers: The Mediterranean Dish chicken and rice",
-      "sourceUrl": "",
-      "cuisine": "levantine",
-      "protein": "chicken",
-      "tags": [
-        "leftover",
-        "just-him"
-      ],
-      "activeTimeMin": 3,
-      "totalTimeMin": 5,
-      "servings": 1,
-      "ingredients": [],
-      "notes": "Reheat covered with a splash of water.",
-      "nutrition": {
-        "perServing": {
-          "calories": 510,
-          "proteinG": 31,
-          "carbsG": 64,
-          "fatG": 13,
-          "saturatedFatG": 2,
-          "fiberG": 5,
-          "sodiumMg": 190,
-          "potassiumMg": 580
-        },
-        "servings": 1,
-        "servingDescription": "1 thigh (in two pieces) with about 1 1/4 cups rice, carrots, peas and chickpeas",
-        "method": "estimated",
-        "confidence": "medium",
-        "sodiumConfidence": "high",
-        "sodiumDrivers": [
-          "chicken thighs",
-          "low-sodium broth",
-          "frozen peas"
-        ],
-        "assumptions": [
-          "Same per-serving numbers as Monday's chicken and rice entry"
-        ],
-        "estimatedAt": "2026-12-06"
-      }
-    },
-    {
-      "id": "chicken-rice-lunch-wed",
-      "day": "Wed",
-      "slot": "lunch",
-      "role": "side",
-      "title": "Mediterranean chicken and rice (Monday leftovers)",
-      "source": "Leftovers: The Mediterranean Dish chicken and rice",
-      "sourceUrl": "",
-      "cuisine": "levantine",
-      "protein": "chicken",
-      "tags": [
-        "leftover",
-        "just-him"
-      ],
-      "activeTimeMin": 3,
-      "totalTimeMin": 5,
-      "servings": 1,
-      "ingredients": [],
-      "notes": "Reheat covered with a splash of water.",
-      "nutrition": {
-        "perServing": {
-          "calories": 510,
-          "proteinG": 31,
-          "carbsG": 64,
-          "fatG": 13,
-          "saturatedFatG": 2,
-          "fiberG": 5,
-          "sodiumMg": 190,
-          "potassiumMg": 580
-        },
-        "servings": 1,
-        "servingDescription": "1 thigh (in two pieces) with about 1 1/4 cups rice, carrots, peas and chickpeas",
-        "method": "estimated",
-        "confidence": "medium",
-        "sodiumConfidence": "high",
-        "sodiumDrivers": [
-          "chicken thighs",
-          "low-sodium broth",
-          "frozen peas"
-        ],
-        "assumptions": [
-          "Same per-serving numbers as Monday's chicken and rice entry"
         ],
         "estimatedAt": "2026-12-06"
       }
