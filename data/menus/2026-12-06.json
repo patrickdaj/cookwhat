@@ -154,9 +154,85 @@
       }
     },
     {
-      "id": "yogurt-bowl-berry-walnut-wed",
+      "id": "egg-scramble-spinach-wed",
       "day": "Wed",
       "slot": "breakfast",
+      "role": "side",
+      "title": "3-egg scramble with spinach on whole-wheat toast",
+      "source": "",
+      "sourceUrl": "",
+      "cuisine": "mediterranean",
+      "protein": "egg",
+      "tags": [
+        "breakfast",
+        "quick",
+        "just-him"
+      ],
+      "activeTimeMin": 5,
+      "totalTimeMin": 5,
+      "servings": 1,
+      "ingredients": [
+        {
+          "item": "eggs",
+          "qty": 3,
+          "unit": "",
+          "category": "dairy",
+          "note": ""
+        },
+        {
+          "item": "baby spinach",
+          "qty": 1,
+          "unit": "cup",
+          "category": "produce",
+          "note": "a handful from Thursday's bag"
+        },
+        {
+          "item": "whole-wheat bread",
+          "qty": 1,
+          "unit": "slice",
+          "category": "bakery",
+          "note": "toasted"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 0.5,
+          "unit": "tsp",
+          "category": "pantry",
+          "note": ""
+        }
+      ],
+      "notes": "Wilt the spinach in the oil, add the beaten eggs, scramble softly; pepper, no salt. On a slice of whole-wheat toast.",
+      "nutrition": {
+        "perServing": {
+          "calories": 320,
+          "proteinG": 24,
+          "carbsG": 15,
+          "fatG": 18,
+          "saturatedFatG": 5,
+          "fiberG": 3,
+          "sodiumMg": 380,
+          "potassiumMg": 450
+        },
+        "servings": 1,
+        "servingDescription": "3 scrambled eggs with spinach on 1 slice of whole-wheat toast",
+        "method": "estimated",
+        "confidence": "high",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "eggs",
+          "whole-wheat bread"
+        ],
+        "assumptions": [
+          "3 large eggs, no added salt",
+          "1 slice whole-wheat bread (about 140 mg)"
+        ],
+        "estimatedAt": "2026-12-08"
+      }
+    },
+    {
+      "id": "yogurt-bowl-berry-walnut-lunch-wed",
+      "day": "Wed",
+      "slot": "lunch",
       "role": "side",
       "title": "Yogurt bowl: blueberries, walnuts and honey",
       "source": "",
@@ -164,7 +240,7 @@
       "cuisine": "mediterranean",
       "protein": "vegetarian",
       "tags": [
-        "breakfast",
+        "lunch",
         "no-cook",
         "just-him"
       ],
@@ -201,7 +277,7 @@
           "note": ""
         }
       ],
-      "notes": "Your classic: berries straight from the freezer (or fresh), walnuts, a drizzle of honey.",
+      "notes": "Moved from breakfast to lunch: berries, walnuts and a drizzle of honey over the yogurt.",
       "nutrition": {
         "perServing": {
           "calories": 225,
