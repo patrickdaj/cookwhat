@@ -346,6 +346,13 @@ Add each as its own meal on the same `day`/`slot`
 - **Truly trivial accompaniments** (plain rice, couscous) can be a `side` with a
   short recipe, or just left as a shopping ingredient — ask the user. They may
   still want a quick recipe (e.g. couscous).
+- **Check the liquid in one-pot rice dishes (2026-12-08).** The TMD
+  Mediterranean chicken and rice called for 2 cups broth to 2 cups basmati; in
+  his skillet it didn't cover the rice and came out chalky, and adding stock
+  late didn't save it. When a one-pot or baked rice recipe gives less than
+  about 1 1/2 cups liquid per cup of rice (soaked or not), write the fix into
+  the notes: about 1 1/2 : 1 boiling liquid, enough to cover the rice by 1/4
+  inch, a tight lid, lowest heat, and a covered rest.
 - **Recipe ids must contain a hyphen** (e.g. `fondant-potatoes`). The docs build
   excludes `recipes/*-*.md` from the nav; a single-word id (`couscous`) would
   break `mkdocs build --strict`.
