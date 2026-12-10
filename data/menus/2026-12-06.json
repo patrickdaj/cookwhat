@@ -1664,139 +1664,255 @@
       }
     },
     {
-      "id": "pollo-al-chilindron-fri",
+      "id": "roasted-chicken-thighs-fri",
       "day": "Fri",
       "slot": "dinner",
       "role": "main",
-      "title": "Basque Chicken and Peppers (Pollo al Chilindrón)",
-      "source": "The Mediterranean Dish",
-      "sourceUrl": "https://www.themediterraneandish.com/basque-chicken-and-peppers-pollo-al-chilindron/",
-      "cuisine": "spanish",
+      "title": "Crispy Roasted Chicken Thighs with Peppers and Onion",
+      "source": "The Complete Mediterranean Cookbook (America's Test Kitchen) — p.296 method; seasoning from TMD Italian-Style Sheet Pan Chicken",
+      "sourceUrl": "https://www.themediterraneandish.com/sheet-pan-chicken-recipe/",
+      "cuisine": "italian",
       "protein": "chicken",
       "tags": [
+        "book",
         "web",
-        "new",
-        "batch",
-        "freezer-friendly",
-        "freeze-3"
+        "weeknight",
+        "sheet-pan",
+        "lunch-leftovers"
       ],
-      "activeTimeMin": 30,
-      "totalTimeMin": 70,
-      "servings": 6,
+      "activeTimeMin": 15,
+      "totalTimeMin": 45,
+      "servings": 4,
       "ingredients": [
         {
-          "item": "bone-in chicken thighs",
+          "item": "bone-in skin-on chicken thighs",
           "qty": 2,
           "unit": "lb",
           "category": "meat-seafood",
-          "note": "buy Sunday and freeze; fridge Thursday morning"
+          "note": "about 6; in place of the Basque chicken"
         },
         {
           "item": "extra-virgin olive oil",
-          "qty": 2,
+          "qty": 1.5,
           "unit": "tbsp",
           "category": "pantry",
           "note": ""
         },
         {
-          "item": "yellow onion",
-          "qty": 1,
-          "unit": "",
-          "category": "produce",
-          "note": "thinly sliced"
-        },
-        {
-          "item": "red bell peppers",
-          "qty": 3,
-          "unit": "",
-          "category": "produce",
-          "note": "thinly sliced (one more than the recipe, for more vegetable)"
-        },
-        {
           "item": "garlic",
-          "qty": 5,
+          "qty": 3,
           "unit": "clove",
           "category": "produce",
-          "note": "thinly sliced (one more than the recipe, in place of the jamón)"
+          "note": "minced"
         },
         {
-          "item": "smoked Spanish paprika",
+          "item": "dried oregano",
+          "qty": 2,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "paprika",
           "qty": 1,
           "unit": "tsp",
           "category": "spices",
-          "note": "sweet; double the recipe, in place of the jamón"
-        },
-        {
-          "item": "Mutti low-sodium baby Roma tomatoes",
-          "qty": 1,
-          "unit": "can",
-          "category": "canned",
-          "note": "in place of fire-roasted tomatoes"
-        },
-        {
-          "item": "dry white wine",
-          "qty": 0.5,
-          "unit": "cup",
-          "category": "beverages",
           "note": ""
         },
         {
-          "item": "sugar",
+          "item": "ground coriander",
           "qty": 1,
           "unit": "tsp",
-          "category": "pantry",
+          "category": "spices",
           "note": ""
         },
         {
-          "item": "bay leaf",
+          "item": "lemon",
           "qty": 1,
           "unit": "",
-          "category": "spices",
-          "note": ""
-        },
-        {
-          "item": "fresh thyme",
-          "qty": 3,
-          "unit": "sprig",
           "category": "produce",
-          "note": ""
+          "note": "zest, then juice over the top"
         },
         {
-          "item": "sherry vinegar",
+          "item": "red bell pepper",
           "qty": 1,
-          "unit": "tsp",
-          "category": "pantry",
-          "note": "a splash at the end for depth; or red wine vinegar"
+          "unit": "",
+          "category": "produce",
+          "note": "chunks"
+        },
+        {
+          "item": "red onion",
+          "qty": 0.5,
+          "unit": "",
+          "category": "produce",
+          "note": "chunks"
         }
       ],
-      "notes": "Makes 6: Friday dinner for two, your Saturday lunch, and 3 to freeze for lunches. Pat the chicken dry, pepper only. Sear skin-side down in the oil 3-4 min a side; pull off and discard the skin; pour off all but 2 tbsp fat. Onion, peppers and garlic 8-10 min; the 1 tsp smoked paprika 30 sec; tomatoes, wine, sugar, bay and thyme, scraping the pan; nestle the chicken, simmer covered on low about 40 min until tender. No jamón: the extra smoked paprika and garlic stand in for it, and a teaspoon of sherry vinegar stirred in at the end brightens it. No salt (the recipe salts to taste, so none): Jami, salt at the table.",
+      "notes": "ATK's crispy-thigh method with The Mediterranean Dish's sheet-pan seasoning, replacing the Basque chicken (no bacon or fire-roasted tomatoes needed). Rimmed sheet pan in the oven, 450°F. Pat thighs dry, poke the skin 10-12 times, rub with 1 tbsp oil, garlic, oregano, paprika, coriander, lemon zest and pepper. Skin side down on the hot pan, peppers and onion tossed with 1/2 tbsp oil around the edges, 20-25 min to about 160°F; flip skin side up and broil 4-5 min to 175°F; warm Tuesday's carrots on the pan for the last 5 min. Lemon juice over everything. No salt: Jami, salt at the table.",
       "nutrition": {
         "perServing": {
-          "calories": 250,
-          "proteinG": 22,
-          "carbsG": 10,
-          "fatG": 13,
-          "saturatedFatG": 3,
-          "fiberG": 2,
+          "calories": 360,
+          "proteinG": 25,
+          "carbsG": 6,
+          "fatG": 25,
+          "saturatedFatG": 6,
+          "fiberG": 1,
           "sodiumMg": 110,
-          "potassiumMg": 550
+          "potassiumMg": 400
         },
-        "servings": 6,
-        "servingDescription": "1 to 2 skinless thighs (about 3 oz meat) with about 3/4 cup peppers and sauce",
+        "servings": 4,
+        "servingDescription": "1 1/2 skin-on thighs with roasted peppers and onion",
         "method": "estimated",
         "confidence": "medium",
-        "sodiumConfidence": "medium",
+        "sodiumConfidence": "high",
         "sodiumDrivers": [
-          "chicken thighs",
-          "Mutti low-sodium tomatoes",
-          "red bell peppers"
+          "chicken thighs"
         ],
         "assumptions": [
-          "Skin removed after searing; no jamón; Mutti low-sodium tomatoes",
-          "Published 452 kcal is skin-on with 3 1/2 oz jamón, so this runs lower",
-          "No added salt"
+          "Skin on, about a third of the fat rendered onto the pan",
+          "No added salt",
+          "2 lb bone-in thighs over 4 servings: dinner for two plus 2 lunches"
         ],
-        "estimatedAt": "2026-12-06"
+        "estimatedAt": "2026-12-10"
+      }
+    },
+    {
+      "id": "honey-carrots-leftover-fri",
+      "day": "Fri",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Honey Glazed Carrots with Orange and Cumin (Tuesday leftovers)",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/honey-glazed-carrots-with-orange-and-cumin/",
+      "cuisine": "moroccan",
+      "protein": "vegetarian",
+      "tags": [
+        "leftover",
+        "veg"
+      ],
+      "activeTimeMin": 0,
+      "totalTimeMin": 5,
+      "servings": 2,
+      "ingredients": [],
+      "notes": "Tuesday's extra carrots, warmed on the sheet pan for the last 5 minutes.",
+      "nutrition": {
+        "perServing": {
+          "calories": 190,
+          "proteinG": 2,
+          "carbsG": 32,
+          "fatG": 7,
+          "saturatedFatG": 1,
+          "fiberG": 6,
+          "sodiumMg": 160,
+          "potassiumMg": 760
+        },
+        "servings": 2,
+        "servingDescription": "About 1 cup glazed carrots",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "carrots"
+        ],
+        "assumptions": [
+          "Same per-serving numbers as Tuesday's entry"
+        ],
+        "estimatedAt": "2026-12-10"
+      }
+    },
+    {
+      "id": "couscous-leftover-fri",
+      "day": "Fri",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Whole-wheat couscous (leftover)",
+      "source": "The Complete Mediterranean Cookbook (America's Test Kitchen) — p.161",
+      "sourceUrl": "",
+      "cuisine": "moroccan",
+      "protein": "vegetarian",
+      "tags": [
+        "leftover",
+        "carb"
+      ],
+      "activeTimeMin": 0,
+      "totalTimeMin": 3,
+      "servings": 2,
+      "ingredients": [],
+      "notes": "Warmed with a splash of water.",
+      "nutrition": {
+        "perServing": {
+          "calories": 280,
+          "proteinG": 8,
+          "carbsG": 46,
+          "fatG": 5,
+          "saturatedFatG": 1,
+          "fiberG": 6,
+          "sodiumMg": 10,
+          "potassiumMg": 160
+        },
+        "servings": 2,
+        "servingDescription": "About 1 cup couscous",
+        "method": "estimated",
+        "confidence": "high",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "whole-wheat couscous"
+        ],
+        "assumptions": [
+          "Same per-serving numbers as Tuesday's entry"
+        ],
+        "estimatedAt": "2026-12-10"
+      }
+    },
+    {
+      "id": "sliced-avocado-fri",
+      "day": "Fri",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Sliced avocado with lemon and olive oil",
+      "source": "",
+      "sourceUrl": "",
+      "cuisine": "mediterranean",
+      "protein": "vegetarian",
+      "tags": [
+        "extra"
+      ],
+      "activeTimeMin": 2,
+      "totalTimeMin": 2,
+      "servings": 2,
+      "ingredients": [
+        {
+          "item": "avocados",
+          "qty": 1,
+          "unit": "",
+          "category": "produce",
+          "note": "you have them"
+        }
+      ],
+      "notes": "Sliced, with a squeeze of lemon and a drizzle of olive oil. No salt.",
+      "nutrition": {
+        "perServing": {
+          "calories": 130,
+          "proteinG": 2,
+          "carbsG": 6,
+          "fatG": 12,
+          "saturatedFatG": 2,
+          "fiberG": 5,
+          "sodiumMg": 10,
+          "potassiumMg": 360
+        },
+        "servings": 2,
+        "servingDescription": "Half an avocado",
+        "method": "estimated",
+        "confidence": "high",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "avocado"
+        ],
+        "assumptions": [
+          "Half an avocado each, 1/2 tsp oil"
+        ],
+        "estimatedAt": "2026-12-10"
       }
     },
     {
@@ -1841,130 +1957,6 @@
         ],
         "assumptions": [
           "Same per-serving numbers as Wednesday's pork and kisir entries"
-        ],
-        "estimatedAt": "2026-12-06"
-      }
-    },
-    {
-      "id": "lemony-roasted-baby-potatoes-fri",
-      "day": "Fri",
-      "slot": "dinner",
-      "role": "side",
-      "title": "Lemony Roasted Baby Potatoes",
-      "source": "The Mediterranean Dish",
-      "sourceUrl": "https://www.themediterraneandish.com/lemony-roasted-baby-potatoes/",
-      "cuisine": "spanish",
-      "protein": "vegetarian",
-      "tags": [
-        "web",
-        "new",
-        "carb"
-      ],
-      "activeTimeMin": 15,
-      "totalTimeMin": 45,
-      "servings": 3,
-      "ingredients": [
-        {
-          "item": "baby Yukon Gold potatoes",
-          "qty": 1,
-          "unit": "lb",
-          "category": "produce",
-          "note": "halved (half the recipe)"
-        },
-        {
-          "item": "dried oregano",
-          "qty": 0.5,
-          "unit": "tsp",
-          "category": "spices",
-          "note": ""
-        },
-        {
-          "item": "ground cumin",
-          "qty": 0.25,
-          "unit": "tsp",
-          "category": "spices",
-          "note": ""
-        },
-        {
-          "item": "sweet paprika",
-          "qty": 0.25,
-          "unit": "tsp",
-          "category": "spices",
-          "note": ""
-        },
-        {
-          "item": "Diamond Crystal kosher salt",
-          "qty": 0.125,
-          "unit": "tsp",
-          "category": "spices",
-          "note": "half the half batch's 1/4 tsp"
-        },
-        {
-          "item": "garlic",
-          "qty": 3,
-          "unit": "clove",
-          "category": "produce",
-          "note": "minced"
-        },
-        {
-          "item": "fresh ginger",
-          "qty": 0.5,
-          "unit": "tsp",
-          "category": "produce",
-          "note": "grated"
-        },
-        {
-          "item": "lemon",
-          "qty": 0.5,
-          "unit": "",
-          "category": "produce",
-          "note": "zest and juice"
-        },
-        {
-          "item": "extra-virgin olive oil",
-          "qty": 2,
-          "unit": "tbsp",
-          "category": "pantry",
-          "note": ""
-        },
-        {
-          "item": "low-sodium chicken broth",
-          "qty": 0.625,
-          "unit": "cup",
-          "category": "canned",
-          "note": "a generous 1/2 cup"
-        },
-        {
-          "item": "fresh parsley",
-          "qty": 0.25,
-          "unit": "cup",
-          "category": "produce",
-          "note": "chopped"
-        }
-      ],
-      "notes": "Half batch: two tonight, one with your Saturday lunch. Oven 400°F. Toss the potatoes with the spices, salt, garlic, ginger, lemon and oil in a broiler-safe dish; pour the broth around them; cover with foil and bake 30-40 min; uncover and broil 3 min until golden. Parsley on top. Salted light (1/8 tsp kosher): Jami, salt at the table.",
-      "nutrition": {
-        "perServing": {
-          "calories": 200,
-          "proteinG": 3,
-          "carbsG": 27,
-          "fatG": 9,
-          "saturatedFatG": 1,
-          "fiberG": 3,
-          "sodiumMg": 80,
-          "potassiumMg": 620
-        },
-        "servings": 3,
-        "servingDescription": "About 3/4 cup potatoes",
-        "method": "estimated",
-        "confidence": "high",
-        "sodiumConfidence": "high",
-        "sodiumDrivers": [
-          "low-sodium broth",
-          "Diamond Crystal kosher salt (1/8 tsp)"
-        ],
-        "assumptions": [
-          "Half batch split 3 ways"
         ],
         "estimatedAt": "2026-12-06"
       }
