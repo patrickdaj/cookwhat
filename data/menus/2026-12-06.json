@@ -1664,116 +1664,139 @@
       }
     },
     {
-      "id": "roasted-chicken-thighs-fri",
+      "id": "pollo-al-chilindron-fri",
       "day": "Fri",
       "slot": "dinner",
       "role": "main",
-      "title": "Crispy Roasted Chicken Thighs with Peppers and Onion",
-      "source": "The Complete Mediterranean Cookbook (America's Test Kitchen) — p.296 method; seasoning from TMD Italian-Style Sheet Pan Chicken",
-      "sourceUrl": "https://www.themediterraneandish.com/sheet-pan-chicken-recipe/",
-      "cuisine": "italian",
+      "title": "Basque Chicken and Peppers (Pollo al Chilindrón)",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/basque-chicken-and-peppers-pollo-al-chilindron/",
+      "cuisine": "spanish",
       "protein": "chicken",
       "tags": [
-        "book",
         "web",
-        "weeknight",
-        "sheet-pan",
-        "lunch-leftovers"
+        "new",
+        "batch",
+        "freezer-friendly",
+        "freeze-3"
       ],
-      "activeTimeMin": 15,
-      "totalTimeMin": 45,
-      "servings": 4,
+      "activeTimeMin": 30,
+      "totalTimeMin": 70,
+      "servings": 6,
       "ingredients": [
         {
-          "item": "bone-in skin-on chicken thighs",
+          "item": "bone-in chicken thighs",
           "qty": 2,
           "unit": "lb",
           "category": "meat-seafood",
-          "note": "about 6; in place of the Basque chicken"
+          "note": "buy Sunday and freeze; fridge Thursday morning"
         },
         {
           "item": "extra-virgin olive oil",
-          "qty": 1.5,
+          "qty": 2,
           "unit": "tbsp",
           "category": "pantry",
           "note": ""
         },
         {
-          "item": "garlic",
-          "qty": 3,
-          "unit": "clove",
-          "category": "produce",
-          "note": "minced"
-        },
-        {
-          "item": "dried oregano",
-          "qty": 2,
-          "unit": "tsp",
-          "category": "spices",
-          "note": ""
-        },
-        {
-          "item": "paprika",
-          "qty": 1,
-          "unit": "tsp",
-          "category": "spices",
-          "note": ""
-        },
-        {
-          "item": "ground coriander",
-          "qty": 1,
-          "unit": "tsp",
-          "category": "spices",
-          "note": ""
-        },
-        {
-          "item": "lemon",
+          "item": "yellow onion",
           "qty": 1,
           "unit": "",
           "category": "produce",
-          "note": "zest, then juice over the top"
+          "note": "thinly sliced"
         },
         {
           "item": "red bell peppers",
           "qty": 3,
           "unit": "",
           "category": "produce",
-          "note": "chunks; all three from the Basque-chicken shopping"
+          "note": "thinly sliced (one more than the recipe, for more vegetable)"
         },
         {
-          "item": "red onion",
-          "qty": 0.5,
-          "unit": "",
+          "item": "garlic",
+          "qty": 5,
+          "unit": "clove",
           "category": "produce",
-          "note": "chunks"
+          "note": "thinly sliced (one more than the recipe, in place of the jamón)"
+        },
+        {
+          "item": "smoked Spanish paprika",
+          "qty": 1,
+          "unit": "tsp",
+          "category": "spices",
+          "note": "sweet; double the recipe, in place of the jamón"
+        },
+        {
+          "item": "Mutti low-sodium baby Roma tomatoes",
+          "qty": 1,
+          "unit": "can",
+          "category": "canned",
+          "note": "in place of fire-roasted tomatoes"
+        },
+        {
+          "item": "dry white wine",
+          "qty": 0.5,
+          "unit": "cup",
+          "category": "beverages",
+          "note": ""
+        },
+        {
+          "item": "sugar",
+          "qty": 1,
+          "unit": "tsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "bay leaf",
+          "qty": 1,
+          "unit": "",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "fresh thyme",
+          "qty": 3,
+          "unit": "sprig",
+          "category": "produce",
+          "note": ""
+        },
+        {
+          "item": "sherry vinegar",
+          "qty": 1,
+          "unit": "tsp",
+          "category": "pantry",
+          "note": "a splash at the end for depth; or red wine vinegar"
         }
       ],
-      "notes": "ATK's crispy-thigh method with The Mediterranean Dish's sheet-pan seasoning, replacing the Basque chicken (no bacon or fire-roasted tomatoes needed). Rimmed sheet pan in the oven, 450°F. Pat thighs dry, poke the skin 10-12 times, rub with 1 tbsp oil, garlic, oregano, paprika, coriander, lemon zest and pepper. Skin side down on the hot pan, peppers and onion tossed with 1/2 tbsp oil around the edges, 20-25 min to about 160°F; flip skin side up and broil 4-5 min to 175°F; the potatoes roast on a second pan alongside. Lemon juice over everything. No salt: Jami, salt at the table.",
+      "notes": "Makes 6: Friday dinner for two, your Saturday lunch, and 3 to freeze for lunches. Pat the chicken dry, pepper only. Sear skin-side down in the oil 3-4 min a side; pull off and discard the skin; pour off all but 2 tbsp fat. Onion, peppers and garlic 8-10 min; the 1 tsp smoked paprika 30 sec; tomatoes, wine, sugar, bay and thyme, scraping the pan; nestle the chicken, simmer covered on low about 40 min until tender. No jamón: the extra smoked paprika and garlic stand in for it, and a teaspoon of sherry vinegar stirred in at the end brightens it. No salt (the recipe salts to taste, so none): Jami, salt at the table.",
       "nutrition": {
         "perServing": {
-          "calories": 380,
-          "proteinG": 25,
-          "carbsG": 9,
-          "fatG": 25,
-          "saturatedFatG": 6,
+          "calories": 250,
+          "proteinG": 22,
+          "carbsG": 10,
+          "fatG": 13,
+          "saturatedFatG": 3,
           "fiberG": 2,
           "sodiumMg": 110,
-          "potassiumMg": 520
+          "potassiumMg": 550
         },
-        "servings": 4,
-        "servingDescription": "1 1/2 skin-on thighs with roasted peppers and onion",
+        "servings": 6,
+        "servingDescription": "1 to 2 skinless thighs (about 3 oz meat) with about 3/4 cup peppers and sauce",
         "method": "estimated",
         "confidence": "medium",
-        "sodiumConfidence": "high",
+        "sodiumConfidence": "medium",
         "sodiumDrivers": [
-          "chicken thighs"
+          "chicken thighs",
+          "Mutti low-sodium tomatoes",
+          "red bell peppers"
         ],
         "assumptions": [
-          "Skin on, about a third of the fat rendered onto the pan",
-          "No added salt",
-          "2 lb bone-in thighs over 4 servings: dinner for two plus 2 lunches"
+          "Skin removed after searing; no jamón; Mutti low-sodium tomatoes",
+          "Published 452 kcal is skin-on with 3 1/2 oz jamón, so this runs lower",
+          "No added salt"
         ],
-        "estimatedAt": "2026-12-11"
+        "estimatedAt": "2026-12-06"
       }
     },
     {
@@ -1845,7 +1868,7 @@
           "note": "zest and juice"
         }
       ],
-      "notes": "The recipe's seasoning, roasted on a second sheet pan next to the chicken instead of baked covered in broth (the carrots got tossed). Halve the potatoes, toss with the oil, garlic, oregano, cumin, paprika, lemon zest and pepper; roast cut side down at 450°F about 30-35 min, flipping once; lemon juice at the end. No salt: Jami, salt at the table.",
+      "notes": "The recipe's seasoning, roasted on a sheet pan instead of baked covered in broth, while the Basque chicken simmers. Halve the potatoes, toss with the oil, garlic, oregano, cumin, paprika, lemon zest and pepper; roast cut side down at 425-450°F about 30-35 min, flipping once; lemon juice at the end. No salt: Jami, salt at the table.",
       "nutrition": {
         "perServing": {
           "calories": 200,
