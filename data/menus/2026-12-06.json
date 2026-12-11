@@ -1664,233 +1664,122 @@
       }
     },
     {
-      "id": "pollo-al-chilindron-fri",
+      "id": "greek-chicken-potatoes-fri",
       "day": "Fri",
       "slot": "dinner",
       "role": "main",
-      "title": "Basque Chicken and Peppers (Pollo al Chilindrón)",
+      "title": "Greek Chicken and Potatoes",
       "source": "The Mediterranean Dish",
-      "sourceUrl": "https://www.themediterraneandish.com/basque-chicken-and-peppers-pollo-al-chilindron/",
-      "cuisine": "spanish",
+      "sourceUrl": "https://www.themediterraneandish.com/greek-chicken-and-potato-dinner/",
+      "cuisine": "greek",
       "protein": "chicken",
       "tags": [
         "web",
         "new",
-        "batch",
-        "freezer-friendly",
-        "freeze-3"
+        "one-pan",
+        "lunch-leftovers"
       ],
-      "activeTimeMin": 30,
+      "activeTimeMin": 15,
       "totalTimeMin": 70,
-      "servings": 6,
+      "servings": 4,
       "ingredients": [
         {
-          "item": "bone-in chicken thighs",
+          "item": "bone-in skin-on chicken thighs",
           "qty": 2,
           "unit": "lb",
           "category": "meat-seafood",
-          "note": "buy Sunday and freeze; fridge Thursday morning"
+          "note": "about 6 (the recipe uses 3 lb of mixed pieces)"
         },
         {
-          "item": "extra-virgin olive oil",
-          "qty": 2,
-          "unit": "tbsp",
-          "category": "pantry",
-          "note": ""
+          "item": "baby Yukon Gold potatoes",
+          "qty": 1,
+          "unit": "lb",
+          "category": "produce",
+          "note": "halved (the recipe uses 2 lb gold potatoes in wedges)"
         },
         {
           "item": "yellow onion",
           "qty": 1,
           "unit": "",
           "category": "produce",
-          "note": "thinly sliced"
+          "note": "halved and sliced"
         },
         {
           "item": "red bell peppers",
-          "qty": 3,
+          "qty": 2,
           "unit": "",
           "category": "produce",
-          "note": "thinly sliced (one more than the recipe, for more vegetable)"
+          "note": "in thick strips, if you still have them; added for a real vegetable"
         },
         {
-          "item": "garlic",
-          "qty": 5,
-          "unit": "clove",
+          "item": "lemon",
+          "qty": 2,
+          "unit": "",
           "category": "produce",
-          "note": "thinly sliced (one more than the recipe, in place of the jamón)"
+          "note": "1 sliced + about 3 tbsp juice"
         },
         {
-          "item": "smoked Spanish paprika",
-          "qty": 1,
-          "unit": "tsp",
-          "category": "spices",
-          "note": "sweet; double the recipe, in place of the jamón"
-        },
-        {
-          "item": "Mutti low-sodium baby Roma tomatoes",
-          "qty": 1,
-          "unit": "can",
-          "category": "canned",
-          "note": "in place of fire-roasted tomatoes"
-        },
-        {
-          "item": "dry white wine",
-          "qty": 0.5,
+          "item": "low-sodium chicken broth",
+          "qty": 0.66,
           "unit": "cup",
-          "category": "beverages",
+          "category": "canned",
           "note": ""
-        },
-        {
-          "item": "sugar",
-          "qty": 1,
-          "unit": "tsp",
-          "category": "pantry",
-          "note": ""
-        },
-        {
-          "item": "bay leaf",
-          "qty": 1,
-          "unit": "",
-          "category": "spices",
-          "note": ""
-        },
-        {
-          "item": "fresh thyme",
-          "qty": 3,
-          "unit": "sprig",
-          "category": "produce",
-          "note": ""
-        },
-        {
-          "item": "sherry vinegar",
-          "qty": 1,
-          "unit": "tsp",
-          "category": "pantry",
-          "note": "a splash at the end for depth; or red wine vinegar"
-        }
-      ],
-      "notes": "Makes 6: Friday dinner for two, your Saturday lunch, and 3 to freeze for lunches. Pat the chicken dry, pepper only. Sear skin-side down in the oil 3-4 min a side; pull off and discard the skin; pour off all but 2 tbsp fat. Onion, peppers and garlic 8-10 min; the 1 tsp smoked paprika 30 sec; tomatoes, wine, sugar, bay and thyme, scraping the pan; nestle the chicken, simmer covered on low about 40 min until tender. No jamón: the extra smoked paprika and garlic stand in for it, and a teaspoon of sherry vinegar stirred in at the end brightens it. No salt (the recipe salts to taste, so none): Jami, salt at the table.",
-      "nutrition": {
-        "perServing": {
-          "calories": 250,
-          "proteinG": 22,
-          "carbsG": 10,
-          "fatG": 13,
-          "saturatedFatG": 3,
-          "fiberG": 2,
-          "sodiumMg": 110,
-          "potassiumMg": 550
-        },
-        "servings": 6,
-        "servingDescription": "1 to 2 skinless thighs (about 3 oz meat) with about 3/4 cup peppers and sauce",
-        "method": "estimated",
-        "confidence": "medium",
-        "sodiumConfidence": "medium",
-        "sodiumDrivers": [
-          "chicken thighs",
-          "Mutti low-sodium tomatoes",
-          "red bell peppers"
-        ],
-        "assumptions": [
-          "Skin removed after searing; no jamón; Mutti low-sodium tomatoes",
-          "Published 452 kcal is skin-on with 3 1/2 oz jamón, so this runs lower",
-          "No added salt"
-        ],
-        "estimatedAt": "2026-12-06"
-      }
-    },
-    {
-      "id": "lemony-roasted-baby-potatoes-fri",
-      "day": "Fri",
-      "slot": "dinner",
-      "role": "side",
-      "title": "Lemony Roasted Baby Potatoes (sheet-pan version)",
-      "source": "The Mediterranean Dish",
-      "sourceUrl": "https://www.themediterraneandish.com/lemony-roasted-baby-potatoes/",
-      "cuisine": "italian",
-      "protein": "vegetarian",
-      "tags": [
-        "web",
-        "carb",
-        "sheet-pan"
-      ],
-      "activeTimeMin": 10,
-      "totalTimeMin": 35,
-      "servings": 3,
-      "ingredients": [
-        {
-          "item": "baby Yukon Gold potatoes",
-          "qty": 1,
-          "unit": "lb",
-          "category": "produce",
-          "note": "halved; the bag you bought for Friday"
         },
         {
           "item": "extra-virgin olive oil",
-          "qty": 1.5,
+          "qty": 3,
           "unit": "tbsp",
           "category": "pantry",
           "note": ""
         },
         {
           "item": "garlic",
-          "qty": 2,
+          "qty": 8,
           "unit": "clove",
           "category": "produce",
           "note": "minced"
         },
         {
-          "item": "dried oregano",
-          "qty": 0.5,
-          "unit": "tsp",
+          "item": "dried oregano or rosemary",
+          "qty": 1,
+          "unit": "tbsp",
           "category": "spices",
           "note": ""
         },
         {
-          "item": "ground cumin",
-          "qty": 0.25,
-          "unit": "tsp",
-          "category": "spices",
-          "note": ""
-        },
-        {
-          "item": "sweet paprika",
-          "qty": 0.25,
-          "unit": "tsp",
-          "category": "spices",
-          "note": ""
-        },
-        {
-          "item": "lemon",
-          "qty": 0.5,
+          "item": "ground nutmeg",
+          "qty": null,
           "unit": "",
-          "category": "produce",
-          "note": "zest and juice"
+          "category": "spices",
+          "note": "a pinch"
         }
       ],
-      "notes": "The recipe's seasoning, roasted on a sheet pan instead of baked covered in broth, while the Basque chicken simmers. Halve the potatoes, toss with the oil, garlic, oregano, cumin, paprika, lemon zest and pepper; roast cut side down at 425-450°F about 30-35 min, flipping once; lemon juice at the end. No salt: Jami, salt at the table.",
+      "notes": "In place of the Basque chicken: one pan, just the thighs and potatoes you have. No Kalamatas (not your thing). Oven 375°F. Potatoes, onion and peppers in a 9x13 dish, pepper only; thighs on top skin side up, lemon slices tucked around, broth poured in. Whisk the oil, lemon juice, garlic, oregano and nutmeg; spoon over everything, under the skin too. Bake uncovered 50-60 min until the chicken is 175°F and the potatoes are tender; broil 3 min if you want crisper skin. Parsley if you have it. No salt (the recipe salts generously to taste, so none): Jami, salt at the table.",
       "nutrition": {
         "perServing": {
-          "calories": 200,
-          "proteinG": 3,
-          "carbsG": 27,
-          "fatG": 9,
-          "saturatedFatG": 1,
-          "fiberG": 3,
-          "sodiumMg": 10,
-          "potassiumMg": 620
+          "calories": 480,
+          "proteinG": 26,
+          "carbsG": 28,
+          "fatG": 29,
+          "saturatedFatG": 7,
+          "fiberG": 4,
+          "sodiumMg": 130,
+          "potassiumMg": 820
         },
-        "servings": 3,
-        "servingDescription": "About 3/4 cup roasted potatoes",
+        "servings": 4,
+        "servingDescription": "1 1/2 skin-on thighs with about 3/4 cup potatoes, peppers and onion",
         "method": "estimated",
-        "confidence": "high",
+        "confidence": "medium",
         "sodiumConfidence": "high",
         "sodiumDrivers": [
-          "potatoes"
+          "chicken thighs",
+          "low-sodium broth"
         ],
         "assumptions": [
-          "No broth and no salt",
-          "1 lb over 3 servings: dinner for two plus a lunch"
+          "2 lb thighs and 1 lb potatoes over 4 servings: dinner for two plus 2 lunches",
+          "Skin on; about half the oil stays in the dish",
+          "No added salt; low-sodium broth",
+          "Published 194 kcal for 6 servings counts lighter pieces and little oil"
         ],
         "estimatedAt": "2026-12-11"
       }
