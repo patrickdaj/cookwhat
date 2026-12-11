@@ -1734,11 +1734,11 @@
           "note": "zest, then juice over the top"
         },
         {
-          "item": "red bell pepper",
-          "qty": 1,
+          "item": "red bell peppers",
+          "qty": 3,
           "unit": "",
           "category": "produce",
-          "note": "chunks"
+          "note": "chunks; all three from the Basque-chicken shopping"
         },
         {
           "item": "red onion",
@@ -1748,17 +1748,17 @@
           "note": "chunks"
         }
       ],
-      "notes": "ATK's crispy-thigh method with The Mediterranean Dish's sheet-pan seasoning, replacing the Basque chicken (no bacon or fire-roasted tomatoes needed). Rimmed sheet pan in the oven, 450°F. Pat thighs dry, poke the skin 10-12 times, rub with 1 tbsp oil, garlic, oregano, paprika, coriander, lemon zest and pepper. Skin side down on the hot pan, peppers and onion tossed with 1/2 tbsp oil around the edges, 20-25 min to about 160°F; flip skin side up and broil 4-5 min to 175°F; warm Tuesday's carrots on the pan for the last 5 min. Lemon juice over everything. No salt: Jami, salt at the table.",
+      "notes": "ATK's crispy-thigh method with The Mediterranean Dish's sheet-pan seasoning, replacing the Basque chicken (no bacon or fire-roasted tomatoes needed). Rimmed sheet pan in the oven, 450°F. Pat thighs dry, poke the skin 10-12 times, rub with 1 tbsp oil, garlic, oregano, paprika, coriander, lemon zest and pepper. Skin side down on the hot pan, peppers and onion tossed with 1/2 tbsp oil around the edges, 20-25 min to about 160°F; flip skin side up and broil 4-5 min to 175°F; the potatoes roast on a second pan alongside. Lemon juice over everything. No salt: Jami, salt at the table.",
       "nutrition": {
         "perServing": {
-          "calories": 360,
+          "calories": 380,
           "proteinG": 25,
-          "carbsG": 6,
+          "carbsG": 9,
           "fatG": 25,
           "saturatedFatG": 6,
-          "fiberG": 1,
+          "fiberG": 2,
           "sodiumMg": 110,
-          "potassiumMg": 400
+          "potassiumMg": 520
         },
         "servings": 4,
         "servingDescription": "1 1/2 skin-on thighs with roasted peppers and onion",
@@ -1773,95 +1773,103 @@
           "No added salt",
           "2 lb bone-in thighs over 4 servings: dinner for two plus 2 lunches"
         ],
-        "estimatedAt": "2026-12-10"
+        "estimatedAt": "2026-12-11"
       }
     },
     {
-      "id": "honey-carrots-leftover-fri",
+      "id": "lemony-roasted-baby-potatoes-fri",
       "day": "Fri",
       "slot": "dinner",
       "role": "side",
-      "title": "Honey Glazed Carrots with Orange and Cumin (Tuesday leftovers)",
+      "title": "Lemony Roasted Baby Potatoes (sheet-pan version)",
       "source": "The Mediterranean Dish",
-      "sourceUrl": "https://www.themediterraneandish.com/honey-glazed-carrots-with-orange-and-cumin/",
-      "cuisine": "moroccan",
+      "sourceUrl": "https://www.themediterraneandish.com/lemony-roasted-baby-potatoes/",
+      "cuisine": "italian",
       "protein": "vegetarian",
       "tags": [
-        "leftover",
-        "veg"
+        "web",
+        "carb",
+        "sheet-pan"
       ],
-      "activeTimeMin": 0,
-      "totalTimeMin": 5,
-      "servings": 2,
-      "ingredients": [],
-      "notes": "Tuesday's extra carrots, warmed on the sheet pan for the last 5 minutes.",
-      "nutrition": {
-        "perServing": {
-          "calories": 190,
-          "proteinG": 2,
-          "carbsG": 32,
-          "fatG": 7,
-          "saturatedFatG": 1,
-          "fiberG": 6,
-          "sodiumMg": 160,
-          "potassiumMg": 760
+      "activeTimeMin": 10,
+      "totalTimeMin": 35,
+      "servings": 3,
+      "ingredients": [
+        {
+          "item": "baby Yukon Gold potatoes",
+          "qty": 1,
+          "unit": "lb",
+          "category": "produce",
+          "note": "halved; the bag you bought for Friday"
         },
-        "servings": 2,
-        "servingDescription": "About 1 cup glazed carrots",
-        "method": "estimated",
-        "confidence": "medium",
-        "sodiumConfidence": "high",
-        "sodiumDrivers": [
-          "carrots"
-        ],
-        "assumptions": [
-          "Same per-serving numbers as Tuesday's entry"
-        ],
-        "estimatedAt": "2026-12-10"
-      }
-    },
-    {
-      "id": "couscous-leftover-fri",
-      "day": "Fri",
-      "slot": "dinner",
-      "role": "side",
-      "title": "Whole-wheat couscous (leftover)",
-      "source": "The Complete Mediterranean Cookbook (America's Test Kitchen) — p.161",
-      "sourceUrl": "",
-      "cuisine": "moroccan",
-      "protein": "vegetarian",
-      "tags": [
-        "leftover",
-        "carb"
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 1.5,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "garlic",
+          "qty": 2,
+          "unit": "clove",
+          "category": "produce",
+          "note": "minced"
+        },
+        {
+          "item": "dried oregano",
+          "qty": 0.5,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "ground cumin",
+          "qty": 0.25,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "sweet paprika",
+          "qty": 0.25,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "lemon",
+          "qty": 0.5,
+          "unit": "",
+          "category": "produce",
+          "note": "zest and juice"
+        }
       ],
-      "activeTimeMin": 0,
-      "totalTimeMin": 3,
-      "servings": 2,
-      "ingredients": [],
-      "notes": "Warmed with a splash of water.",
+      "notes": "The recipe's seasoning, roasted on a second sheet pan next to the chicken instead of baked covered in broth (the carrots got tossed). Halve the potatoes, toss with the oil, garlic, oregano, cumin, paprika, lemon zest and pepper; roast cut side down at 450°F about 30-35 min, flipping once; lemon juice at the end. No salt: Jami, salt at the table.",
       "nutrition": {
         "perServing": {
-          "calories": 280,
-          "proteinG": 8,
-          "carbsG": 46,
-          "fatG": 5,
+          "calories": 200,
+          "proteinG": 3,
+          "carbsG": 27,
+          "fatG": 9,
           "saturatedFatG": 1,
-          "fiberG": 6,
+          "fiberG": 3,
           "sodiumMg": 10,
-          "potassiumMg": 160
+          "potassiumMg": 620
         },
-        "servings": 2,
-        "servingDescription": "About 1 cup couscous",
+        "servings": 3,
+        "servingDescription": "About 3/4 cup roasted potatoes",
         "method": "estimated",
         "confidence": "high",
         "sodiumConfidence": "high",
         "sodiumDrivers": [
-          "whole-wheat couscous"
+          "potatoes"
         ],
         "assumptions": [
-          "Same per-serving numbers as Tuesday's entry"
+          "No broth and no salt",
+          "1 lb over 3 servings: dinner for two plus a lunch"
         ],
-        "estimatedAt": "2026-12-10"
+        "estimatedAt": "2026-12-11"
       }
     },
     {
