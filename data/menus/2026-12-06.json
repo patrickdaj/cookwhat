@@ -1706,10 +1706,10 @@
         },
         {
           "item": "red bell peppers",
-          "qty": 2,
+          "qty": 3,
           "unit": "",
           "category": "produce",
-          "note": "in thick strips, if you still have them; added for a real vegetable"
+          "note": "in thick strips; all three"
         },
         {
           "item": "lemon",
@@ -1757,17 +1757,17 @@
       "notes": "In place of the Basque chicken: one pan, just the thighs and potatoes you have. No Kalamatas (not your thing). Oven 375°F. Potatoes, onion and peppers in a 9x13 dish, pepper only; thighs on top skin side up, lemon slices tucked around, broth poured in. Whisk the oil, lemon juice, garlic, oregano and nutmeg; spoon over everything, under the skin too. Bake uncovered 50-60 min until the chicken is 175°F and the potatoes are tender; broil 3 min if you want crisper skin. Parsley if you have it. No salt (the recipe salts generously to taste, so none): Jami, salt at the table.",
       "nutrition": {
         "perServing": {
-          "calories": 480,
+          "calories": 490,
           "proteinG": 26,
-          "carbsG": 28,
+          "carbsG": 30,
           "fatG": 29,
           "saturatedFatG": 7,
-          "fiberG": 4,
+          "fiberG": 5,
           "sodiumMg": 130,
-          "potassiumMg": 820
+          "potassiumMg": 880
         },
         "servings": 4,
-        "servingDescription": "1 1/2 skin-on thighs with about 3/4 cup potatoes, peppers and onion",
+        "servingDescription": "1 1/2 skin-on thighs with about 1 cup potatoes, peppers and onion",
         "method": "estimated",
         "confidence": "medium",
         "sodiumConfidence": "high",
