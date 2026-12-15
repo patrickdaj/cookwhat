@@ -712,7 +712,7 @@
     },
     {
       "id": "spinach-ricotta-stuffed-shells-elizabeth",
-      "day": "Wed",
+      "day": "Sat",
       "slot": "dinner",
       "role": "side",
       "title": "Spinach-Ricotta Stuffed Shells (for Elizabeth)",
@@ -727,7 +727,9 @@
         "optional",
         "vegetarian",
         "freezer-friendly",
-        "make-ahead"
+        "make-ahead",
+        "weekend",
+        "shop-separately"
       ],
       "activeTimeMin": 45,
       "totalTimeMin": 90,
@@ -844,7 +846,7 @@
           "note": "about 4 shells each"
         }
       ],
-      "notes": "Elizabeth's family is vegetarian; this whole pan is hers, made as written (she isn't watching sodium). Sauce: garlic in 1/4 cup oil until golden, then the tomatoes, oregano, a pinch of red pepper, 1/2 tsp kosher salt and pepper; simmer 15-20 min until thick. Oven 375°F. Boil the shells in salted water about 9 min, rinse cold, spread on a sheet. Wilt the spinach in 1 tbsp oil, squeeze it very dry in a towel and chop. Filling: spinach, ricotta, mozzarella, parsley, 1/4 cup Parmesan, lemon zest, egg, 1/2 tsp salt, 1 tsp pepper. Half the sauce in the pan, shells filled and set open side up, rest of the sauce over. Foil on, 30 min; foil off, 10 min more until browned in spots; rest 10 min. To portion: about 4 shells with sauce per container, extra sauce on top so they don't dry out. Her note: keeps 4 days in the fridge or 2-3 months frozen; reheat covered at 350°F about 30 min from frozen, or microwave after thawing.",
+      "notes": "Moved to the weekend (Elizabeth is busy during the week); shop for it separately on Saturday. Elizabeth's family is vegetarian; this whole pan is hers, made as written (she isn't watching sodium). Sauce: garlic in 1/4 cup oil until golden, then the tomatoes, oregano, a pinch of red pepper, 1/2 tsp kosher salt and pepper; simmer 15-20 min until thick. Oven 375°F. Boil the shells in salted water about 9 min, rinse cold, spread on a sheet. Wilt the spinach in 1 tbsp oil, squeeze it very dry in a towel and chop. Filling: spinach, ricotta, mozzarella, parsley, 1/4 cup Parmesan, lemon zest, egg, 1/2 tsp salt, 1 tsp pepper. Half the sauce in the pan, shells filled and set open side up, rest of the sauce over. Foil on, 30 min; foil off, 10 min more until browned in spots; rest 10 min. To portion: about 4 shells with sauce per container, extra sauce on top so they don't dry out. Her note: keeps 4 days in the fridge or 2-3 months frozen; reheat covered at 350°F about 30 min from frozen, or microwave after thawing.",
       "nutrition": {
         "perServing": {
           "calories": 400,
