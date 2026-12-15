@@ -91,9 +91,10 @@ replanned as all-Mediterranean, using what was already in the house for Monday.
 - **Breakfasts: just him, and easy for real (2026-11-02).** His wife does her own
   breakfast, so plan one person. No recipes, no night-before prep, nothing
   multi-step (no shakshuka or frittatas). Rotate a handful of 1–5 minute options:
-  - **Yogurt bowl:** about 3/4 cup regular plain yogurt with frozen berries,
-    walnuts and a drizzle of honey. He doesn't like **Greek yogurt straight for
-    breakfast**, but it's fine cooked into food and sauces (tzatziki, marinades).
+  - **Yogurt bowl:** about 3/4 cup plain **Greek yogurt** with frozen berries,
+    walnuts and a drizzle of honey. He eats Greek yogurt every day for breakfast
+    (corrected 2026-12-15; an older note said regular yogurt). One tub covers
+    breakfasts and any tzatziki that week.
   - **Microwave oatmeal:** 1/2 cup old-fashioned oats + 1 cup water for 2–3
     minutes, topped with banana and cinnamon (the oats help LDL).
   - **He likes eggs.** Easy ones: a microwave mug scramble with spinach or leftover
