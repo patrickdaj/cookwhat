@@ -1,0 +1,754 @@
+{
+  "weekOf": "2026-12-13",
+  "generatedAt": "2026-12-15T03:37:13.225Z",
+  "targetServings": null,
+  "sections": [
+    {
+      "category": "produce",
+      "items": [
+        {
+          "item": "carrots",
+          "qty": 4,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Chicken Stew in a Rich Tomato Broth (double batch, extras for Elizabeth)"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "English cucumber",
+          "qty": 1.4,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Greek Turkey Burgers (no feta)",
+            "Simple Mediterranean Cucumber Salad",
+            "Tzatziki Sauce"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "fresh dill",
+          "qty": 1,
+          "dim": "bunch",
+          "unitLabel": "bunch",
+          "category": "produce",
+          "fromMeals": [
+            "Toasted Orzo Pasta (no Parmesan)",
+            "Simple Mediterranean Cucumber Salad",
+            "Tzatziki Sauce"
+          ],
+          "hasUnquantified": false,
+          "unit": "bunch"
+        },
+        {
+          "item": "fresh mint",
+          "qty": 1,
+          "dim": "bunch",
+          "unitLabel": "bunch",
+          "category": "produce",
+          "fromMeals": [
+            "Roasted Pork Tenderloin with Herb and Pistachio Salsa",
+            "Greek Turkey Burgers (no feta)"
+          ],
+          "hasUnquantified": false,
+          "unit": "bunch"
+        },
+        {
+          "item": "fresh parsley",
+          "qty": 1,
+          "dim": "bunch",
+          "unitLabel": "bunch",
+          "category": "produce",
+          "fromMeals": [
+            "Roasted Pork Tenderloin with Herb and Pistachio Salsa",
+            "Kisir (Turkish Bulgur Salad)",
+            "Garlic and Herb Boiled Potatoes",
+            "Chicken Stew in a Rich Tomato Broth (double batch, extras for Elizabeth)",
+            "Sauteed Green Beans",
+            "Toasted Orzo Pasta (no Parmesan)",
+            "Oven Baked Salmon in Foil"
+          ],
+          "hasUnquantified": false,
+          "unit": "bunch"
+        },
+        {
+          "item": "fresh parsley or dill",
+          "qty": 3,
+          "dim": "vol",
+          "unitLabel": "tbsp",
+          "category": "produce",
+          "fromMeals": [
+            "Sautéed Zucchini with Garlic and Herbs (ATK ribbon recipe, cut in half-moons)"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "fresh thyme",
+          "qty": 1,
+          "dim": "bunch",
+          "unitLabel": "bunch",
+          "category": "produce",
+          "fromMeals": [
+            "Oven Baked Salmon in Foil",
+            "Chicken Stew in a Rich Tomato Broth (double batch, extras for Elizabeth)"
+          ],
+          "hasUnquantified": false,
+          "unit": "bunch"
+        },
+        {
+          "item": "garlic",
+          "qty": 32.5,
+          "dim": "clove",
+          "unitLabel": "clove",
+          "category": "produce",
+          "fromMeals": [
+            "Roasted Pork Tenderloin with Herb and Pistachio Salsa",
+            "Sautéed Zucchini with Garlic and Herbs (ATK ribbon recipe, cut in half-moons)",
+            "Oven Baked Salmon in Foil",
+            "Garlic and Herb Boiled Potatoes",
+            "Chicken Stew in a Rich Tomato Broth (double batch, extras for Elizabeth)",
+            "Mediterranean Baked Fish with Tomatoes and Capers (cod)",
+            "Sauteed Green Beans",
+            "Toasted Orzo Pasta (no Parmesan)",
+            "Greek Turkey Burgers (no feta)",
+            "Tzatziki Sauce"
+          ],
+          "hasUnquantified": false,
+          "unit": "clove"
+        },
+        {
+          "item": "green beans",
+          "qty": 1,
+          "dim": "lb",
+          "unitLabel": "lb",
+          "category": "produce",
+          "fromMeals": [
+            "Sauteed Green Beans"
+          ],
+          "hasUnquantified": false,
+          "unit": "lb"
+        },
+        {
+          "item": "green onions",
+          "qty": 5,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Kisir (Turkish Bulgur Salad)",
+            "Oven Baked Salmon in Foil"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "jalapeño",
+          "qty": 0.5,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Roasted Pork Tenderloin with Herb and Pistachio Salsa"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "lemon",
+          "qty": 4.75,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Roasted Pork Tenderloin with Herb and Pistachio Salsa",
+            "Kisir (Turkish Bulgur Salad)",
+            "Oven Baked Salmon in Foil",
+            "Mediterranean Baked Fish with Tomatoes and Capers (cod)",
+            "Sauteed Green Beans",
+            "Toasted Orzo Pasta (no Parmesan)",
+            "Simple Mediterranean Cucumber Salad"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "potatoes",
+          "qty": 2,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Chicken Stew in a Rich Tomato Broth (double batch, extras for Elizabeth)"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "radishes",
+          "qty": 3,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Simple Mediterranean Cucumber Salad"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "red bell peppers",
+          "qty": 2,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Chicken Stew in a Rich Tomato Broth (double batch, extras for Elizabeth)"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "red onion",
+          "qty": 0.75,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Mediterranean Baked Fish with Tomatoes and Capers (cod)",
+            "Greek Turkey Burgers (no feta)"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "Roma tomatoes",
+          "qty": 2,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Kisir (Turkish Bulgur Salad)"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "shallot",
+          "qty": 1.5,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Greek Turkey Burgers (no feta)",
+            "Simple Mediterranean Cucumber Salad"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "tomato",
+          "qty": 4,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Oven Baked Salmon in Foil",
+            "Mediterranean Baked Fish with Tomatoes and Capers (cod)",
+            "Sauteed Green Beans",
+            "Greek Turkey Burgers (no feta)"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "yellow onion",
+          "qty": 2.5,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Chicken Stew in a Rich Tomato Broth (double batch, extras for Elizabeth)",
+            "Sauteed Green Beans"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "Yukon Gold potatoes",
+          "qty": 1,
+          "dim": "lb",
+          "unitLabel": "lb",
+          "category": "produce",
+          "fromMeals": [
+            "Garlic and Herb Boiled Potatoes"
+          ],
+          "hasUnquantified": false,
+          "unit": "lb"
+        },
+        {
+          "item": "zucchini",
+          "qty": 4,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Sautéed Zucchini with Garlic and Herbs (ATK ribbon recipe, cut in half-moons)",
+            "Chicken Stew in a Rich Tomato Broth (double batch, extras for Elizabeth)"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "zucchini or yellow squash",
+          "qty": 1,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Oven Baked Salmon in Foil"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        }
+      ]
+    },
+    {
+      "category": "meat-seafood",
+      "items": [
+        {
+          "item": "boneless skinless chicken thighs",
+          "qty": 3,
+          "dim": "lb",
+          "unitLabel": "lb",
+          "category": "meat-seafood",
+          "fromMeals": [
+            "Chicken Stew in a Rich Tomato Broth (double batch, extras for Elizabeth)"
+          ],
+          "hasUnquantified": false,
+          "unit": "lb"
+        },
+        {
+          "item": "cod fillets",
+          "qty": 0.75,
+          "dim": "lb",
+          "unitLabel": "lb",
+          "category": "meat-seafood",
+          "fromMeals": [
+            "Mediterranean Baked Fish with Tomatoes and Capers (cod)"
+          ],
+          "hasUnquantified": false,
+          "unit": "lb"
+        },
+        {
+          "item": "ground turkey (93% lean)",
+          "qty": 1,
+          "dim": "lb",
+          "unitLabel": "lb",
+          "category": "meat-seafood",
+          "fromMeals": [
+            "Greek Turkey Burgers (no feta)"
+          ],
+          "hasUnquantified": false,
+          "unit": "lb"
+        },
+        {
+          "item": "pork tenderloin",
+          "qty": 1,
+          "dim": "",
+          "unitLabel": "",
+          "category": "meat-seafood",
+          "fromMeals": [
+            "Roasted Pork Tenderloin with Herb and Pistachio Salsa"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "salmon fillets",
+          "qty": 2,
+          "dim": "",
+          "unitLabel": "",
+          "category": "meat-seafood",
+          "fromMeals": [
+            "Oven Baked Salmon in Foil"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        }
+      ]
+    },
+    {
+      "category": "dairy",
+      "items": [
+        {
+          "item": "plain Greek yogurt",
+          "qty": 1,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "dairy",
+          "fromMeals": [
+            "Tzatziki Sauce"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        }
+      ]
+    },
+    {
+      "category": "bakery",
+      "items": [
+        {
+          "item": "whole-grain burger buns",
+          "qty": 4,
+          "dim": "",
+          "unitLabel": "",
+          "category": "bakery",
+          "fromMeals": [
+            "Greek Turkey Burgers (no feta)"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        }
+      ]
+    },
+    {
+      "category": "pantry",
+      "items": [
+        {
+          "item": "cider vinegar",
+          "qty": 0.25,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "pantry",
+          "fromMeals": [
+            "Sautéed Zucchini with Garlic and Herbs (ATK ribbon recipe, cut in half-moons)"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "Dijon mustard",
+          "qty": 0.5,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "pantry",
+          "fromMeals": [
+            "Roasted Pork Tenderloin with Herb and Pistachio Salsa"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "fine bulgur",
+          "qty": 1,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "pantry",
+          "fromMeals": [
+            "Kisir (Turkish Bulgur Salad)"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        },
+        {
+          "item": "golden raisins",
+          "qty": 2.5,
+          "dim": "vol",
+          "unitLabel": "tbsp",
+          "category": "pantry",
+          "fromMeals": [
+            "Mediterranean Baked Fish with Tomatoes and Capers (cod)"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "lemon juice + honey",
+          "qty": null,
+          "dim": "",
+          "unitLabel": "",
+          "category": "pantry",
+          "fromMeals": [
+            "Kisir (Turkish Bulgur Salad)"
+          ],
+          "hasUnquantified": true,
+          "unit": ""
+        },
+        {
+          "item": "oil-packed sun-dried tomatoes",
+          "qty": 2.5,
+          "dim": "vol",
+          "unitLabel": "tbsp",
+          "category": "pantry",
+          "fromMeals": [
+            "Toasted Orzo Pasta (no Parmesan)"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "orzo",
+          "qty": 0.75,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "pantry",
+          "fromMeals": [
+            "Toasted Orzo Pasta (no Parmesan)"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        },
+        {
+          "item": "shelled pistachios",
+          "qty": 1,
+          "dim": "vol",
+          "unitLabel": "tbsp",
+          "category": "pantry",
+          "fromMeals": [
+            "Sautéed Zucchini with Garlic and Herbs (ATK ribbon recipe, cut in half-moons)"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "shelled unsalted pistachios",
+          "qty": 3,
+          "dim": "vol",
+          "unitLabel": "tbsp",
+          "category": "pantry",
+          "fromMeals": [
+            "Roasted Pork Tenderloin with Herb and Pistachio Salsa"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "white vinegar",
+          "qty": 0.5,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "pantry",
+          "fromMeals": [
+            "Tzatziki Sauce"
+          ],
+          "hasUnquantified": false,
+          "unit": "tsp"
+        },
+        {
+          "item": "white wine vinegar",
+          "qty": 3,
+          "dim": "vol",
+          "unitLabel": "tbsp",
+          "category": "pantry",
+          "fromMeals": [
+            "Chicken Stew in a Rich Tomato Broth (double batch, extras for Elizabeth)",
+            "Simple Mediterranean Cucumber Salad"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        }
+      ]
+    },
+    {
+      "category": "canned",
+      "items": [
+        {
+          "item": "capers",
+          "qty": 0.75,
+          "dim": "vol",
+          "unitLabel": "tbsp",
+          "category": "canned",
+          "fromMeals": [
+            "Mediterranean Baked Fish with Tomatoes and Capers (cod)"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "low-sodium chicken broth",
+          "qty": 4,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "canned",
+          "fromMeals": [
+            "Chicken Stew in a Rich Tomato Broth (double batch, extras for Elizabeth)"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        },
+        {
+          "item": "no-salt-added whole tomatoes (28 oz)",
+          "qty": 2,
+          "dim": "can",
+          "unitLabel": "can",
+          "category": "canned",
+          "fromMeals": [
+            "Chicken Stew in a Rich Tomato Broth (double batch, extras for Elizabeth)"
+          ],
+          "hasUnquantified": false,
+          "unit": "can"
+        },
+        {
+          "item": "tomato paste",
+          "qty": 3,
+          "dim": "vol",
+          "unitLabel": "tbsp",
+          "category": "canned",
+          "fromMeals": [
+            "Kisir (Turkish Bulgur Salad)"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        }
+      ]
+    },
+    {
+      "category": "spices",
+      "items": [
+        {
+          "item": "Aleppo pepper",
+          "qty": 0.25,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Roasted Pork Tenderloin with Herb and Pistachio Salsa"
+          ],
+          "hasUnquantified": false,
+          "unit": "tsp"
+        },
+        {
+          "item": "dried Greek oregano",
+          "qty": 1.33,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Roasted Pork Tenderloin with Herb and Pistachio Salsa",
+            "Greek Turkey Burgers (no feta)"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "dried oregano",
+          "qty": 2.5,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Chicken Stew in a Rich Tomato Broth (double batch, extras for Elizabeth)",
+            "Simple Mediterranean Cucumber Salad"
+          ],
+          "hasUnquantified": false,
+          "unit": "tsp"
+        },
+        {
+          "item": "dried rosemary",
+          "qty": 0.33,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Garlic and Herb Boiled Potatoes"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "ground coriander",
+          "qty": 1.25,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Roasted Pork Tenderloin with Herb and Pistachio Salsa",
+            "Chicken Stew in a Rich Tomato Broth (double batch, extras for Elizabeth)",
+            "Mediterranean Baked Fish with Tomatoes and Capers (cod)",
+            "Sauteed Green Beans"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "ground cumin",
+          "qty": 0.25,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Kisir (Turkish Bulgur Salad)",
+            "Mediterranean Baked Fish with Tomatoes and Capers (cod)"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "paprika",
+          "qty": 0.75,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Chicken Stew in a Rich Tomato Broth (double batch, extras for Elizabeth)",
+            "Sauteed Green Beans"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "sweet paprika",
+          "qty": 0.33,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Kisir (Turkish Bulgur Salad)",
+            "Oven Baked Salmon in Foil"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "sweet Spanish paprika",
+          "qty": 0.5,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Mediterranean Baked Fish with Tomatoes and Capers (cod)"
+          ],
+          "hasUnquantified": false,
+          "unit": "tsp"
+        }
+      ]
+    }
+  ],
+  "excludedStaples": [
+    "extra-virgin olive oil",
+    "unsalted butter",
+    "Diamond Crystal kosher salt"
+  ],
+  "pendingScans": [
+    {
+      "title": "Chicken stew (Wednesday's batch)",
+      "day": "Thu",
+      "source": "Leftovers: TMD chicken stew",
+      "cookbook": true
+    },
+    {
+      "title": "Chicken stew (Wednesday's batch)",
+      "day": "Fri",
+      "source": "Leftovers: TMD chicken stew",
+      "cookbook": true
+    }
+  ],
+  "totalItems": 54
+}

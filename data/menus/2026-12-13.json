@@ -1,7 +1,7 @@
 {
   "weekOf": "2026-12-13",
   "createdAt": "2026-12-15T00:45:29.098Z",
-  "status": "draft",
+  "status": "set",
   "servingsDefault": 2,
   "nutritionSchemaVersion": 1,
   "meals": [
@@ -353,6 +353,1129 @@
         ],
         "estimatedAt": "2026-12-15"
       }
+    },
+    {
+      "id": "salmon-in-foil-tue",
+      "day": "Tue",
+      "slot": "dinner",
+      "role": "main",
+      "title": "Oven Baked Salmon in Foil",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/mediterranean-style-oven-baked-salmon-in-foil/",
+      "cuisine": "provencal",
+      "protein": "salmon",
+      "tags": [
+        "web",
+        "new",
+        "weeknight",
+        "fresh-fish",
+        "omega-3"
+      ],
+      "activeTimeMin": 15,
+      "totalTimeMin": 40,
+      "servings": 2,
+      "ingredients": [
+        {
+          "item": "salmon fillets",
+          "qty": 2,
+          "unit": "",
+          "category": "meat-seafood",
+          "note": "about 6 oz each"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 3,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": "a drizzle on the fish + about 2 1/2 tbsp in the vegetable toss"
+        },
+        {
+          "item": "garlic",
+          "qty": 7,
+          "unit": "clove",
+          "category": "produce",
+          "note": "grated (half the recipe's 15)"
+        },
+        {
+          "item": "fresh thyme",
+          "qty": 2,
+          "unit": "sprig",
+          "category": "produce",
+          "note": "or 1 tsp dried"
+        },
+        {
+          "item": "unsalted butter",
+          "qty": 1,
+          "unit": "tbsp",
+          "category": "dairy",
+          "note": "melted"
+        },
+        {
+          "item": "lemon",
+          "qty": 1,
+          "unit": "",
+          "category": "produce",
+          "note": "juiced, plus wedges"
+        },
+        {
+          "item": "sweet paprika",
+          "qty": 0.5,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "zucchini or yellow squash",
+          "qty": 1,
+          "unit": "",
+          "category": "produce",
+          "note": "halved and sliced"
+        },
+        {
+          "item": "tomato",
+          "qty": 1,
+          "unit": "",
+          "category": "produce",
+          "note": "large, diced"
+        },
+        {
+          "item": "green onions",
+          "qty": 2,
+          "unit": "",
+          "category": "produce",
+          "note": "chopped"
+        },
+        {
+          "item": "fresh parsley",
+          "qty": null,
+          "unit": "",
+          "category": "produce",
+          "note": "to finish"
+        }
+      ],
+      "notes": "Fresh fish for two, cook-and-eat. Oven 400°F. Oil the fillets, set each on a big sheet of foil, half the garlic and a thyme sprig on top, pepper only. Toss the squash, tomato and green onions with the rest of the garlic, the melted butter, lemon juice, paprika and about 2 1/2 tbsp oil; pile next to the fish; seal the packets. Bake 20-25 min. Parsley and lemon wedges. No salt (the recipe salts to taste): Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 610,
+          "proteinG": 37,
+          "carbsG": 10,
+          "fatG": 48,
+          "saturatedFatG": 12,
+          "fiberG": 2,
+          "sodiumMg": 120,
+          "potassiumMg": 1000
+        },
+        "servings": 2,
+        "servingDescription": "1 salmon fillet (6 oz raw) with its squash and tomatoes",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "salmon",
+          "tomato"
+        ],
+        "assumptions": [
+          "Half the recipe for two, full olive oil",
+          "No added salt",
+          "Published 344 kcal for 5-oz fillets with less of the oil counted"
+        ],
+        "estimatedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "garlic-herb-boiled-potatoes-tue",
+      "day": "Tue",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Garlic and Herb Boiled Potatoes",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/boiled-potatoes-garlic-fresh-herbs/",
+      "cuisine": "greek",
+      "protein": "vegetarian",
+      "tags": [
+        "web",
+        "new",
+        "carb"
+      ],
+      "activeTimeMin": 10,
+      "totalTimeMin": 30,
+      "servings": 2,
+      "ingredients": [
+        {
+          "item": "Yukon Gold potatoes",
+          "qty": 1,
+          "unit": "lb",
+          "category": "produce",
+          "note": "half the recipe"
+        },
+        {
+          "item": "garlic",
+          "qty": 2,
+          "unit": "clove",
+          "category": "produce",
+          "note": "minced"
+        },
+        {
+          "item": "dried rosemary",
+          "qty": 1,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "fresh parsley",
+          "qty": 2,
+          "unit": "tbsp",
+          "category": "produce",
+          "note": "chopped"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 2,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        }
+      ],
+      "notes": "Peel and halve, cover with cold unsalted water, boil gently covered about 20 min until tender; drain, toss hot with garlic, rosemary, parsley, oil and pepper. Start these before the foil packets. No salt: Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 290,
+          "proteinG": 4,
+          "carbsG": 38,
+          "fatG": 14,
+          "saturatedFatG": 2,
+          "fiberG": 4,
+          "sodiumMg": 10,
+          "potassiumMg": 900
+        },
+        "servings": 2,
+        "servingDescription": "About 1 cup potatoes",
+        "method": "estimated",
+        "confidence": "high",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "potatoes"
+        ],
+        "assumptions": [
+          "Unsalted water, no salt"
+        ],
+        "estimatedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "chicken-stew-tomato-wed",
+      "day": "Wed",
+      "slot": "dinner",
+      "role": "main",
+      "title": "Chicken Stew in a Rich Tomato Broth (double batch, extras for Elizabeth)",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/chicken-stew-recipe/",
+      "cuisine": "greek",
+      "protein": "chicken",
+      "tags": [
+        "web",
+        "new",
+        "batch",
+        "for-a-friend",
+        "freezer-friendly",
+        "freeze-2"
+      ],
+      "activeTimeMin": 30,
+      "totalTimeMin": 75,
+      "servings": 12,
+      "ingredients": [
+        {
+          "item": "boneless skinless chicken thighs",
+          "qty": 3,
+          "unit": "lb",
+          "category": "meat-seafood",
+          "note": "double the recipe"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 4,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "yellow onions",
+          "qty": 2,
+          "unit": "",
+          "category": "produce",
+          "note": "chopped"
+        },
+        {
+          "item": "garlic",
+          "qty": 6,
+          "unit": "clove",
+          "category": "produce",
+          "note": "minced"
+        },
+        {
+          "item": "carrots",
+          "qty": 4,
+          "unit": "",
+          "category": "produce",
+          "note": "peeled and chopped"
+        },
+        {
+          "item": "red bell peppers",
+          "qty": 2,
+          "unit": "",
+          "category": "produce",
+          "note": "chopped"
+        },
+        {
+          "item": "zucchini",
+          "qty": 2,
+          "unit": "",
+          "category": "produce",
+          "note": "chopped"
+        },
+        {
+          "item": "potatoes",
+          "qty": 2,
+          "unit": "",
+          "category": "produce",
+          "note": "medium, chopped"
+        },
+        {
+          "item": "paprika",
+          "qty": 2,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "ground coriander",
+          "qty": 2,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "dried oregano",
+          "qty": 2,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "no-salt-added whole tomatoes (28 oz)",
+          "qty": 2,
+          "unit": "can",
+          "category": "canned",
+          "note": "or Mutti low-sodium"
+        },
+        {
+          "item": "low-sodium chicken broth",
+          "qty": 4,
+          "unit": "cup",
+          "category": "canned",
+          "note": ""
+        },
+        {
+          "item": "fresh thyme",
+          "qty": 4,
+          "unit": "sprig",
+          "category": "produce",
+          "note": ""
+        },
+        {
+          "item": "white wine vinegar",
+          "qty": 2,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "fresh parsley",
+          "qty": 2,
+          "unit": "cup",
+          "category": "produce",
+          "note": "chopped"
+        }
+      ],
+      "notes": "A double batch: dinner for two Wednesday, your Thursday and Friday lunches, about 6 servings to bring Elizabeth, and 2 for the freezer. One pot, about 75 min. Pat the chicken dry, pepper only; brown in batches in the oil, plate it. Onion, garlic, carrots, pepper, zucchini and potato with the paprika, coriander and oregano, about 5 min. Tomatoes (crush them with the spoon), broth and thyme; boil, add the chicken back, simmer partly covered until thick and the chicken is tender, about 30-40 min. Off heat: vinegar and parsley. No salt (the recipe salts to taste): Jami, salt at the table. For Elizabeth: pack it in a couple of containers with a note that it's salted light so they can add salt, and that it reheats on the stove or freezes up to 3 months.",
+      "nutrition": {
+        "perServing": {
+          "calories": 260,
+          "proteinG": 24,
+          "carbsG": 15,
+          "fatG": 10,
+          "saturatedFatG": 2,
+          "fiberG": 3,
+          "sodiumMg": 170,
+          "potassiumMg": 750
+        },
+        "servings": 12,
+        "servingDescription": "About 1 1/2 cups stew (chicken, vegetables and potato)",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "chicken thighs",
+          "low-sodium broth",
+          "no-salt-added tomatoes"
+        ],
+        "assumptions": [
+          "Double batch over 12 servings",
+          "No added salt; no-salt-added tomatoes and low-sodium broth",
+          "Published 254 kcal and 534 mg includes salt"
+        ],
+        "estimatedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "baked-cod-tomatoes-capers-thu",
+      "day": "Thu",
+      "slot": "dinner",
+      "role": "main",
+      "title": "Mediterranean Baked Fish with Tomatoes and Capers (cod)",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/mediterranean-baked-fish-recipe-tomato-capers/",
+      "cuisine": "italian",
+      "protein": "cod",
+      "tags": [
+        "web",
+        "redo",
+        "weeknight",
+        "fresh-fish"
+      ],
+      "activeTimeMin": 20,
+      "totalTimeMin": 35,
+      "servings": 2,
+      "ingredients": [
+        {
+          "item": "cod fillets",
+          "qty": 0.75,
+          "unit": "lb",
+          "category": "meat-seafood",
+          "note": "two 6-oz pieces (half the recipe)"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 2.5,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "red onion",
+          "qty": 0.5,
+          "unit": "",
+          "category": "produce",
+          "note": "small, finely chopped"
+        },
+        {
+          "item": "tomatoes",
+          "qty": 1,
+          "unit": "",
+          "category": "produce",
+          "note": "large, diced (about 1 1/2 cups); or Mutti"
+        },
+        {
+          "item": "garlic",
+          "qty": 5,
+          "unit": "clove",
+          "category": "produce",
+          "note": "chopped"
+        },
+        {
+          "item": "ground coriander",
+          "qty": 0.75,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "sweet Spanish paprika",
+          "qty": 0.5,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "ground cumin",
+          "qty": 0.5,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "capers",
+          "qty": 0.75,
+          "unit": "tbsp",
+          "category": "canned",
+          "note": "rinsed"
+        },
+        {
+          "item": "golden raisins",
+          "qty": 2.5,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "lemon",
+          "qty": 1,
+          "unit": "",
+          "category": "produce",
+          "note": "zest + juice of half"
+        }
+      ],
+      "notes": "Fresh fish for two; last made in October. Sauce: oil, onion 3 min, then tomatoes, garlic, spices, capers and raisins, simmer about 5 min. Oven 400°F. Half the sauce in a baking dish, cod on top (pepper only), lemon juice and zest, rest of the sauce over. Bake 15-18 min. Skip the cayenne (Jami). No salt; the capers season it: Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 370,
+          "proteinG": 32,
+          "carbsG": 17,
+          "fatG": 18,
+          "saturatedFatG": 3,
+          "fiberG": 3,
+          "sodiumMg": 150,
+          "potassiumMg": 1100
+        },
+        "servings": 2,
+        "servingDescription": "1 cod fillet (6 oz raw) with about 3/4 cup tomato-caper sauce",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "cod",
+          "capers (3/4 tbsp, rinsed)"
+        ],
+        "assumptions": [
+          "Half the recipe, full oil",
+          "No added salt"
+        ],
+        "estimatedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "chicken-stew-lunch-thu",
+      "day": "Thu",
+      "slot": "lunch",
+      "role": "side",
+      "title": "Chicken stew (Wednesday's batch)",
+      "source": "Leftovers: TMD chicken stew",
+      "sourceUrl": "",
+      "cuisine": "greek",
+      "protein": "chicken",
+      "tags": [
+        "leftover",
+        "just-him"
+      ],
+      "activeTimeMin": 3,
+      "totalTimeMin": 5,
+      "servings": 1,
+      "ingredients": [],
+      "notes": "Reheat on the stove or microwave covered.",
+      "nutrition": {
+        "perServing": {
+          "calories": 260,
+          "proteinG": 24,
+          "carbsG": 15,
+          "fatG": 10,
+          "saturatedFatG": 2,
+          "fiberG": 3,
+          "sodiumMg": 170,
+          "potassiumMg": 750
+        },
+        "servings": 1,
+        "servingDescription": "About 1 1/2 cups stew",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "chicken thighs",
+          "low-sodium broth"
+        ],
+        "assumptions": [
+          "Same per-serving numbers as Wednesday's stew"
+        ],
+        "estimatedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "sauteed-green-beans-thu",
+      "day": "Thu",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Sauteed Green Beans",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/sauteed-green-beans/",
+      "cuisine": "greek",
+      "protein": "vegetarian",
+      "tags": [
+        "web",
+        "veg"
+      ],
+      "activeTimeMin": 10,
+      "totalTimeMin": 35,
+      "servings": 2,
+      "ingredients": [
+        {
+          "item": "green beans",
+          "qty": 1,
+          "unit": "lb",
+          "category": "produce",
+          "note": "trimmed, halved (half the recipe)"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 1,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "yellow onion",
+          "qty": 0.5,
+          "unit": "",
+          "category": "produce",
+          "note": "chopped"
+        },
+        {
+          "item": "garlic",
+          "qty": 2,
+          "unit": "clove",
+          "category": "produce",
+          "note": "minced"
+        },
+        {
+          "item": "tomato",
+          "qty": 1,
+          "unit": "",
+          "category": "produce",
+          "note": "diced"
+        },
+        {
+          "item": "ground coriander",
+          "qty": 0.5,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "paprika",
+          "qty": 0.25,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "lemon",
+          "qty": 0.5,
+          "unit": "",
+          "category": "produce",
+          "note": "juiced"
+        },
+        {
+          "item": "fresh parsley",
+          "qty": 2,
+          "unit": "tbsp",
+          "category": "produce",
+          "note": "chopped"
+        }
+      ],
+      "notes": "Onion in the oil, then beans 2-3 min; garlic, tomato, 2 tbsp water, coriander, paprika and pepper; cover on medium-low about 20-25 min until soft. Lemon and parsley to finish. No salt: Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 160,
+          "proteinG": 4,
+          "carbsG": 20,
+          "fatG": 7,
+          "saturatedFatG": 1,
+          "fiberG": 7,
+          "sodiumMg": 20,
+          "potassiumMg": 700
+        },
+        "servings": 2,
+        "servingDescription": "About 1 1/2 cups green beans and tomato",
+        "method": "estimated",
+        "confidence": "high",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "green beans"
+        ],
+        "assumptions": [
+          "Half batch",
+          "No added salt"
+        ],
+        "estimatedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "toasted-orzo-thu",
+      "day": "Thu",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Toasted Orzo Pasta (no Parmesan)",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/orzo-pasta-recipe/",
+      "cuisine": "italian",
+      "protein": "vegetarian",
+      "tags": [
+        "web",
+        "new",
+        "carb"
+      ],
+      "activeTimeMin": 15,
+      "totalTimeMin": 15,
+      "servings": 2,
+      "ingredients": [
+        {
+          "item": "orzo",
+          "qty": 0.75,
+          "unit": "cup",
+          "category": "pantry",
+          "note": "half the recipe"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 5,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": "1 tbsp to toast + 1/4 cup for the herb sauce"
+        },
+        {
+          "item": "garlic",
+          "qty": 3,
+          "unit": "clove",
+          "category": "produce",
+          "note": "minced"
+        },
+        {
+          "item": "lemon",
+          "qty": 0.5,
+          "unit": "",
+          "category": "produce",
+          "note": "juice of a quarter"
+        },
+        {
+          "item": "fresh parsley",
+          "qty": 0.5,
+          "unit": "cup",
+          "category": "produce",
+          "note": "chopped"
+        },
+        {
+          "item": "fresh dill",
+          "qty": 0.25,
+          "unit": "cup",
+          "category": "produce",
+          "note": "chopped"
+        },
+        {
+          "item": "oil-packed sun-dried tomatoes",
+          "qty": 2.5,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": "chopped"
+        }
+      ],
+      "notes": "Toast the orzo in 1 tbsp oil until golden; boil in unsalted water about 8 min, save a little pasta water, drain. Warm 1/4 cup oil with the garlic, add lemon, parsley and dill; toss in the orzo and sun-dried tomatoes, loosen with pasta water. No Parmesan (Jami) and no salt: Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 490,
+          "proteinG": 9,
+          "carbsG": 48,
+          "fatG": 28,
+          "saturatedFatG": 4,
+          "fiberG": 3,
+          "sodiumMg": 40,
+          "potassiumMg": 250
+        },
+        "servings": 2,
+        "servingDescription": "About 1 cup orzo",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "sun-dried tomatoes"
+        ],
+        "assumptions": [
+          "Half batch, full oil, no Parmesan",
+          "Unsalted pasta water"
+        ],
+        "estimatedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "greek-turkey-burgers-fri",
+      "day": "Fri",
+      "slot": "dinner",
+      "role": "main",
+      "title": "Greek Turkey Burgers (no feta)",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/turkey-burgers-with-mint-and-feta/",
+      "cuisine": "greek",
+      "protein": "turkey",
+      "tags": [
+        "web",
+        "new",
+        "weeknight",
+        "fun-friday"
+      ],
+      "activeTimeMin": 20,
+      "totalTimeMin": 25,
+      "servings": 4,
+      "ingredients": [
+        {
+          "item": "ground turkey (93% lean)",
+          "qty": 1,
+          "unit": "lb",
+          "category": "meat-seafood",
+          "note": ""
+        },
+        {
+          "item": "shallot",
+          "qty": 1,
+          "unit": "",
+          "category": "produce",
+          "note": "large, finely chopped"
+        },
+        {
+          "item": "fresh mint",
+          "qty": 0.5,
+          "unit": "cup",
+          "category": "produce",
+          "note": "chopped"
+        },
+        {
+          "item": "garlic",
+          "qty": 2,
+          "unit": "clove",
+          "category": "produce",
+          "note": "minced"
+        },
+        {
+          "item": "dried Greek oregano",
+          "qty": 1,
+          "unit": "tbsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "Diamond Crystal kosher salt",
+          "qty": 0.25,
+          "unit": "tsp",
+          "category": "spices",
+          "note": "half the recipe's 1/2 tsp"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 1.5,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "whole-grain burger buns",
+          "qty": 4,
+          "unit": "",
+          "category": "bakery",
+          "note": ""
+        },
+        {
+          "item": "tomato",
+          "qty": 1,
+          "unit": "",
+          "category": "produce",
+          "note": "sliced"
+        },
+        {
+          "item": "English cucumber",
+          "qty": 0.25,
+          "unit": "",
+          "category": "produce",
+          "note": "sliced"
+        },
+        {
+          "item": "red onion",
+          "qty": 0.25,
+          "unit": "",
+          "category": "produce",
+          "note": "thinly sliced"
+        }
+      ],
+      "notes": "Four burgers: two tonight, two for lunches or the freezer (cooked patties freeze fine). No feta (Jami). Mix turkey, shallot, mint, garlic, oregano, the 1/4 tsp kosher salt, pepper and 1 tbsp oil; four 1/2-inch patties with a dimple in the middle. Sear in a little oil over medium-high 4-6 min a side to 165°F; rest. Toast the buns; tzatziki, tomato, cucumber and red onion. Skip the olive relish. Salted light (1/4 tsp kosher in the pound): Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 370,
+          "proteinG": 26,
+          "carbsG": 28,
+          "fatG": 14,
+          "saturatedFatG": 4,
+          "fiberG": 4,
+          "sodiumMg": 380,
+          "potassiumMg": 520
+        },
+        "servings": 4,
+        "servingDescription": "1 burger on a whole-grain bun with tomato, cucumber and onion",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "whole-grain bun",
+          "Diamond Crystal kosher salt (1/4 tsp)",
+          "ground turkey"
+        ],
+        "assumptions": [
+          "Bun about 230 mg",
+          "93% lean turkey, no feta"
+        ],
+        "estimatedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "chicken-stew-lunch-fri",
+      "day": "Fri",
+      "slot": "lunch",
+      "role": "side",
+      "title": "Chicken stew (Wednesday's batch)",
+      "source": "Leftovers: TMD chicken stew",
+      "sourceUrl": "",
+      "cuisine": "greek",
+      "protein": "chicken",
+      "tags": [
+        "leftover",
+        "just-him"
+      ],
+      "activeTimeMin": 3,
+      "totalTimeMin": 5,
+      "servings": 1,
+      "ingredients": [],
+      "notes": "Reheat on the stove or microwave covered.",
+      "nutrition": {
+        "perServing": {
+          "calories": 260,
+          "proteinG": 24,
+          "carbsG": 15,
+          "fatG": 10,
+          "saturatedFatG": 2,
+          "fiberG": 3,
+          "sodiumMg": 170,
+          "potassiumMg": 750
+        },
+        "servings": 1,
+        "servingDescription": "About 1 1/2 cups stew",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "chicken thighs",
+          "low-sodium broth"
+        ],
+        "assumptions": [
+          "Same per-serving numbers as Wednesday's stew"
+        ],
+        "estimatedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "cucumber-salad-fri",
+      "day": "Fri",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Simple Mediterranean Cucumber Salad",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/mediterranean-cucumber-salad-recipe/",
+      "cuisine": "greek",
+      "protein": "vegetarian",
+      "tags": [
+        "web",
+        "new",
+        "veg",
+        "no-cook"
+      ],
+      "activeTimeMin": 10,
+      "totalTimeMin": 10,
+      "servings": 2,
+      "ingredients": [
+        {
+          "item": "English cucumber",
+          "qty": 0.75,
+          "unit": "",
+          "category": "produce",
+          "note": "sliced"
+        },
+        {
+          "item": "shallot",
+          "qty": 0.5,
+          "unit": "",
+          "category": "produce",
+          "note": "thinly sliced"
+        },
+        {
+          "item": "radishes",
+          "qty": 3,
+          "unit": "",
+          "category": "produce",
+          "note": "thinly sliced"
+        },
+        {
+          "item": "fresh dill",
+          "qty": 1,
+          "unit": "tbsp",
+          "category": "produce",
+          "note": "chopped"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 1.5,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "white wine vinegar",
+          "qty": 1,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "lemon",
+          "qty": 0.25,
+          "unit": "",
+          "category": "produce",
+          "note": "juiced"
+        },
+        {
+          "item": "dried oregano",
+          "qty": 0.5,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        }
+      ],
+      "notes": "Third of the recipe. Toss cucumber, shallot, radish and dill; whisk oil, vinegar, lemon, oregano and pepper; dress just before eating. No salt: Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 140,
+          "proteinG": 1,
+          "carbsG": 6,
+          "fatG": 11,
+          "saturatedFatG": 2,
+          "fiberG": 1,
+          "sodiumMg": 10,
+          "potassiumMg": 250
+        },
+        "servings": 2,
+        "servingDescription": "About 1 cup cucumber salad",
+        "method": "estimated",
+        "confidence": "high",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "radishes"
+        ],
+        "assumptions": [
+          "No added salt"
+        ],
+        "estimatedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "tzatziki-fri",
+      "day": "Fri",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Tzatziki Sauce",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/tzatziki-sauce-recipe/",
+      "cuisine": "greek",
+      "protein": "vegetarian",
+      "tags": [
+        "web",
+        "sauce",
+        "make-ahead"
+      ],
+      "activeTimeMin": 10,
+      "totalTimeMin": 40,
+      "servings": 4,
+      "ingredients": [
+        {
+          "item": "English cucumber",
+          "qty": 0.4,
+          "unit": "",
+          "category": "produce",
+          "note": "grated and squeezed dry (half the recipe)"
+        },
+        {
+          "item": "Diamond Crystal kosher salt",
+          "qty": 0.25,
+          "unit": "tsp",
+          "category": "spices",
+          "note": "half the half batch's 1/2 tsp"
+        },
+        {
+          "item": "garlic",
+          "qty": 2,
+          "unit": "clove",
+          "category": "produce",
+          "note": "grated"
+        },
+        {
+          "item": "white vinegar",
+          "qty": 0.5,
+          "unit": "tsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 0.5,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "plain Greek yogurt",
+          "qty": 1,
+          "unit": "cup",
+          "category": "dairy",
+          "note": "2%"
+        },
+        {
+          "item": "fresh dill",
+          "qty": 1,
+          "unit": "tbsp",
+          "category": "produce",
+          "note": "chopped"
+        }
+      ],
+      "notes": "Half batch. Grate the cucumber, toss with a pinch of the salt, squeeze dry in a towel. Mix garlic, the rest of the salt, vinegar and oil; stir in cucumber, yogurt, dill and pepper. Chill 30 min. Salted light (1/4 tsp kosher): Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 70,
+          "proteinG": 6,
+          "carbsG": 3,
+          "fatG": 3,
+          "saturatedFatG": 1,
+          "fiberG": 0,
+          "sodiumMg": 100,
+          "potassiumMg": 120
+        },
+        "servings": 4,
+        "servingDescription": "About 1/4 cup tzatziki",
+        "method": "estimated",
+        "confidence": "high",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "Diamond Crystal kosher salt (1/4 tsp)",
+          "Greek yogurt"
+        ],
+        "assumptions": [
+          "2% Greek yogurt",
+          "Half batch over 4"
+        ],
+        "estimatedAt": "2026-12-15"
+      }
     }
-  ]
+  ],
+  "setAt": "2026-12-15T03:37:13.180Z"
 }
