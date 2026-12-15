@@ -568,7 +568,7 @@
       "day": "Wed",
       "slot": "dinner",
       "role": "main",
-      "title": "One Pan Greek Chicken and Orzo (half for Elizabeth)",
+      "title": "One Pan Greek Chicken and Orzo",
       "source": "The Mediterranean Dish",
       "sourceUrl": "https://www.themediterraneandish.com/greek-baked-chicken-orzo-recipe/",
       "cuisine": "greek",
@@ -577,7 +577,9 @@
         "web",
         "new",
         "one-pot",
-        "for-a-friend"
+        "lunch-leftovers",
+        "freezer-friendly",
+        "freeze-2"
       ],
       "activeTimeMin": 30,
       "totalTimeMin": 55,
@@ -676,23 +678,9 @@
           "unit": "",
           "category": "produce",
           "note": "to garnish"
-        },
-        {
-          "item": "feta",
-          "qty": 2,
-          "unit": "oz",
-          "category": "dairy",
-          "note": "in a small separate container for Elizabeth only (Jami can't have cheese)"
-        },
-        {
-          "item": "single-serve containers with lids",
-          "qty": 3,
-          "unit": "",
-          "category": "other",
-          "note": "for Elizabeth's portions"
         }
       ],
-      "notes": "One 5-quart Dutch oven, about 55 min. Oven 350°F. Toss the chicken with 2 tsp oregano, 1 tsp paprika, the coriander, 1/2 tsp kosher salt, pepper, lemon juice and a drizzle of oil. Brown in 2 tbsp oil 8-10 min total (not cooked through); plate it. Sear the pepper rounds; plate them. Onion in a little more oil 5 min, garlic 30 sec, then tomatoes, broth, the orzo and the remaining oregano and paprika; bring to a simmer. Chicken back in, peppers on top, bake uncovered 20-25 min until the orzo is tender and has absorbed most of the liquid. Drizzle of oil and parsley. For Elizabeth: half the pot (3 servings) in single containers so she can freeze two and heat one at a time; add a splash of water or broth when reheating since the orzo drinks it up. Tuck in the feta separately with a note: salted light, add salt and feta to taste, keeps 4 days or freezes 2 months. Salted light (1/2 tsp kosher on the chicken, none in the pot): Jami, salt at the table.",
+      "notes": "One 5-quart Dutch oven, about 55 min. Oven 350°F. Toss the chicken with 2 tsp oregano, 1 tsp paprika, the coriander, 1/2 tsp kosher salt, pepper, lemon juice and a drizzle of oil. Brown in 2 tbsp oil 8-10 min total (not cooked through); plate it. Sear the pepper rounds; plate them. Onion in a little more oil 5 min, garlic 30 sec, then tomatoes, broth, the orzo and the remaining oregano and paprika; bring to a simmer. Chicken back in, peppers on top, bake uncovered 20-25 min until the orzo is tender and has absorbed most of the liquid. Drizzle of oil and parsley. Six servings: dinner for two, your Thursday and Friday lunches, 2 for the freezer (add a splash of water when reheating; the orzo drinks it up). Salted light (1/2 tsp kosher on the chicken, none in the pot): Jami, salt at the table.",
       "nutrition": {
         "perServing": {
           "calories": 410,
@@ -705,7 +693,7 @@
           "potassiumMg": 650
         },
         "servings": 6,
-        "servingDescription": "About 1 1/2 cups orzo with a chicken thigh and peppers (no feta)",
+        "servingDescription": "About 1 1/2 cups orzo with a chicken thigh and peppers",
         "method": "estimated",
         "confidence": "medium",
         "sodiumConfidence": "medium",
@@ -715,9 +703,174 @@
           "low-sodium broth"
         ],
         "assumptions": [
-          "6 servings: dinner for two, your Thursday lunch, 3 single portions for Elizabeth",
-          "Half the recipe's salt, low-sodium broth and tomatoes, no feta for you",
+          "6 servings: dinner for two, your Thu and Fri lunches, 2 to freeze",
+          "Half the recipe's salt, low-sodium broth and tomatoes, no feta",
           "Published 380 kcal and 998 mg uses full salt and regular broth"
+        ],
+        "estimatedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "spinach-ricotta-stuffed-shells-elizabeth",
+      "day": "Wed",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Spinach-Ricotta Stuffed Shells (for Elizabeth)",
+      "source": "Food Network Kitchen (Food Network Magazine)",
+      "sourceUrl": "https://www.foodnetwork.com/recipes/food-network-kitchen/spinach-ricotta-stuffed-shells-11927234",
+      "cuisine": "italian",
+      "protein": "vegetarian",
+      "tags": [
+        "web",
+        "new",
+        "for-a-friend",
+        "optional",
+        "vegetarian",
+        "freezer-friendly",
+        "make-ahead"
+      ],
+      "activeTimeMin": 45,
+      "totalTimeMin": 90,
+      "servings": 9,
+      "ingredients": [
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 5,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": "1/4 cup for the sauce + 1 tbsp for the spinach"
+        },
+        {
+          "item": "garlic",
+          "qty": 6,
+          "unit": "clove",
+          "category": "produce",
+          "note": "thinly sliced"
+        },
+        {
+          "item": "San Marzano whole tomatoes (28 oz)",
+          "qty": 2,
+          "unit": "can",
+          "category": "canned",
+          "note": "crushed by hand"
+        },
+        {
+          "item": "dried oregano",
+          "qty": 1,
+          "unit": "tsp",
+          "category": "spices"
+        },
+        {
+          "item": "red pepper flakes",
+          "qty": null,
+          "unit": "",
+          "category": "spices",
+          "note": "a pinch, plus a little for topping"
+        },
+        {
+          "item": "kosher salt",
+          "qty": 1,
+          "unit": "tsp",
+          "category": "spices",
+          "note": "as written: she's not on a low-sodium diet"
+        },
+        {
+          "item": "jumbo pasta shells",
+          "qty": 9,
+          "unit": "oz",
+          "category": "pantry",
+          "note": "30-34 shells"
+        },
+        {
+          "item": "fresh spinach",
+          "qty": 8,
+          "unit": "oz",
+          "category": "produce",
+          "note": "one bag"
+        },
+        {
+          "item": "ricotta",
+          "qty": 2,
+          "unit": "cup",
+          "category": "dairy",
+          "note": "about a 16-oz tub, whole milk"
+        },
+        {
+          "item": "shredded low-moisture mozzarella",
+          "qty": 2,
+          "unit": "cup",
+          "category": "dairy",
+          "note": "8 oz"
+        },
+        {
+          "item": "fresh parsley",
+          "qty": 0.33,
+          "unit": "cup",
+          "category": "produce",
+          "note": "finely chopped"
+        },
+        {
+          "item": "Parmesan",
+          "qty": 0.5,
+          "unit": "cup",
+          "category": "dairy",
+          "note": "1/4 cup grated for the filling, plus more on top"
+        },
+        {
+          "item": "lemon",
+          "qty": 1,
+          "unit": "",
+          "category": "produce",
+          "note": "2 tsp zest"
+        },
+        {
+          "item": "egg",
+          "qty": 1,
+          "unit": "",
+          "category": "dairy",
+          "note": "large"
+        },
+        {
+          "item": "10x14 or 9x13 foil baking pan",
+          "qty": 1,
+          "unit": "",
+          "category": "other"
+        },
+        {
+          "item": "single-serve freezer containers",
+          "qty": 8,
+          "unit": "",
+          "category": "other",
+          "note": "about 4 shells each"
+        }
+      ],
+      "notes": "Elizabeth's family is vegetarian; this whole pan is hers, made as written (she isn't watching sodium). Sauce: garlic in 1/4 cup oil until golden, then the tomatoes, oregano, a pinch of red pepper, 1/2 tsp kosher salt and pepper; simmer 15-20 min until thick. Oven 375°F. Boil the shells in salted water about 9 min, rinse cold, spread on a sheet. Wilt the spinach in 1 tbsp oil, squeeze it very dry in a towel and chop. Filling: spinach, ricotta, mozzarella, parsley, 1/4 cup Parmesan, lemon zest, egg, 1/2 tsp salt, 1 tsp pepper. Half the sauce in the pan, shells filled and set open side up, rest of the sauce over. Foil on, 30 min; foil off, 10 min more until browned in spots; rest 10 min. To portion: about 4 shells with sauce per container, extra sauce on top so they don't dry out. Her note: keeps 4 days in the fridge or 2-3 months frozen; reheat covered at 350°F about 30 min from frozen, or microwave after thawing.",
+      "nutrition": {
+        "perServing": {
+          "calories": 400,
+          "proteinG": 18,
+          "carbsG": 32,
+          "fatG": 19,
+          "saturatedFatG": 8,
+          "fiberG": 3,
+          "sodiumMg": 680,
+          "potassiumMg": 650
+        },
+        "servings": 9,
+        "servingDescription": "About 3 1/2 stuffed shells with sauce",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "low",
+        "sodiumDrivers": [
+          "mozzarella and Parmesan",
+          "canned San Marzano tomatoes",
+          "kosher salt"
+        ],
+        "assumptions": [
+          "Made as written for Elizabeth; tagged optional so it stays out of your totals",
+          "About 1 tsp kosher salt in sauce and filling plus salted pasta water",
+          "Whole-milk ricotta, low-moisture mozzarella",
+          "Food Network publishes no nutrition numbers"
         ],
         "estimatedAt": "2026-12-15"
       }
@@ -1501,6 +1654,52 @@
         "assumptions": [
           "2% Greek yogurt",
           "Half batch over 4"
+        ],
+        "estimatedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "chicken-orzo-lunch-fri",
+      "day": "Fri",
+      "slot": "lunch",
+      "role": "side",
+      "title": "Greek chicken and orzo (Wednesday's pot)",
+      "source": "Leftovers: TMD one pan chicken orzo",
+      "sourceUrl": "",
+      "cuisine": "greek",
+      "protein": "chicken",
+      "tags": [
+        "leftover",
+        "just-him"
+      ],
+      "activeTimeMin": 3,
+      "totalTimeMin": 5,
+      "servings": 1,
+      "ingredients": [],
+      "notes": "Reheat with a splash of water.",
+      "nutrition": {
+        "perServing": {
+          "calories": 410,
+          "proteinG": 31,
+          "carbsG": 50,
+          "fatG": 9,
+          "saturatedFatG": 2,
+          "fiberG": 4,
+          "sodiumMg": 300,
+          "potassiumMg": 650
+        },
+        "servings": 1,
+        "servingDescription": "About 1 1/2 cups orzo with a chicken thigh and peppers (no feta)",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "Diamond Crystal kosher salt (1/2 tsp)",
+          "Mutti low-sodium tomatoes",
+          "low-sodium broth"
+        ],
+        "assumptions": [
+          "Same per-serving numbers as Wednesday's pot"
         ],
         "estimatedAt": "2026-12-15"
       }

@@ -1,6 +1,6 @@
 {
   "weekOf": "2026-12-13",
-  "generatedAt": "2026-12-15T14:09:34.608Z",
+  "generatedAt": "2026-12-15T14:21:47.521Z",
   "targetServings": null,
   "sections": [
     {
@@ -13,7 +13,7 @@
           "unitLabel": "",
           "category": "produce",
           "fromMeals": [
-            "One Pan Greek Chicken and Orzo (half for Elizabeth)"
+            "One Pan Greek Chicken and Orzo"
           ],
           "hasUnquantified": false,
           "unit": ""
@@ -69,11 +69,12 @@
             "Roasted Pork Tenderloin with Herb and Pistachio Salsa",
             "Kisir (Turkish Bulgur Salad)",
             "Garlic and Herb Boiled Potatoes",
+            "Spinach-Ricotta Stuffed Shells (for Elizabeth)",
             "Sauteed Green Beans",
             "Toasted Orzo Pasta (no Parmesan)",
             "Sautéed Zucchini with Garlic and Herbs (ATK p.230 method, half-moons)",
             "Oven Baked Salmon in Foil",
-            "One Pan Greek Chicken and Orzo (half for Elizabeth)"
+            "One Pan Greek Chicken and Orzo"
           ],
           "hasUnquantified": false,
           "unit": "bunch"
@@ -91,6 +92,18 @@
           "unit": "tbsp"
         },
         {
+          "item": "fresh spinach",
+          "qty": 8,
+          "dim": "oz",
+          "unitLabel": "oz",
+          "category": "produce",
+          "fromMeals": [
+            "Spinach-Ricotta Stuffed Shells (for Elizabeth)"
+          ],
+          "hasUnquantified": false,
+          "unit": "oz"
+        },
+        {
           "item": "fresh thyme",
           "qty": 1,
           "dim": "bunch",
@@ -104,7 +117,7 @@
         },
         {
           "item": "garlic",
-          "qty": 33.5,
+          "qty": 39.5,
           "dim": "clove",
           "unitLabel": "clove",
           "category": "produce",
@@ -113,7 +126,8 @@
             "Sautéed Zucchini with Garlic and Herbs (ATK ribbon recipe, cut in half-moons)",
             "Oven Baked Salmon in Foil",
             "Garlic and Herb Boiled Potatoes",
-            "One Pan Greek Chicken and Orzo (half for Elizabeth)",
+            "One Pan Greek Chicken and Orzo",
+            "Spinach-Ricotta Stuffed Shells (for Elizabeth)",
             "Mediterranean Baked Fish with Tomatoes and Capers (cod)",
             "Sauteed Green Beans",
             "Toasted Orzo Pasta (no Parmesan)",
@@ -163,7 +177,7 @@
         },
         {
           "item": "lemon",
-          "qty": 5.25,
+          "qty": 6.25,
           "dim": "",
           "unitLabel": "",
           "category": "produce",
@@ -171,7 +185,8 @@
             "Roasted Pork Tenderloin with Herb and Pistachio Salsa",
             "Kisir (Turkish Bulgur Salad)",
             "Oven Baked Salmon in Foil",
-            "One Pan Greek Chicken and Orzo (half for Elizabeth)",
+            "One Pan Greek Chicken and Orzo",
+            "Spinach-Ricotta Stuffed Shells (for Elizabeth)",
             "Mediterranean Baked Fish with Tomatoes and Capers (cod)",
             "Sauteed Green Beans",
             "Toasted Orzo Pasta (no Parmesan)",
@@ -252,7 +267,7 @@
           "unitLabel": "",
           "category": "produce",
           "fromMeals": [
-            "One Pan Greek Chicken and Orzo (half for Elizabeth)",
+            "One Pan Greek Chicken and Orzo",
             "Sauteed Green Beans"
           ],
           "hasUnquantified": false,
@@ -307,7 +322,7 @@
           "unitLabel": "lb",
           "category": "meat-seafood",
           "fromMeals": [
-            "One Pan Greek Chicken and Orzo (half for Elizabeth)"
+            "One Pan Greek Chicken and Orzo"
           ],
           "hasUnquantified": false,
           "unit": "lb"
@@ -366,16 +381,28 @@
       "category": "dairy",
       "items": [
         {
-          "item": "feta",
-          "qty": 2,
-          "dim": "oz",
-          "unitLabel": "oz",
+          "item": "egg",
+          "qty": 1,
+          "dim": "",
+          "unitLabel": "",
           "category": "dairy",
           "fromMeals": [
-            "One Pan Greek Chicken and Orzo (half for Elizabeth)"
+            "Spinach-Ricotta Stuffed Shells (for Elizabeth)"
           ],
           "hasUnquantified": false,
-          "unit": "oz"
+          "unit": ""
+        },
+        {
+          "item": "Parmesan",
+          "qty": 0.5,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "dairy",
+          "fromMeals": [
+            "Spinach-Ricotta Stuffed Shells (for Elizabeth)"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
         },
         {
           "item": "plain Greek yogurt",
@@ -385,6 +412,30 @@
           "category": "dairy",
           "fromMeals": [
             "Tzatziki Sauce"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        },
+        {
+          "item": "ricotta",
+          "qty": 2,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "dairy",
+          "fromMeals": [
+            "Spinach-Ricotta Stuffed Shells (for Elizabeth)"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        },
+        {
+          "item": "shredded low-moisture mozzarella",
+          "qty": 2,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "dairy",
+          "fromMeals": [
+            "Spinach-Ricotta Stuffed Shells (for Elizabeth)"
           ],
           "hasUnquantified": false,
           "unit": "cup"
@@ -460,6 +511,18 @@
           "unit": "tbsp"
         },
         {
+          "item": "jumbo pasta shells",
+          "qty": 9,
+          "dim": "oz",
+          "unitLabel": "oz",
+          "category": "pantry",
+          "fromMeals": [
+            "Spinach-Ricotta Stuffed Shells (for Elizabeth)"
+          ],
+          "hasUnquantified": false,
+          "unit": "oz"
+        },
+        {
           "item": "lemon juice + honey",
           "qty": null,
           "dim": "",
@@ -490,7 +553,7 @@
           "unitLabel": "cup",
           "category": "pantry",
           "fromMeals": [
-            "One Pan Greek Chicken and Orzo (half for Elizabeth)",
+            "One Pan Greek Chicken and Orzo",
             "Toasted Orzo Pasta (no Parmesan)"
           ],
           "hasUnquantified": false,
@@ -569,7 +632,7 @@
           "unitLabel": "cup",
           "category": "canned",
           "fromMeals": [
-            "One Pan Greek Chicken and Orzo (half for Elizabeth)"
+            "One Pan Greek Chicken and Orzo"
           ],
           "hasUnquantified": false,
           "unit": "cup"
@@ -581,10 +644,22 @@
           "unitLabel": "cup",
           "category": "canned",
           "fromMeals": [
-            "One Pan Greek Chicken and Orzo (half for Elizabeth)"
+            "One Pan Greek Chicken and Orzo"
           ],
           "hasUnquantified": false,
           "unit": "cup"
+        },
+        {
+          "item": "San Marzano whole tomatoes (28 oz)",
+          "qty": 2,
+          "dim": "can",
+          "unitLabel": "can",
+          "category": "canned",
+          "fromMeals": [
+            "Spinach-Ricotta Stuffed Shells (for Elizabeth)"
+          ],
+          "hasUnquantified": false,
+          "unit": "can"
         },
         {
           "item": "tomato paste",
@@ -630,16 +705,17 @@
         },
         {
           "item": "dried oregano",
-          "qty": 3.5,
+          "qty": 1.5,
           "dim": "vol",
           "unitLabel": "tbsp",
           "category": "spices",
           "fromMeals": [
-            "One Pan Greek Chicken and Orzo (half for Elizabeth)",
+            "One Pan Greek Chicken and Orzo",
+            "Spinach-Ricotta Stuffed Shells (for Elizabeth)",
             "Simple Mediterranean Cucumber Salad"
           ],
           "hasUnquantified": false,
-          "unit": "tsp"
+          "unit": "tbsp"
         },
         {
           "item": "dried rosemary",
@@ -661,7 +737,7 @@
           "category": "spices",
           "fromMeals": [
             "Roasted Pork Tenderloin with Herb and Pistachio Salsa",
-            "One Pan Greek Chicken and Orzo (half for Elizabeth)",
+            "One Pan Greek Chicken and Orzo",
             "Mediterranean Baked Fish with Tomatoes and Capers (cod)",
             "Sauteed Green Beans"
           ],
@@ -694,6 +770,18 @@
           "unit": "tsp"
         },
         {
+          "item": "red pepper flakes",
+          "qty": null,
+          "dim": "",
+          "unitLabel": "",
+          "category": "spices",
+          "fromMeals": [
+            "Spinach-Ricotta Stuffed Shells (for Elizabeth)"
+          ],
+          "hasUnquantified": true,
+          "unit": ""
+        },
+        {
           "item": "sweet paprika",
           "qty": 1,
           "dim": "vol",
@@ -702,7 +790,7 @@
           "fromMeals": [
             "Kisir (Turkish Bulgur Salad)",
             "Oven Baked Salmon in Foil",
-            "One Pan Greek Chicken and Orzo (half for Elizabeth)"
+            "One Pan Greek Chicken and Orzo"
           ],
           "hasUnquantified": false,
           "unit": "tbsp"
@@ -725,13 +813,25 @@
       "category": "other",
       "items": [
         {
-          "item": "single-serve containers with lids",
-          "qty": 3,
+          "item": "10x14 or 9x13 foil baking pan",
+          "qty": 1,
           "dim": "",
           "unitLabel": "",
           "category": "other",
           "fromMeals": [
-            "One Pan Greek Chicken and Orzo (half for Elizabeth)"
+            "Spinach-Ricotta Stuffed Shells (for Elizabeth)"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "single-serve freezer containers",
+          "qty": 8,
+          "dim": "",
+          "unitLabel": "",
+          "category": "other",
+          "fromMeals": [
+            "Spinach-Ricotta Stuffed Shells (for Elizabeth)"
           ],
           "hasUnquantified": false,
           "unit": ""
@@ -742,7 +842,8 @@
   "excludedStaples": [
     "extra-virgin olive oil",
     "unsalted butter",
-    "Diamond Crystal kosher salt"
+    "Diamond Crystal kosher salt",
+    "kosher salt"
   ],
   "pendingScans": [
     {
@@ -750,7 +851,13 @@
       "day": "Thu",
       "source": "Leftovers: TMD one pan chicken orzo",
       "cookbook": true
+    },
+    {
+      "title": "Greek chicken and orzo (Wednesday's pot)",
+      "day": "Fri",
+      "source": "Leftovers: TMD one pan chicken orzo",
+      "cookbook": true
     }
   ],
-  "totalItems": 54
+  "totalItems": 62
 }
