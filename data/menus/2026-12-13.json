@@ -564,166 +564,205 @@
       }
     },
     {
-      "id": "chicken-stew-tomato-wed",
+      "id": "chicken-marbella-wed",
       "day": "Wed",
       "slot": "dinner",
       "role": "main",
-      "title": "Chicken Stew in a Rich Tomato Broth (double batch, extras for Elizabeth)",
+      "title": "Chicken Marbella (double batch, extras for Elizabeth)",
       "source": "The Mediterranean Dish",
-      "sourceUrl": "https://www.themediterraneandish.com/chicken-stew-recipe/",
-      "cuisine": "greek",
+      "sourceUrl": "https://www.themediterraneandish.com/chicken-marbella/",
+      "cuisine": "spanish",
       "protein": "chicken",
       "tags": [
         "web",
         "new",
-        "batch",
+        "make-ahead",
+        "marinate-overnight",
         "for-a-friend",
-        "freezer-friendly",
-        "freeze-2"
+        "batch"
       ],
-      "activeTimeMin": 30,
-      "totalTimeMin": 75,
+      "activeTimeMin": 25,
+      "totalTimeMin": 70,
       "servings": 12,
       "ingredients": [
         {
-          "item": "boneless skinless chicken thighs",
-          "qty": 3,
+          "item": "bone-in skin-on chicken pieces",
+          "qty": 7,
           "unit": "lb",
           "category": "meat-seafood",
-          "note": "double the recipe"
+          "note": "2 whole chickens cut up, or about 14 thighs and drumsticks (double the recipe)"
         },
         {
-          "item": "extra-virgin olive oil",
-          "qty": 4,
-          "unit": "tbsp",
-          "category": "pantry",
-          "note": ""
-        },
-        {
-          "item": "yellow onions",
-          "qty": 2,
+          "item": "bay leaves",
+          "qty": 6,
           "unit": "",
-          "category": "produce",
-          "note": "chopped"
+          "category": "spices"
         },
         {
           "item": "garlic",
-          "qty": 6,
-          "unit": "clove",
-          "category": "produce",
-          "note": "minced"
-        },
-        {
-          "item": "carrots",
-          "qty": 4,
-          "unit": "",
-          "category": "produce",
-          "note": "peeled and chopped"
-        },
-        {
-          "item": "red bell peppers",
           "qty": 2,
-          "unit": "",
+          "unit": "head",
           "category": "produce",
-          "note": "chopped"
+          "note": "peeled cloves, whole"
         },
         {
-          "item": "zucchini",
-          "qty": 2,
-          "unit": "",
-          "category": "produce",
-          "note": "chopped"
+          "item": "pitted prunes",
+          "qty": 1,
+          "unit": "cup",
+          "category": "pantry"
         },
         {
-          "item": "potatoes",
-          "qty": 2,
-          "unit": "",
-          "category": "produce",
-          "note": "medium, chopped"
+          "item": "pitted Spanish green olives",
+          "qty": 1,
+          "unit": "cup",
+          "category": "canned",
+          "note": "Manzanilla or Castelvetrano (not black or Kalamata)"
         },
         {
-          "item": "paprika",
-          "qty": 2,
-          "unit": "tsp",
-          "category": "spices",
-          "note": ""
+          "item": "capers",
+          "qty": 0.5,
+          "unit": "cup",
+          "category": "canned",
+          "note": "drained (the recipe keeps a little juice)"
         },
         {
-          "item": "ground coriander",
-          "qty": 2,
-          "unit": "tsp",
-          "category": "spices",
-          "note": ""
+          "item": "red wine vinegar",
+          "qty": 0.5,
+          "unit": "cup",
+          "category": "pantry"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 0.5,
+          "unit": "cup",
+          "category": "pantry"
         },
         {
           "item": "dried oregano",
-          "qty": 2,
-          "unit": "tsp",
-          "category": "spices",
-          "note": ""
-        },
-        {
-          "item": "no-salt-added whole tomatoes (28 oz)",
-          "qty": 2,
-          "unit": "can",
-          "category": "canned",
-          "note": "or Mutti low-sodium"
-        },
-        {
-          "item": "low-sodium chicken broth",
-          "qty": 4,
+          "qty": 0.25,
           "unit": "cup",
-          "category": "canned",
-          "note": ""
+          "category": "spices"
         },
         {
-          "item": "fresh thyme",
-          "qty": 4,
-          "unit": "sprig",
-          "category": "produce",
-          "note": ""
+          "item": "dry white wine",
+          "qty": 1,
+          "unit": "cup",
+          "category": "beverages"
         },
         {
-          "item": "white wine vinegar",
-          "qty": 2,
-          "unit": "tbsp",
-          "category": "pantry",
-          "note": ""
+          "item": "brown sugar",
+          "qty": 0.5,
+          "unit": "cup",
+          "category": "pantry"
         },
         {
           "item": "fresh parsley",
-          "qty": 2,
+          "qty": 0.25,
           "unit": "cup",
           "category": "produce",
-          "note": "chopped"
+          "note": "chopped, to finish"
+        },
+        {
+          "item": "disposable 9x13 foil pan with lid",
+          "qty": 1,
+          "unit": "",
+          "category": "other",
+          "note": "to bring Elizabeth's share in"
         }
       ],
-      "notes": "A double batch: dinner for two Wednesday, your Thursday and Friday lunches, about 6 servings to bring Elizabeth, and 2 for the freezer. One pot, about 75 min. Pat the chicken dry, pepper only; brown in batches in the oil, plate it. Onion, garlic, carrots, pepper, zucchini and potato with the paprika, coriander and oregano, about 5 min. Tomatoes (crush them with the spoon), broth and thyme; boil, add the chicken back, simmer partly covered until thick and the chicken is tender, about 30-40 min. Off heat: vinegar and parsley. No salt (the recipe salts to taste): Jami, salt at the table. For Elizabeth: pack it in a couple of containers with a note that it's salted light so they can add salt, and that it reheats on the stove or freezes up to 3 months.",
+      "notes": "The classic dish to bring a grieving family: it's made ahead, it's better the next day, and it's good warm or at room temperature. Tuesday night: in a big bowl or two gallon bags, combine the chicken, bay, garlic, prunes, olives, capers, vinegar, oil, oregano and pepper; fridge overnight. Wednesday: oven 375°F. Spread the chicken skin side up in two 9x13 pans (one is the foil pan for Elizabeth) with all the marinade; pour the wine around and sprinkle the brown sugar over the chicken. Bake 50-60 min, basting once or twice, until the juices run clear and the skin is golden. Parsley on top. No added salt; the olives and capers season it. For Elizabeth: her pan with the lid on, a container of couscous, and a note that it's good warm or cold, reheats covered at 325°F, and keeps 4 days. Jami, salt at the table.",
       "nutrition": {
         "perServing": {
-          "calories": 260,
-          "proteinG": 24,
-          "carbsG": 15,
-          "fatG": 10,
-          "saturatedFatG": 2,
-          "fiberG": 3,
-          "sodiumMg": 170,
-          "potassiumMg": 750
+          "calories": 380,
+          "proteinG": 26,
+          "carbsG": 19,
+          "fatG": 20,
+          "saturatedFatG": 5,
+          "fiberG": 1,
+          "sodiumMg": 430,
+          "potassiumMg": 400
         },
         "servings": 12,
-        "servingDescription": "About 1 1/2 cups stew (chicken, vegetables and potato)",
+        "servingDescription": "About 2 pieces of chicken (a thigh and a drumstick) with prunes, olives and pan sauce",
         "method": "estimated",
         "confidence": "medium",
-        "sodiumConfidence": "high",
+        "sodiumConfidence": "medium",
         "sodiumDrivers": [
-          "chicken thighs",
-          "low-sodium broth",
-          "no-salt-added tomatoes"
+          "capers",
+          "green olives",
+          "chicken"
         ],
         "assumptions": [
-          "Double batch over 12 servings",
-          "No added salt; no-salt-added tomatoes and low-sodium broth",
-          "Published 254 kcal and 534 mg includes salt"
+          "Double batch over 12 servings: dinner for two, your Thu and Fri lunches, about 6 for Elizabeth, 2 spare",
+          "No added salt; capers drained",
+          "Skin on; about half the oil stays in the pan",
+          "Published 459 kcal and 472 mg includes salt"
+        ],
+        "estimatedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "couscous-big-batch-wed",
+      "day": "Wed",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Simple Couscous (big batch, for Elizabeth too)",
+      "source": "The Complete Mediterranean Cookbook (America's Test Kitchen) — p.161",
+      "sourceUrl": "",
+      "cuisine": "spanish",
+      "protein": "vegetarian",
+      "tags": [
+        "book",
+        "carb",
+        "for-a-friend"
+      ],
+      "activeTimeMin": 5,
+      "totalTimeMin": 15,
+      "servings": 6,
+      "ingredients": [
+        {
+          "item": "couscous",
+          "qty": 2,
+          "unit": "cup",
+          "category": "pantry",
+          "note": "whole-wheat or regular"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 2,
+          "unit": "tbsp",
+          "category": "pantry"
+        },
+        {
+          "item": "low-sodium chicken broth",
+          "qty": 1,
+          "unit": "cup",
+          "category": "canned"
+        }
+      ],
+      "notes": "The book's full batch: toast the couscous in the oil 3-5 min, add 1 cup low-sodium broth + 1 cup water, bring to a simmer, cover, off heat 7 min, fluff. Half goes to Elizabeth with the chicken; it soaks up the marbella juices. No salt: Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 270,
+          "proteinG": 9,
+          "carbsG": 49,
+          "fatG": 5,
+          "saturatedFatG": 1,
+          "fiberG": 6,
+          "sodiumMg": 40,
+          "potassiumMg": 170
+        },
+        "servings": 6,
+        "servingDescription": "About 1 cup couscous",
+        "method": "estimated",
+        "confidence": "high",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "low-sodium broth"
+        ],
+        "assumptions": [
+          "2 cups dry over 6",
+          "No salt"
         ],
         "estimatedAt": "2026-12-15"
       }
@@ -855,14 +894,14 @@
       }
     },
     {
-      "id": "chicken-stew-lunch-thu",
+      "id": "chicken-marbella-lunch-thu",
       "day": "Thu",
       "slot": "lunch",
       "role": "side",
-      "title": "Chicken stew (Wednesday's batch)",
-      "source": "Leftovers: TMD chicken stew",
+      "title": "Chicken Marbella (Wednesday's batch)",
+      "source": "Leftovers: TMD chicken marbella",
       "sourceUrl": "",
-      "cuisine": "greek",
+      "cuisine": "spanish",
       "protein": "chicken",
       "tags": [
         "leftover",
@@ -872,36 +911,37 @@
       "totalTimeMin": 5,
       "servings": 1,
       "ingredients": [],
-      "notes": "Reheat on the stove or microwave covered.",
+      "notes": "Good cold or warm; reheat covered.",
       "nutrition": {
         "perServing": {
-          "calories": 260,
-          "proteinG": 24,
-          "carbsG": 15,
-          "fatG": 10,
-          "saturatedFatG": 2,
-          "fiberG": 3,
-          "sodiumMg": 170,
-          "potassiumMg": 750
+          "calories": 380,
+          "proteinG": 26,
+          "carbsG": 19,
+          "fatG": 20,
+          "saturatedFatG": 5,
+          "fiberG": 1,
+          "sodiumMg": 430,
+          "potassiumMg": 400
         },
         "servings": 1,
-        "servingDescription": "About 1 1/2 cups stew",
+        "servingDescription": "About 2 pieces of chicken (a thigh and a drumstick) with prunes, olives and pan sauce",
         "method": "estimated",
         "confidence": "medium",
-        "sodiumConfidence": "high",
+        "sodiumConfidence": "medium",
         "sodiumDrivers": [
-          "chicken thighs",
-          "low-sodium broth"
+          "capers",
+          "green olives",
+          "chicken"
         ],
         "assumptions": [
-          "Same per-serving numbers as Wednesday's stew"
+          "Same per-serving numbers as Wednesday's marbella"
         ],
         "estimatedAt": "2026-12-15"
       }
     },
     {
-      "id": "sauteed-green-beans-thu",
-      "day": "Thu",
+      "id": "sauteed-green-beans-wed",
+      "day": "Wed",
       "slot": "dinner",
       "role": "side",
       "title": "Sauteed Green Beans",
@@ -1105,6 +1145,85 @@
       }
     },
     {
+      "id": "sauteed-zucchini-thu",
+      "day": "Thu",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Sautéed Zucchini with Garlic and Herbs (ATK p.230 method, half-moons)",
+      "source": "The Complete Mediterranean Cookbook (America's Test Kitchen) — p.230",
+      "sourceUrl": "",
+      "cuisine": "italian",
+      "protein": "vegetarian",
+      "tags": [
+        "book",
+        "veg",
+        "quick"
+      ],
+      "activeTimeMin": 10,
+      "totalTimeMin": 10,
+      "servings": 2,
+      "ingredients": [
+        {
+          "item": "zucchini",
+          "qty": 2,
+          "unit": "",
+          "category": "produce",
+          "note": "1/2-inch half-moons"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 1.5,
+          "unit": "tbsp",
+          "category": "pantry"
+        },
+        {
+          "item": "garlic",
+          "qty": 1,
+          "unit": "clove",
+          "category": "produce",
+          "note": "minced"
+        },
+        {
+          "item": "white wine vinegar",
+          "qty": 1,
+          "unit": "tsp",
+          "category": "pantry"
+        },
+        {
+          "item": "fresh parsley",
+          "qty": 2,
+          "unit": "tbsp",
+          "category": "produce",
+          "note": "chopped"
+        }
+      ],
+      "notes": "Hot skillet, oil, single layer, 5-6 min until browned in spots; toss with garlic, vinegar and parsley. No salt: Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 120,
+          "proteinG": 3,
+          "carbsG": 7,
+          "fatG": 10,
+          "saturatedFatG": 1,
+          "fiberG": 2,
+          "sodiumMg": 20,
+          "potassiumMg": 560
+        },
+        "servings": 2,
+        "servingDescription": "About 1 cup zucchini",
+        "method": "estimated",
+        "confidence": "high",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "zucchini"
+        ],
+        "assumptions": [
+          "No added salt"
+        ],
+        "estimatedAt": "2026-12-15"
+      }
+    },
+    {
       "id": "greek-turkey-burgers-fri",
       "day": "Fri",
       "slot": "dinner",
@@ -1232,14 +1351,14 @@
       }
     },
     {
-      "id": "chicken-stew-lunch-fri",
+      "id": "chicken-marbella-lunch-fri",
       "day": "Fri",
       "slot": "lunch",
       "role": "side",
-      "title": "Chicken stew (Wednesday's batch)",
-      "source": "Leftovers: TMD chicken stew",
+      "title": "Chicken Marbella (Wednesday's batch)",
+      "source": "Leftovers: TMD chicken marbella",
       "sourceUrl": "",
-      "cuisine": "greek",
+      "cuisine": "spanish",
       "protein": "chicken",
       "tags": [
         "leftover",
@@ -1249,29 +1368,30 @@
       "totalTimeMin": 5,
       "servings": 1,
       "ingredients": [],
-      "notes": "Reheat on the stove or microwave covered.",
+      "notes": "Good cold or warm; reheat covered.",
       "nutrition": {
         "perServing": {
-          "calories": 260,
-          "proteinG": 24,
-          "carbsG": 15,
-          "fatG": 10,
-          "saturatedFatG": 2,
-          "fiberG": 3,
-          "sodiumMg": 170,
-          "potassiumMg": 750
+          "calories": 380,
+          "proteinG": 26,
+          "carbsG": 19,
+          "fatG": 20,
+          "saturatedFatG": 5,
+          "fiberG": 1,
+          "sodiumMg": 430,
+          "potassiumMg": 400
         },
         "servings": 1,
-        "servingDescription": "About 1 1/2 cups stew",
+        "servingDescription": "About 2 pieces of chicken (a thigh and a drumstick) with prunes, olives and pan sauce",
         "method": "estimated",
         "confidence": "medium",
-        "sodiumConfidence": "high",
+        "sodiumConfidence": "medium",
         "sodiumDrivers": [
-          "chicken thighs",
-          "low-sodium broth"
+          "capers",
+          "green olives",
+          "chicken"
         ],
         "assumptions": [
-          "Same per-serving numbers as Wednesday's stew"
+          "Same per-serving numbers as Wednesday's marbella"
         ],
         "estimatedAt": "2026-12-15"
       }
