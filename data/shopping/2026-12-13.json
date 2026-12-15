@@ -1,11 +1,23 @@
 {
   "weekOf": "2026-12-13",
-  "generatedAt": "2026-12-15T03:39:17.320Z",
+  "generatedAt": "2026-12-15T14:09:34.608Z",
   "targetServings": null,
   "sections": [
     {
       "category": "produce",
       "items": [
+        {
+          "item": "bell peppers",
+          "qty": 2,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "One Pan Greek Chicken and Orzo (half for Elizabeth)"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
         {
           "item": "English cucumber",
           "qty": 1.4,
@@ -57,11 +69,11 @@
             "Roasted Pork Tenderloin with Herb and Pistachio Salsa",
             "Kisir (Turkish Bulgur Salad)",
             "Garlic and Herb Boiled Potatoes",
-            "Chicken Marbella (double batch, extras for Elizabeth)",
             "Sauteed Green Beans",
             "Toasted Orzo Pasta (no Parmesan)",
             "Sautéed Zucchini with Garlic and Herbs (ATK p.230 method, half-moons)",
-            "Oven Baked Salmon in Foil"
+            "Oven Baked Salmon in Foil",
+            "One Pan Greek Chicken and Orzo (half for Elizabeth)"
           ],
           "hasUnquantified": false,
           "unit": "bunch"
@@ -92,7 +104,7 @@
         },
         {
           "item": "garlic",
-          "qty": 27.5,
+          "qty": 33.5,
           "dim": "clove",
           "unitLabel": "clove",
           "category": "produce",
@@ -101,6 +113,7 @@
             "Sautéed Zucchini with Garlic and Herbs (ATK ribbon recipe, cut in half-moons)",
             "Oven Baked Salmon in Foil",
             "Garlic and Herb Boiled Potatoes",
+            "One Pan Greek Chicken and Orzo (half for Elizabeth)",
             "Mediterranean Baked Fish with Tomatoes and Capers (cod)",
             "Sauteed Green Beans",
             "Toasted Orzo Pasta (no Parmesan)",
@@ -110,18 +123,6 @@
           ],
           "hasUnquantified": false,
           "unit": "clove"
-        },
-        {
-          "item": "garlic",
-          "qty": 2,
-          "dim": "head",
-          "unitLabel": "head",
-          "category": "produce",
-          "fromMeals": [
-            "Chicken Marbella (double batch, extras for Elizabeth)"
-          ],
-          "hasUnquantified": false,
-          "unit": "head"
         },
         {
           "item": "green beans",
@@ -162,7 +163,7 @@
         },
         {
           "item": "lemon",
-          "qty": 4.75,
+          "qty": 5.25,
           "dim": "",
           "unitLabel": "",
           "category": "produce",
@@ -170,6 +171,7 @@
             "Roasted Pork Tenderloin with Herb and Pistachio Salsa",
             "Kisir (Turkish Bulgur Salad)",
             "Oven Baked Salmon in Foil",
+            "One Pan Greek Chicken and Orzo (half for Elizabeth)",
             "Mediterranean Baked Fish with Tomatoes and Capers (cod)",
             "Sauteed Green Beans",
             "Toasted Orzo Pasta (no Parmesan)",
@@ -245,11 +247,12 @@
         },
         {
           "item": "yellow onion",
-          "qty": 0.5,
+          "qty": 1.5,
           "dim": "",
           "unitLabel": "",
           "category": "produce",
           "fromMeals": [
+            "One Pan Greek Chicken and Orzo (half for Elizabeth)",
             "Sauteed Green Beans"
           ],
           "hasUnquantified": false,
@@ -298,13 +301,13 @@
       "category": "meat-seafood",
       "items": [
         {
-          "item": "bone-in skin-on chicken pieces",
-          "qty": 7,
+          "item": "boneless skinless chicken thighs",
+          "qty": 1.5,
           "dim": "lb",
           "unitLabel": "lb",
           "category": "meat-seafood",
           "fromMeals": [
-            "Chicken Marbella (double batch, extras for Elizabeth)"
+            "One Pan Greek Chicken and Orzo (half for Elizabeth)"
           ],
           "hasUnquantified": false,
           "unit": "lb"
@@ -363,6 +366,18 @@
       "category": "dairy",
       "items": [
         {
+          "item": "feta",
+          "qty": 2,
+          "dim": "oz",
+          "unitLabel": "oz",
+          "category": "dairy",
+          "fromMeals": [
+            "One Pan Greek Chicken and Orzo (half for Elizabeth)"
+          ],
+          "hasUnquantified": false,
+          "unit": "oz"
+        },
+        {
           "item": "plain Greek yogurt",
           "qty": 1,
           "dim": "vol",
@@ -407,18 +422,6 @@
           ],
           "hasUnquantified": false,
           "unit": "tbsp"
-        },
-        {
-          "item": "couscous",
-          "qty": 2,
-          "dim": "vol",
-          "unitLabel": "cup",
-          "category": "pantry",
-          "fromMeals": [
-            "Simple Couscous (big batch, for Elizabeth too)"
-          ],
-          "hasUnquantified": false,
-          "unit": "cup"
         },
         {
           "item": "Dijon mustard",
@@ -482,36 +485,13 @@
         },
         {
           "item": "orzo",
-          "qty": 0.75,
+          "qty": 2.75,
           "dim": "vol",
           "unitLabel": "cup",
           "category": "pantry",
           "fromMeals": [
+            "One Pan Greek Chicken and Orzo (half for Elizabeth)",
             "Toasted Orzo Pasta (no Parmesan)"
-          ],
-          "hasUnquantified": false,
-          "unit": "cup"
-        },
-        {
-          "item": "pitted prunes",
-          "qty": 1,
-          "dim": "vol",
-          "unitLabel": "cup",
-          "category": "pantry",
-          "fromMeals": [
-            "Chicken Marbella (double batch, extras for Elizabeth)"
-          ],
-          "hasUnquantified": false,
-          "unit": "cup"
-        },
-        {
-          "item": "red wine vinegar",
-          "qty": 0.5,
-          "dim": "vol",
-          "unitLabel": "cup",
-          "category": "pantry",
-          "fromMeals": [
-            "Chicken Marbella (double batch, extras for Elizabeth)"
           ],
           "hasUnquantified": false,
           "unit": "cup"
@@ -572,12 +552,11 @@
       "items": [
         {
           "item": "capers",
-          "qty": 8.75,
+          "qty": 0.75,
           "dim": "vol",
-          "unitLabel": "cup",
+          "unitLabel": "tbsp",
           "category": "canned",
           "fromMeals": [
-            "Chicken Marbella (double batch, extras for Elizabeth)",
             "Mediterranean Baked Fish with Tomatoes and Capers (cod)"
           ],
           "hasUnquantified": false,
@@ -585,24 +564,24 @@
         },
         {
           "item": "low-sodium chicken broth",
-          "qty": 1,
+          "qty": 2,
           "dim": "vol",
           "unitLabel": "cup",
           "category": "canned",
           "fromMeals": [
-            "Simple Couscous (big batch, for Elizabeth too)"
+            "One Pan Greek Chicken and Orzo (half for Elizabeth)"
           ],
           "hasUnquantified": false,
           "unit": "cup"
         },
         {
-          "item": "pitted Spanish green olives",
-          "qty": 1,
+          "item": "Mutti low-sodium baby Roma tomatoes",
+          "qty": 2,
           "dim": "vol",
           "unitLabel": "cup",
           "category": "canned",
           "fromMeals": [
-            "Chicken Marbella (double batch, extras for Elizabeth)"
+            "One Pan Greek Chicken and Orzo (half for Elizabeth)"
           ],
           "hasUnquantified": false,
           "unit": "cup"
@@ -637,18 +616,6 @@
           "unit": "tsp"
         },
         {
-          "item": "bay leaves",
-          "qty": 6,
-          "dim": "",
-          "unitLabel": "",
-          "category": "spices",
-          "fromMeals": [
-            "Chicken Marbella (double batch, extras for Elizabeth)"
-          ],
-          "hasUnquantified": false,
-          "unit": ""
-        },
-        {
           "item": "dried Greek oregano",
           "qty": 1.33,
           "dim": "vol",
@@ -663,12 +630,12 @@
         },
         {
           "item": "dried oregano",
-          "qty": 12.5,
+          "qty": 3.5,
           "dim": "vol",
-          "unitLabel": "cup",
+          "unitLabel": "tbsp",
           "category": "spices",
           "fromMeals": [
-            "Chicken Marbella (double batch, extras for Elizabeth)",
+            "One Pan Greek Chicken and Orzo (half for Elizabeth)",
             "Simple Mediterranean Cucumber Salad"
           ],
           "hasUnquantified": false,
@@ -688,12 +655,13 @@
         },
         {
           "item": "ground coriander",
-          "qty": 1.75,
+          "qty": 2.75,
           "dim": "vol",
           "unitLabel": "tsp",
           "category": "spices",
           "fromMeals": [
             "Roasted Pork Tenderloin with Herb and Pistachio Salsa",
+            "One Pan Greek Chicken and Orzo (half for Elizabeth)",
             "Mediterranean Baked Fish with Tomatoes and Capers (cod)",
             "Sauteed Green Beans"
           ],
@@ -727,13 +695,14 @@
         },
         {
           "item": "sweet paprika",
-          "qty": 0.33,
+          "qty": 1,
           "dim": "vol",
           "unitLabel": "tsp",
           "category": "spices",
           "fromMeals": [
             "Kisir (Turkish Bulgur Salad)",
-            "Oven Baked Salmon in Foil"
+            "Oven Baked Salmon in Foil",
+            "One Pan Greek Chicken and Orzo (half for Elizabeth)"
           ],
           "hasUnquantified": false,
           "unit": "tbsp"
@@ -753,33 +722,16 @@
       ]
     },
     {
-      "category": "beverages",
-      "items": [
-        {
-          "item": "dry white wine",
-          "qty": 1,
-          "dim": "vol",
-          "unitLabel": "cup",
-          "category": "beverages",
-          "fromMeals": [
-            "Chicken Marbella (double batch, extras for Elizabeth)"
-          ],
-          "hasUnquantified": false,
-          "unit": "cup"
-        }
-      ]
-    },
-    {
       "category": "other",
       "items": [
         {
-          "item": "disposable 9x13 foil pan with lid",
-          "qty": 1,
+          "item": "single-serve containers with lids",
+          "qty": 3,
           "dim": "",
           "unitLabel": "",
           "category": "other",
           "fromMeals": [
-            "Chicken Marbella (double batch, extras for Elizabeth)"
+            "One Pan Greek Chicken and Orzo (half for Elizabeth)"
           ],
           "hasUnquantified": false,
           "unit": ""
@@ -790,22 +742,15 @@
   "excludedStaples": [
     "extra-virgin olive oil",
     "unsalted butter",
-    "brown sugar",
     "Diamond Crystal kosher salt"
   ],
   "pendingScans": [
     {
-      "title": "Chicken Marbella (Wednesday's batch)",
+      "title": "Greek chicken and orzo (Wednesday's pot)",
       "day": "Thu",
-      "source": "Leftovers: TMD chicken marbella",
-      "cookbook": true
-    },
-    {
-      "title": "Chicken Marbella (Wednesday's batch)",
-      "day": "Fri",
-      "source": "Leftovers: TMD chicken marbella",
+      "source": "Leftovers: TMD one pan chicken orzo",
       "cookbook": true
     }
   ],
-  "totalItems": 58
+  "totalItems": 54
 }
