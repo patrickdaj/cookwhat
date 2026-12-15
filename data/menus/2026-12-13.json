@@ -1,0 +1,358 @@
+{
+  "weekOf": "2026-12-13",
+  "createdAt": "2026-12-15T00:45:29.098Z",
+  "status": "draft",
+  "servingsDefault": 2,
+  "nutritionSchemaVersion": 1,
+  "meals": [
+    {
+      "id": "pork-tenderloin-pistachio-salsa-mon",
+      "day": "Mon",
+      "slot": "dinner",
+      "role": "main",
+      "title": "Roasted Pork Tenderloin with Herb and Pistachio Salsa",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/roasted-pork-tenderloin-with-herb-and-pistachio-salsa/",
+      "cuisine": "mediterranean",
+      "protein": "pork",
+      "tags": [
+        "web",
+        "new",
+        "weeknight",
+        "lunch-leftovers",
+        "lean",
+        "guest"
+      ],
+      "activeTimeMin": 20,
+      "totalTimeMin": 40,
+      "servings": 4,
+      "ingredients": [
+        {
+          "item": "pork tenderloin",
+          "qty": 1,
+          "unit": "",
+          "category": "meat-seafood",
+          "note": "1 to 1 1/4 lb (half the recipe's two); buy Tuesday or freeze and thaw Tuesday night"
+        },
+        {
+          "item": "garlic",
+          "qty": 3,
+          "unit": "clove",
+          "category": "produce",
+          "note": "minced"
+        },
+        {
+          "item": "Dijon mustard",
+          "qty": 1.5,
+          "unit": "tsp",
+          "category": "pantry",
+          "note": "half the recipe's tablespoon"
+        },
+        {
+          "item": "dried Greek oregano",
+          "qty": 1,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "ground coriander",
+          "qty": 0.5,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "Aleppo pepper",
+          "qty": 0.25,
+          "unit": "tsp",
+          "category": "spices",
+          "note": "half the half batch; mild"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 0.5,
+          "unit": "cup",
+          "category": "pantry",
+          "note": "1/4 cup marinade (most stays in the dish) + 1 tbsp to sear + about 3 tbsp in the salsa"
+        },
+        {
+          "item": "jalapeño",
+          "qty": 0.5,
+          "unit": "",
+          "category": "produce",
+          "note": "seeded, finely chopped; optional (Jami)"
+        },
+        {
+          "item": "fresh parsley",
+          "qty": 0.25,
+          "unit": "cup",
+          "category": "produce",
+          "note": "chopped"
+        },
+        {
+          "item": "fresh mint",
+          "qty": 0.25,
+          "unit": "cup",
+          "category": "produce",
+          "note": "chopped"
+        },
+        {
+          "item": "shelled unsalted pistachios",
+          "qty": 3,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": "chopped"
+        },
+        {
+          "item": "lemon",
+          "qty": 1,
+          "unit": "",
+          "category": "produce",
+          "note": "zest and juice"
+        }
+      ],
+      "notes": "Guest night. Carried over from last week (the pork never got cooked). Quick rub of garlic, Dijon, oregano, coriander, Aleppo and oil, 20-30 min instead of the 3-hour marinade. Sear, then 375°F 18-20 min to 145°F; rest, slice, salsa over. Seed the jalapeño or serve it on the side. No salt: Jami and the guest salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 300,
+          "proteinG": 28,
+          "carbsG": 3,
+          "fatG": 20,
+          "saturatedFatG": 3,
+          "fiberG": 1,
+          "sodiumMg": 120,
+          "potassiumMg": 600
+        },
+        "servings": 4,
+        "servingDescription": "About 4 oz sliced pork tenderloin with a quarter of the salsa",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "pork tenderloin",
+          "Dijon mustard (1 1/2 tsp)"
+        ],
+        "assumptions": [
+          "One tenderloin over 4 servings",
+          "About 1 tbsp of the marinade oil clings; the rest stays in the dish",
+          "About 80% of the salsa oil eaten",
+          "No added salt",
+          "Published 152 kcal for 8 servings counts little of the oil"
+        ],
+        "estimatedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "kisir-bulgur-salad-mon",
+      "day": "Mon",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Kisir (Turkish Bulgur Salad)",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/kisir-bulgur-salad/",
+      "cuisine": "turkish",
+      "protein": "vegetarian",
+      "tags": [
+        "web",
+        "new",
+        "carb",
+        "veg",
+        "make-ahead"
+      ],
+      "activeTimeMin": 20,
+      "totalTimeMin": 45,
+      "servings": 4,
+      "ingredients": [
+        {
+          "item": "fine bulgur",
+          "qty": 1,
+          "unit": "cup",
+          "category": "pantry",
+          "note": "fine or extra fine (half the recipe)"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 2,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "tomato paste",
+          "qty": 3,
+          "unit": "tbsp",
+          "category": "canned",
+          "note": "2 tbsp + 1 more in place of the Turkish red pepper paste"
+        },
+        {
+          "item": "sweet paprika",
+          "qty": 0.5,
+          "unit": "tsp",
+          "category": "spices",
+          "note": "with the extra tomato paste, in place of the pepper paste"
+        },
+        {
+          "item": "ground cumin",
+          "qty": 0.25,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "lemon juice + honey",
+          "qty": null,
+          "unit": "",
+          "category": "pantry",
+          "note": "1 tbsp lemon + 1 tsp honey in place of pomegranate molasses"
+        },
+        {
+          "item": "lemon",
+          "qty": 0.5,
+          "unit": "",
+          "category": "produce",
+          "note": "juiced"
+        },
+        {
+          "item": "green onions",
+          "qty": 3,
+          "unit": "",
+          "category": "produce",
+          "note": "finely chopped"
+        },
+        {
+          "item": "Roma tomatoes",
+          "qty": 2,
+          "unit": "",
+          "category": "produce",
+          "note": "diced"
+        },
+        {
+          "item": "fresh parsley",
+          "qty": 0.5,
+          "unit": "cup",
+          "category": "produce",
+          "note": "chopped"
+        }
+      ],
+      "notes": "Covers the carb and the vegetable. Half the recipe: pour 1 cup boiling water over the bulgur, cover until absorbed. Warm the oil with the tomato paste, paprika and cumin until melted together; stir into the bulgur with the lemon juice and honey (in place of pomegranate molasses) and lemon. Cool, then fold in green onions, tomatoes and parsley. No Turkish pepper paste (salty and hot) and no Urfa (Jami; put flakes on the table). Keeps 3-4 days for your lunches. No salt (the recipe's dash is unmeasured, so none): Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 210,
+          "proteinG": 5,
+          "carbsG": 33,
+          "fatG": 8,
+          "saturatedFatG": 1,
+          "fiberG": 7,
+          "sodiumMg": 40,
+          "potassiumMg": 350
+        },
+        "servings": 4,
+        "servingDescription": "About 3/4 cup kisir",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "tomato paste",
+          "pomegranate molasses"
+        ],
+        "assumptions": [
+          "Turkish pepper paste left out",
+          "No added salt",
+          "Lemon juice and honey in place of pomegranate molasses"
+        ],
+        "estimatedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "zucchini-ribbons-mon",
+      "day": "Mon",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Sautéed Zucchini Ribbons with Mint and Pistachios",
+      "source": "The Complete Mediterranean Cookbook (America's Test Kitchen) — p.230",
+      "sourceUrl": "",
+      "cuisine": "greek",
+      "protein": "vegetarian",
+      "tags": [
+        "book",
+        "uncooked",
+        "veg",
+        "quick"
+      ],
+      "activeTimeMin": 15,
+      "totalTimeMin": 20,
+      "servings": 2,
+      "ingredients": [
+        {
+          "item": "zucchini",
+          "qty": 2,
+          "unit": "",
+          "category": "produce",
+          "note": "6-8 oz each (half the book's 4)"
+        },
+        {
+          "item": "garlic",
+          "qty": 0.5,
+          "unit": "clove",
+          "category": "produce",
+          "note": "small, minced"
+        },
+        {
+          "item": "cider vinegar",
+          "qty": 0.75,
+          "unit": "tsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 1.25,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": "1 tbsp in the dressing + 1/2 tsp to sauté"
+        },
+        {
+          "item": "fresh parsley or dill",
+          "qty": 3,
+          "unit": "tbsp",
+          "category": "produce",
+          "note": "chopped; no mint on hand"
+        },
+        {
+          "item": "shelled pistachios",
+          "qty": 1,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": "toasted, chopped (unsalted)"
+        }
+      ],
+      "notes": "Green squash from the store. Peel into ribbons down to the seeds, sauté 3-4 min in 1/2 tsp oil until just translucent, toss with garlic-cider vinegar dressing and parsley or dill (no mint); unsalted pistachios from the salsa bag on top. No salt: Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 120,
+          "proteinG": 4,
+          "carbsG": 7,
+          "fatG": 10,
+          "saturatedFatG": 1,
+          "fiberG": 3,
+          "sodiumMg": 20,
+          "potassiumMg": 580
+        },
+        "servings": 2,
+        "servingDescription": "About 1 cup zucchini ribbons",
+        "method": "estimated",
+        "confidence": "high",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "zucchini"
+        ],
+        "assumptions": [
+          "No added salt",
+          "Unsalted pistachios"
+        ],
+        "estimatedAt": "2026-12-15"
+      }
+    }
+  ]
+}
