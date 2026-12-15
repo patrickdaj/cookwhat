@@ -269,7 +269,7 @@
       "day": "Mon",
       "slot": "dinner",
       "role": "side",
-      "title": "Sautéed Zucchini Ribbons with Mint and Pistachios",
+      "title": "Sautéed Zucchini with Garlic and Herbs (ATK ribbon recipe, cut in half-moons)",
       "source": "The Complete Mediterranean Cookbook (America's Test Kitchen) — p.230",
       "sourceUrl": "",
       "cuisine": "greek",
@@ -327,7 +327,7 @@
           "note": "toasted, chopped (unsalted)"
         }
       ],
-      "notes": "Green squash from the store. Peel into ribbons down to the seeds, sauté 3-4 min in 1/2 tsp oil until just translucent, toss with garlic-cider vinegar dressing and parsley or dill (no mint); unsalted pistachios from the salsa bag on top. No salt: Jami, salt at the table.",
+      "notes": "Green squash cut into 1/2-inch half-moons instead of ribbons. Hot skillet, 1 tbsp oil, single layer, 5-6 min until browned in spots; toss with the garlic-vinegar dressing and parsley or dill; pistachios on top. Or roast at 425°F 15-18 min next to the pork. No salt: Jami, salt at the table.",
       "nutrition": {
         "perServing": {
           "calories": 120,
@@ -340,7 +340,7 @@
           "potassiumMg": 580
         },
         "servings": 2,
-        "servingDescription": "About 1 cup zucchini ribbons",
+        "servingDescription": "About 1 cup sautéed zucchini",
         "method": "estimated",
         "confidence": "high",
         "sodiumConfidence": "high",
