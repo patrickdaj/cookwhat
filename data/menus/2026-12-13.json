@@ -655,22 +655,24 @@
         },
         {
           "item": "Mutti low-sodium baby Roma tomatoes",
-          "qty": 2,
+          "qty": 1,
           "unit": "cup",
           "category": "canned",
-          "note": "or no-salt-added plum tomatoes, with juice"
+          "note": "halved with the orzo; or no-salt-added plum tomatoes, with juice"
         },
         {
           "item": "low-sodium chicken broth",
-          "qty": 2,
+          "qty": 1,
           "unit": "cup",
-          "category": "canned"
+          "category": "canned",
+          "note": "halved with the orzo"
         },
         {
           "item": "orzo",
-          "qty": 2,
+          "qty": 1,
           "unit": "cup",
-          "category": "pantry"
+          "category": "pantry",
+          "note": "all you have; the recipe uses 2"
         },
         {
           "item": "fresh parsley",
@@ -680,34 +682,35 @@
           "note": "to garnish"
         }
       ],
-      "notes": "One 5-quart Dutch oven, about 55 min. Oven 350°F. Toss the chicken with 2 tsp oregano, 1 tsp paprika, the coriander, 1/2 tsp kosher salt, pepper, lemon juice and a drizzle of oil. Brown in 2 tbsp oil 8-10 min total (not cooked through); plate it. Sear the pepper rounds; plate them. Onion in a little more oil 5 min, garlic 30 sec, then tomatoes, broth, the orzo and the remaining oregano and paprika; bring to a simmer. Chicken back in, peppers on top, bake uncovered 20-25 min until the orzo is tender and has absorbed most of the liquid. Drizzle of oil and parsley. Six servings: dinner for two, your Thursday and Friday lunches, 2 for the freezer (add a splash of water when reheating; the orzo drinks it up). Salted light (1/2 tsp kosher on the chicken, none in the pot): Jami, salt at the table.",
+      "notes": "One 5-quart Dutch oven, about 55 min. Oven 350°F. Toss the chicken with 2 tsp oregano, 1 tsp paprika, the coriander, 1/2 tsp kosher salt, pepper, lemon juice and a drizzle of oil. Brown in 2 tbsp oil 8-10 min total (not cooked through); plate it. Sear the pepper rounds; plate them. Onion in a little more oil 5 min, garlic 30 sec, then 1 cup tomatoes, 1 cup broth, the 1 cup orzo and the remaining oregano and paprika; bring to a simmer. Chicken back in, peppers on top, bake uncovered about 18-22 min (check at 15) until the orzo is tender and has absorbed most of the liquid. Drizzle of oil and parsley. Six servings: dinner for two, your Thursday and Friday lunches, 2 for the freezer (add a splash of water when reheating; the orzo drinks it up). Salted light (1/2 tsp kosher on the chicken, none in the pot): Jami, salt at the table. Orzo cut to 1 cup (that's what's in the pantry), with the tomatoes and broth halved to match; all the chicken and peppers stay, so it still makes 6, just with less orzo per portion.",
       "nutrition": {
         "perServing": {
-          "calories": 410,
-          "proteinG": 31,
-          "carbsG": 50,
+          "calories": 300,
+          "proteinG": 27,
+          "carbsG": 27,
           "fatG": 9,
           "saturatedFatG": 2,
-          "fiberG": 4,
-          "sodiumMg": 300,
-          "potassiumMg": 650
+          "fiberG": 3,
+          "sodiumMg": 250,
+          "potassiumMg": 420
         },
         "servings": 6,
-        "servingDescription": "About 1 1/2 cups orzo with a chicken thigh and peppers",
+        "servingDescription": "About 3/4 cup orzo with a chicken thigh and peppers",
         "method": "estimated",
         "confidence": "medium",
         "sodiumConfidence": "medium",
         "sodiumDrivers": [
           "Diamond Crystal kosher salt (1/2 tsp)",
-          "Mutti low-sodium tomatoes",
-          "low-sodium broth"
+          "low-sodium broth (1 cup)",
+          "Mutti low-sodium tomatoes (1 cup)"
         ],
         "assumptions": [
           "6 servings: dinner for two, your Thu and Fri lunches, 2 to freeze",
+          "1 cup orzo, 1 cup each tomatoes and broth (half the recipe's); full chicken and peppers",
           "Half the recipe's salt, low-sodium broth and tomatoes, no feta",
-          "Published 380 kcal and 998 mg uses full salt and regular broth"
+          "Published 380 kcal and 998 mg uses the full orzo, full salt and regular broth"
         ],
-        "estimatedAt": "2026-12-15"
+        "estimatedAt": "2026-12-16"
       }
     },
     {
@@ -1024,29 +1027,29 @@
       "notes": "Reheat with a splash of water.",
       "nutrition": {
         "perServing": {
-          "calories": 410,
-          "proteinG": 31,
-          "carbsG": 50,
+          "calories": 300,
+          "proteinG": 27,
+          "carbsG": 27,
           "fatG": 9,
           "saturatedFatG": 2,
-          "fiberG": 4,
-          "sodiumMg": 300,
-          "potassiumMg": 650
+          "fiberG": 3,
+          "sodiumMg": 250,
+          "potassiumMg": 420
         },
         "servings": 1,
-        "servingDescription": "About 1 1/2 cups orzo with a chicken thigh and peppers (no feta)",
+        "servingDescription": "About 3/4 cup orzo with a chicken thigh and peppers (no feta)",
         "method": "estimated",
         "confidence": "medium",
         "sodiumConfidence": "medium",
         "sodiumDrivers": [
           "Diamond Crystal kosher salt (1/2 tsp)",
-          "Mutti low-sodium tomatoes",
-          "low-sodium broth"
+          "low-sodium broth (1 cup)",
+          "Mutti low-sodium tomatoes (1 cup)"
         ],
         "assumptions": [
           "Same per-serving numbers as Wednesday's pot"
         ],
-        "estimatedAt": "2026-12-15"
+        "estimatedAt": "2026-12-16"
       }
     },
     {
@@ -1159,13 +1162,13 @@
       }
     },
     {
-      "id": "toasted-orzo-thu",
+      "id": "greek-lemon-rice-thu",
       "day": "Thu",
       "slot": "dinner",
       "role": "side",
-      "title": "Toasted Orzo Pasta (no Parmesan)",
+      "title": "Greek Lemon Rice (half batch, no orzo)",
       "source": "The Mediterranean Dish",
-      "sourceUrl": "https://www.themediterraneandish.com/orzo-pasta-recipe/",
+      "sourceUrl": "https://www.themediterraneandish.com/greek-lemon-rice-recipe/",
       "cuisine": "italian",
       "protein": "vegetarian",
       "tags": [
@@ -1173,85 +1176,92 @@
         "new",
         "carb"
       ],
-      "activeTimeMin": 15,
-      "totalTimeMin": 15,
+      "activeTimeMin": 10,
+      "totalTimeMin": 45,
       "servings": 2,
       "ingredients": [
         {
-          "item": "orzo",
-          "qty": 0.75,
+          "item": "basmati rice",
+          "qty": 1,
           "unit": "cup",
           "category": "pantry",
-          "note": "half the recipe"
+          "note": "rinsed, soaked 15-20 min, drained"
         },
         {
           "item": "extra-virgin olive oil",
-          "qty": 5,
+          "qty": 1.5,
           "unit": "tbsp",
-          "category": "pantry",
-          "note": "1 tbsp to toast + 1/4 cup for the herb sauce"
+          "category": "pantry"
+        },
+        {
+          "item": "yellow onion",
+          "qty": 0.5,
+          "unit": "",
+          "category": "produce",
+          "note": "chopped"
         },
         {
           "item": "garlic",
-          "qty": 3,
+          "qty": 1,
           "unit": "clove",
           "category": "produce",
           "note": "minced"
         },
         {
           "item": "lemon",
-          "qty": 0.5,
+          "qty": 1,
           "unit": "",
           "category": "produce",
-          "note": "juice of a quarter"
+          "note": "juiced (about 1/4 cup) plus the zest"
+        },
+        {
+          "item": "low-sodium chicken broth",
+          "qty": 1.25,
+          "unit": "cup",
+          "category": "canned",
+          "note": "with the lemon juice makes about 1 1/2 cups liquid"
         },
         {
           "item": "fresh parsley",
-          "qty": 0.5,
-          "unit": "cup",
+          "qty": null,
+          "unit": "",
           "category": "produce",
-          "note": "chopped"
+          "note": "a handful, chopped"
         },
         {
           "item": "fresh dill",
-          "qty": 0.25,
-          "unit": "cup",
-          "category": "produce",
-          "note": "chopped"
-        },
-        {
-          "item": "oil-packed sun-dried tomatoes",
-          "qty": 2.5,
+          "qty": 1,
           "unit": "tbsp",
-          "category": "pantry",
-          "note": "chopped"
+          "category": "produce",
+          "note": "chopped; stands in for the recipe's 1/2 tsp dried"
         }
       ],
-      "notes": "Toast the orzo in 1 tbsp oil until golden; boil in unsalted water about 8 min, save a little pasta water, drain. Warm 1/4 cup oil with the garlic, add lemon, parsley and dill; toss in the orzo and sun-dried tomatoes, loosen with pasta water. No Parmesan (Jami) and no salt: Jami, salt at the table.",
+      "notes": "Half the recipe, without its 1/2 cup orzo (it all went into Wednesday's pot). Rinse and soak the rice, drain. Onion in the oil 3-4 min, garlic 30 sec, rice in to coat. Liquid fix (the recipe's 1:1 is the ratio that left Monday's rice chalky): 1 1/4 cups low-sodium broth plus the lemon juice, about 1 1/2 cups total, enough to cover the rice by 1/4 inch. Bring to a boil, tight lid, lowest heat 15-20 min until absorbed, then rest covered 10 min. Stir in parsley, dill and zest. No salt (the recipe's pinch skipped): salted light, Jami, salt at the table.",
       "nutrition": {
         "perServing": {
-          "calories": 490,
+          "calories": 450,
           "proteinG": 9,
-          "carbsG": 48,
-          "fatG": 28,
-          "saturatedFatG": 4,
-          "fiberG": 3,
-          "sodiumMg": 40,
+          "carbsG": 80,
+          "fatG": 11,
+          "saturatedFatG": 2,
+          "fiberG": 2,
+          "sodiumMg": 90,
           "potassiumMg": 250
         },
         "servings": 2,
-        "servingDescription": "About 1 cup orzo",
+        "servingDescription": "About 1 1/2 cups lemon rice",
         "method": "estimated",
         "confidence": "medium",
-        "sodiumConfidence": "high",
+        "sodiumConfidence": "medium",
         "sodiumDrivers": [
-          "sun-dried tomatoes"
+          "low-sodium broth (1 1/4 cups)"
         ],
         "assumptions": [
-          "Half batch, full oil, no Parmesan",
-          "Unsalted pasta water"
+          "Half batch, no orzo, no salt",
+          "1 1/4 cups low-sodium broth at about 140 mg a cup",
+          "Published 303 kcal is per 1/6 of the full batch with orzo; this is a half batch split two ways"
         ],
-        "estimatedAt": "2026-12-15"
+        "estimatedAt": "2026-12-16"
       }
     },
     {
@@ -1681,29 +1691,29 @@
       "notes": "Reheat with a splash of water.",
       "nutrition": {
         "perServing": {
-          "calories": 410,
-          "proteinG": 31,
-          "carbsG": 50,
+          "calories": 300,
+          "proteinG": 27,
+          "carbsG": 27,
           "fatG": 9,
           "saturatedFatG": 2,
-          "fiberG": 4,
-          "sodiumMg": 300,
-          "potassiumMg": 650
+          "fiberG": 3,
+          "sodiumMg": 250,
+          "potassiumMg": 420
         },
         "servings": 1,
-        "servingDescription": "About 1 1/2 cups orzo with a chicken thigh and peppers (no feta)",
+        "servingDescription": "About 3/4 cup orzo with a chicken thigh and peppers (no feta)",
         "method": "estimated",
         "confidence": "medium",
         "sodiumConfidence": "medium",
         "sodiumDrivers": [
           "Diamond Crystal kosher salt (1/2 tsp)",
-          "Mutti low-sodium tomatoes",
-          "low-sodium broth"
+          "low-sodium broth (1 cup)",
+          "Mutti low-sodium tomatoes (1 cup)"
         ],
         "assumptions": [
           "Same per-serving numbers as Wednesday's pot"
         ],
-        "estimatedAt": "2026-12-15"
+        "estimatedAt": "2026-12-16"
       }
     }
   ],
