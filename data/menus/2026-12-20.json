@@ -6,186 +6,333 @@
   "nutritionSchemaVersion": 1,
   "meals": [
     {
-      "id": "fish-soup-mon",
+      "id": "chicken-shawarma-mon",
       "day": "Mon",
       "slot": "dinner",
       "role": "main",
-      "title": "Mediterranean-Style Fish Soup (cod)",
+      "title": "Chicken Shawarma",
       "source": "The Mediterranean Dish",
-      "sourceUrl": "https://www.themediterraneandish.com/fish-soup-recipe/",
-      "cuisine": "mediterranean",
-      "protein": "cod",
+      "cuisine": "levantine",
+      "protein": "chicken",
+      "servings": 6,
       "tags": [
         "weeknight",
         "batch",
+        "marinate-ahead",
         "covers-tue"
       ],
-      "activeTimeMin": 20,
-      "totalTimeMin": 40,
-      "servings": 5,
       "ingredients": [
         {
-          "item": "ground coriander",
-          "qty": 1.5,
-          "unit": "tsp",
-          "category": "spices",
-          "note": ""
-        },
-        {
           "item": "ground cumin",
-          "qty": 1,
-          "unit": "tsp",
+          "unit": "tbsp",
           "category": "spices",
-          "note": ""
-        },
-        {
-          "item": "Aleppo pepper flakes",
-          "qty": 0.5,
-          "unit": "tsp",
-          "category": "spices",
-          "note": "half the recipe's 1 tsp, for Jami; extra at the table"
+          "qty": 0.75
         },
         {
           "item": "turmeric",
-          "qty": 0.75,
-          "unit": "tsp",
+          "unit": "tbsp",
           "category": "spices",
-          "note": ""
+          "qty": 0.75
+        },
+        {
+          "item": "ground coriander",
+          "unit": "tbsp",
+          "category": "spices",
+          "qty": 0.75
+        },
+        {
+          "item": "garlic powder",
+          "unit": "tbsp",
+          "category": "spices",
+          "qty": 0.75
         },
         {
           "item": "paprika",
-          "qty": 0.5,
+          "unit": "tbsp",
+          "category": "spices",
+          "qty": 0.75
+        },
+        {
+          "item": "ground cloves",
           "unit": "tsp",
+          "category": "spices",
+          "qty": 0.5
+        },
+        {
+          "item": "cayenne",
+          "unit": "tsp",
+          "category": "spices",
+          "qty": 0.25,
+          "note": "half the recipe's 1/2 tsp, for Jami"
+        },
+        {
+          "item": "boneless skinless chicken thighs",
+          "unit": "",
+          "category": "meat-seafood",
+          "qty": 8,
+          "note": "about 2 1/2 lb"
+        },
+        {
+          "item": "yellow onion",
+          "unit": "",
+          "category": "produce",
+          "qty": 1,
+          "note": "large, thinly sliced"
+        },
+        {
+          "item": "lemon",
+          "unit": "",
+          "category": "produce",
+          "qty": 1,
+          "note": "large, juiced"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "unit": "cup",
+          "category": "pantry",
+          "qty": 0.33
+        },
+        {
+          "item": "whole-wheat pita pockets",
+          "unit": "",
+          "category": "bakery",
+          "qty": 6,
+          "note": "the carb"
+        },
+        {
+          "item": "baby arugula",
+          "unit": "bag",
+          "category": "produce",
+          "qty": 1,
+          "note": "5 oz, for the pitas"
+        }
+      ],
+      "notes": "Mix the spices. Pat the thighs dry, slice thin, toss with the spices, onion, lemon juice and oil; chill 3 hours or overnight (Sunday night works). Roast in one layer on an oiled sheet pan at 425°F for 30 min; a minute under the broiler for crisp edges. Stuff warm pitas with tahini sauce, chicken, arugula and the Shirazi salad. Skip the optional kalamatas and pickles. Six servings: dinner for two, your Tuesday dinner (Jami's out), Wed and Thu lunches, 1 to freeze. Cayenne halved (1/4 tsp). No salt on the chicken (the recipe's unmeasured salt skipped): salted light, Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 500,
+          "proteinG": 36,
+          "carbsG": 39,
+          "fatG": 24,
+          "saturatedFatG": 4,
+          "fiberG": 6,
+          "sodiumMg": 480,
+          "potassiumMg": 560
+        },
+        "servings": 6,
+        "servingDescription": "1 whole-wheat pita stuffed with about 4 oz chicken shawarma, onions and arugula",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "whole-wheat pita",
+          "chicken thighs",
+          "spice mix"
+        ],
+        "assumptions": [
+          "No added salt (recipe salts to taste)",
+          "Most of the 1/3 cup oil stays on the chicken",
+          "1 whole-wheat pita per serving, about 340 mg",
+          "Published 466 kcal and 439 mg includes salt"
+        ],
+        "estimatedAt": "2026-12-19"
+      },
+      "sourceUrl": "https://www.themediterraneandish.com/chicken-shawarma-recipe/",
+      "activeTimeMin": 20,
+      "totalTimeMin": 40
+    },
+    {
+      "id": "tahini-sauce-mon",
+      "day": "Mon",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Tahini Sauce (half batch)",
+      "source": "The Mediterranean Dish",
+      "cuisine": "levantine",
+      "protein": "vegetarian",
+      "servings": 3,
+      "tags": [
+        "weeknight",
+        "covers-tue"
+      ],
+      "ingredients": [
+        {
+          "item": "garlic",
+          "unit": "clove",
+          "category": "produce",
+          "qty": 1
+        },
+        {
+          "item": "table salt",
+          "unit": "tsp",
+          "category": "spices",
+          "qty": 0.125,
+          "note": "half of the half batch's 1/4 tsp"
+        },
+        {
+          "item": "tahini",
+          "unit": "tbsp",
+          "category": "pantry",
+          "qty": 6,
+          "note": "about 1/3 cup"
+        },
+        {
+          "item": "lemon",
+          "unit": "",
+          "category": "produce",
+          "qty": 1,
+          "note": "1/4 cup juice"
+        },
+        {
+          "item": "cold water",
+          "unit": "tbsp",
+          "category": "other",
+          "qty": 2,
+          "note": "as needed"
+        }
+      ],
+      "notes": "Half batch, about 6 tbsp: enough for Monday, your Tuesday dinner and the lunches. Mash the garlic with the salt, blend with tahini and lemon, loosen with cold water to a drizzle. Keeps a week in the fridge. Salted light (1/8 tsp salt in the batch): Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 185,
+          "proteinG": 5,
+          "carbsG": 7,
+          "fatG": 16,
+          "saturatedFatG": 2,
+          "fiberG": 3,
+          "sodiumMg": 100,
+          "potassiumMg": 150
+        },
+        "servings": 3,
+        "servingDescription": "2 tbsp",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "table salt (1/8 tsp in the batch)"
+        ],
+        "assumptions": [
+          "Half batch, salt halved again",
+          "Published 94 kcal and 105 mg is per tbsp with full salt"
+        ],
+        "estimatedAt": "2026-12-19"
+      },
+      "sourceUrl": "https://www.themediterraneandish.com/tahini-sauce-recipe-how-to-make-tahini/",
+      "activeTimeMin": 10,
+      "totalTimeMin": 10
+    },
+    {
+      "id": "shirazi-salad-mon",
+      "day": "Mon",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Simple Shirazi Salad (half batch)",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/shirazi-salad-recipe/",
+      "cuisine": "levantine",
+      "protein": "vegetarian",
+      "tags": [
+        "weeknight",
+        "quick"
+      ],
+      "activeTimeMin": 15,
+      "totalTimeMin": 15,
+      "servings": 2,
+      "ingredients": [
+        {
+          "item": "Roma tomatoes",
+          "qty": 2,
+          "unit": "",
+          "category": "produce",
+          "note": ""
+        },
+        {
+          "item": "English cucumber",
+          "qty": 0.5,
+          "unit": "",
+          "category": "produce",
+          "note": "or 2 Persian cucumbers"
+        },
+        {
+          "item": "red onion",
+          "qty": 2,
+          "unit": "tbsp",
+          "category": "produce",
+          "note": "finely chopped"
+        },
+        {
+          "item": "fresh parsley",
+          "qty": 1,
+          "unit": "tbsp",
+          "category": "produce",
+          "note": ""
+        },
+        {
+          "item": "fresh cilantro",
+          "qty": 1,
+          "unit": "tbsp",
+          "category": "produce",
+          "note": ""
+        },
+        {
+          "item": "fresh dill",
+          "qty": 1,
+          "unit": "tbsp",
+          "category": "produce",
+          "note": ""
+        },
+        {
+          "item": "dried mint",
+          "qty": 0.5,
+          "unit": "tbsp",
           "category": "spices",
           "note": ""
         },
         {
-          "item": "cod fillets",
-          "qty": 1.5,
-          "unit": "lb",
-          "category": "meat-seafood",
-          "note": "skinless, cut in 1 1/2-inch pieces; the recipe's suggested fish"
+          "item": "limes",
+          "qty": 1,
+          "unit": "",
+          "category": "produce",
+          "note": "about 2 tbsp juice"
         },
         {
           "item": "extra-virgin olive oil",
-          "qty": 3,
+          "qty": 1.5,
           "unit": "tbsp",
           "category": "pantry",
           "note": ""
         },
         {
-          "item": "red onion",
-          "qty": 1,
+          "item": "sumac",
+          "qty": null,
           "unit": "",
-          "category": "produce",
-          "note": ""
-        },
-        {
-          "item": "red bell pepper",
-          "qty": 1,
-          "unit": "",
-          "category": "produce",
-          "note": ""
-        },
-        {
-          "item": "celery",
-          "qty": 2,
-          "unit": "rib",
-          "category": "produce",
-          "note": ""
-        },
-        {
-          "item": "garlic",
-          "qty": 4,
-          "unit": "clove",
-          "category": "produce",
-          "note": ""
-        },
-        {
-          "item": "Mutti low-sodium tomatoes",
-          "qty": 2,
-          "unit": "can",
-          "category": "canned",
-          "note": "in place of one 28-oz can, with the juice"
-        },
-        {
-          "item": "dry white wine",
-          "qty": 0.5,
-          "unit": "cup",
-          "category": "other",
-          "note": ""
-        },
-        {
-          "item": "low-sodium chicken or vegetable stock",
-          "qty": 4,
-          "unit": "cup",
-          "category": "canned",
-          "note": ""
-        },
-        {
-          "item": "fresh parsley",
-          "qty": 1,
-          "unit": "cup",
-          "category": "produce",
-          "note": "packed, chopped"
-        },
-        {
-          "item": "fresh cilantro",
-          "qty": 1,
-          "unit": "cup",
-          "category": "produce",
-          "note": "packed, chopped"
-        },
-        {
-          "item": "green onions",
-          "qty": 3,
-          "unit": "",
-          "category": "produce",
-          "note": ""
-        },
-        {
-          "item": "lemon",
-          "qty": 1,
-          "unit": "",
-          "category": "produce",
-          "note": "juiced"
-        },
-        {
-          "item": "crusty whole-grain bread",
-          "qty": 1,
-          "unit": "loaf",
-          "category": "bakery",
-          "note": "1 slice a bowl, the carb"
+          "category": "spices",
+          "note": "optional"
         }
       ],
-      "notes": "Batch of 5: dinner for two, your Tuesday dinner (Jami's out), and Tue and Wed lunches. Mix the spices; toss the cod with 2-3 tsp of them and pepper (no salt) and chill. Onion, pepper, celery and garlic in the oil 5 min, then the rest of the spices, tomatoes, wine and stock; simmer 20 min partly covered. Fish in for 4-5 min, then herbs, green onions and lemon. For the leftovers, rewarm gently so the cod doesn't break up. Aleppo halved (1/2 tsp), more at the table. Salted light (none in the pot): Jami, salt at the table.",
+      "notes": "Half batch, the cucumber-tomato topping for the pitas. Dice small, dress with lime and oil just before dinner. No salt: Jami, salt at the table.",
       "nutrition": {
         "perServing": {
-          "calories": 330,
-          "proteinG": 31,
-          "carbsG": 30,
+          "calories": 130,
+          "proteinG": 2,
+          "carbsG": 9,
           "fatG": 10,
           "saturatedFatG": 1,
-          "fiberG": 5,
-          "sodiumMg": 470,
-          "potassiumMg": 1300
+          "fiberG": 2,
+          "sodiumMg": 10,
+          "potassiumMg": 400
         },
-        "servings": 5,
-        "servingDescription": "About 2 cups soup with 1 slice whole-grain bread",
+        "servings": 2,
+        "servingDescription": "About 3/4 cup salad",
         "method": "estimated",
         "confidence": "medium",
-        "sodiumConfidence": "medium",
+        "sodiumConfidence": "high",
         "sodiumDrivers": [
-          "low-sodium stock (4 cups)",
-          "Mutti low-sodium tomatoes",
-          "whole-grain bread (1 slice)"
+          "tomatoes"
         ],
         "assumptions": [
-          "No added salt (recipe salts to taste)",
-          "Low-sodium stock at about 140 mg a cup",
-          "Mutti low-sodium tomatoes in place of the 28-oz can",
-          "1 slice whole-grain bread per bowl, about 170 mg",
-          "Published 207 kcal is the soup alone"
+          "Half batch, no salt",
+          "Published 298 mg is with salt to taste"
         ],
         "estimatedAt": "2026-12-19"
       }
@@ -232,51 +379,6 @@
         ],
         "assumptions": [
           "From the freezer: Wednesday 12/16's pot"
-        ],
-        "estimatedAt": "2026-12-19"
-      }
-    },
-    {
-      "id": "fish-soup-lunch-tue",
-      "day": "Tue",
-      "slot": "lunch",
-      "role": "side",
-      "title": "Fish soup (Monday's pot)",
-      "source": "The Mediterranean Dish",
-      "sourceUrl": "https://www.themediterraneandish.com/fish-soup-recipe/",
-      "cuisine": "mediterranean",
-      "protein": "cod",
-      "tags": [
-        "leftover"
-      ],
-      "activeTimeMin": null,
-      "totalTimeMin": null,
-      "servings": 1,
-      "ingredients": [],
-      "notes": "Rewarm gently.",
-      "nutrition": {
-        "perServing": {
-          "calories": 330,
-          "proteinG": 31,
-          "carbsG": 30,
-          "fatG": 10,
-          "saturatedFatG": 1,
-          "fiberG": 5,
-          "sodiumMg": 470,
-          "potassiumMg": 1300
-        },
-        "servings": 1,
-        "servingDescription": "About 2 cups soup with 1 slice whole-grain bread",
-        "method": "estimated",
-        "confidence": "medium",
-        "sodiumConfidence": "medium",
-        "sodiumDrivers": [
-          "low-sodium stock (4 cups)",
-          "Mutti low-sodium tomatoes",
-          "whole-grain bread (1 slice)"
-        ],
-        "assumptions": [
-          "Same per-serving numbers as Monday's pot"
         ],
         "estimatedAt": "2026-12-19"
       }
@@ -427,162 +529,111 @@
       }
     },
     {
-      "id": "fish-soup-lunch-wed",
-      "day": "Wed",
-      "slot": "lunch",
-      "role": "side",
-      "title": "Fish soup (Monday's pot)",
-      "source": "The Mediterranean Dish",
-      "sourceUrl": "https://www.themediterraneandish.com/fish-soup-recipe/",
-      "cuisine": "mediterranean",
-      "protein": "cod",
-      "tags": [
-        "leftover"
-      ],
-      "activeTimeMin": null,
-      "totalTimeMin": null,
-      "servings": 1,
-      "ingredients": [],
-      "notes": "Rewarm gently.",
-      "nutrition": {
-        "perServing": {
-          "calories": 330,
-          "proteinG": 31,
-          "carbsG": 30,
-          "fatG": 10,
-          "saturatedFatG": 1,
-          "fiberG": 5,
-          "sodiumMg": 470,
-          "potassiumMg": 1300
-        },
-        "servings": 1,
-        "servingDescription": "About 2 cups soup with 1 slice whole-grain bread",
-        "method": "estimated",
-        "confidence": "medium",
-        "sodiumConfidence": "medium",
-        "sodiumDrivers": [
-          "low-sodium stock (4 cups)",
-          "Mutti low-sodium tomatoes",
-          "whole-grain bread (1 slice)"
-        ],
-        "assumptions": [
-          "Same per-serving numbers as Monday's pot"
-        ],
-        "estimatedAt": "2026-12-19"
-      }
-    },
-    {
-      "id": "shirazi-salad-wed",
+      "id": "sauteed-green-beans-wed",
       "day": "Wed",
       "slot": "dinner",
       "role": "side",
-      "title": "Simple Shirazi Salad (half batch)",
+      "title": "Sauteed Green Beans",
       "source": "The Mediterranean Dish",
-      "sourceUrl": "https://www.themediterraneandish.com/shirazi-salad-recipe/",
-      "cuisine": "levantine",
+      "sourceUrl": "https://www.themediterraneandish.com/sauteed-green-beans/",
+      "cuisine": "greek",
       "protein": "vegetarian",
       "tags": [
         "weeknight",
-        "quick"
+        "veg",
+        "web"
       ],
-      "activeTimeMin": 15,
-      "totalTimeMin": 15,
+      "activeTimeMin": 10,
+      "totalTimeMin": 35,
       "servings": 2,
       "ingredients": [
         {
-          "item": "Roma tomatoes",
-          "qty": 2,
-          "unit": "",
-          "category": "produce",
-          "note": ""
-        },
-        {
-          "item": "English cucumber",
-          "qty": 0.5,
-          "unit": "",
-          "category": "produce",
-          "note": "or 2 Persian cucumbers"
-        },
-        {
-          "item": "red onion",
-          "qty": 2,
-          "unit": "tbsp",
-          "category": "produce",
-          "note": "finely chopped"
-        },
-        {
-          "item": "fresh parsley",
+          "item": "green beans",
           "qty": 1,
-          "unit": "tbsp",
+          "unit": "lb",
           "category": "produce",
-          "note": ""
-        },
-        {
-          "item": "fresh cilantro",
-          "qty": 1,
-          "unit": "tbsp",
-          "category": "produce",
-          "note": ""
-        },
-        {
-          "item": "fresh dill",
-          "qty": 1,
-          "unit": "tbsp",
-          "category": "produce",
-          "note": ""
-        },
-        {
-          "item": "dried mint",
-          "qty": 0.5,
-          "unit": "tbsp",
-          "category": "spices",
-          "note": ""
-        },
-        {
-          "item": "limes",
-          "qty": 1,
-          "unit": "",
-          "category": "produce",
-          "note": "about 2 tbsp juice"
+          "note": "trimmed, halved (half the recipe)"
         },
         {
           "item": "extra-virgin olive oil",
-          "qty": 1.5,
+          "qty": 1,
           "unit": "tbsp",
           "category": "pantry",
           "note": ""
         },
         {
-          "item": "sumac",
-          "qty": null,
+          "item": "yellow onion",
+          "qty": 0.5,
           "unit": "",
+          "category": "produce",
+          "note": "chopped"
+        },
+        {
+          "item": "garlic",
+          "qty": 2,
+          "unit": "clove",
+          "category": "produce",
+          "note": "minced"
+        },
+        {
+          "item": "tomato",
+          "qty": 1,
+          "unit": "",
+          "category": "produce",
+          "note": "diced"
+        },
+        {
+          "item": "ground coriander",
+          "qty": 0.5,
+          "unit": "tsp",
           "category": "spices",
-          "note": "optional"
+          "note": ""
+        },
+        {
+          "item": "paprika",
+          "qty": 0.25,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "lemon",
+          "qty": 0.5,
+          "unit": "",
+          "category": "produce",
+          "note": "juiced"
+        },
+        {
+          "item": "fresh parsley",
+          "qty": 2,
+          "unit": "tbsp",
+          "category": "produce",
+          "note": "chopped"
         }
       ],
-      "notes": "Half batch. Dice small, dress with lime and oil just before dinner. No salt: Jami, salt at the table.",
+      "notes": "Onion in the oil, then beans 2-3 min; garlic, tomato, 2 tbsp water, coriander, paprika and pepper; cover on medium-low about 20-25 min until soft. Lemon and parsley to finish. No salt: Jami, salt at the table.",
       "nutrition": {
         "perServing": {
-          "calories": 130,
-          "proteinG": 2,
-          "carbsG": 9,
-          "fatG": 10,
+          "calories": 160,
+          "proteinG": 4,
+          "carbsG": 20,
+          "fatG": 7,
           "saturatedFatG": 1,
-          "fiberG": 2,
-          "sodiumMg": 10,
-          "potassiumMg": 400
+          "fiberG": 7,
+          "sodiumMg": 20,
+          "potassiumMg": 700
         },
         "servings": 2,
-        "servingDescription": "About 3/4 cup salad",
+        "servingDescription": "About 1 1/2 cups green beans and tomato",
         "method": "estimated",
-        "confidence": "medium",
+        "confidence": "high",
         "sodiumConfidence": "high",
         "sodiumDrivers": [
-          "tomatoes"
+          "green beans"
         ],
         "assumptions": [
-          "Half batch, no salt",
-          "Published 298 mg is with salt to taste"
+          "Half batch",
+          "No added salt"
         ],
         "estimatedAt": "2026-12-19"
       }
@@ -806,52 +857,6 @@
       }
     },
     {
-      "id": "chicken-orzo-lunch-thu",
-      "day": "Thu",
-      "slot": "lunch",
-      "role": "side",
-      "title": "Greek chicken and orzo (from the freezer)",
-      "source": "The Mediterranean Dish",
-      "sourceUrl": "https://www.themediterraneandish.com/greek-baked-chicken-orzo-recipe/",
-      "cuisine": "greek",
-      "protein": "chicken",
-      "tags": [
-        "freezer",
-        "leftover"
-      ],
-      "activeTimeMin": null,
-      "totalTimeMin": null,
-      "servings": 1,
-      "ingredients": [],
-      "notes": "Thaw overnight in the fridge; microwave covered with a splash of water.",
-      "nutrition": {
-        "perServing": {
-          "calories": 300,
-          "proteinG": 27,
-          "carbsG": 27,
-          "fatG": 9,
-          "saturatedFatG": 2,
-          "fiberG": 3,
-          "sodiumMg": 250,
-          "potassiumMg": 420
-        },
-        "servings": 1,
-        "servingDescription": "About 3/4 cup orzo with a chicken thigh and peppers (no feta)",
-        "method": "estimated",
-        "confidence": "medium",
-        "sodiumConfidence": "medium",
-        "sodiumDrivers": [
-          "Diamond Crystal kosher salt (1/2 tsp)",
-          "low-sodium broth (1 cup)",
-          "Mutti low-sodium tomatoes (1 cup)"
-        ],
-        "assumptions": [
-          "From the freezer: Wednesday 12/16's pot"
-        ],
-        "estimatedAt": "2026-12-19"
-      }
-    },
-    {
       "id": "ultra-fluffy-mash-thu",
       "day": "Thu",
       "slot": "dinner",
@@ -1021,6 +1026,138 @@
         ],
         "estimatedAt": "2026-12-19"
       }
+    },
+    {
+      "id": "chicken-orzo-lunch-tue",
+      "day": "Tue",
+      "slot": "lunch",
+      "role": "side",
+      "title": "Greek chicken and orzo (from the freezer)",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/greek-baked-chicken-orzo-recipe/",
+      "cuisine": "greek",
+      "protein": "chicken",
+      "tags": [
+        "freezer",
+        "leftover"
+      ],
+      "activeTimeMin": null,
+      "totalTimeMin": null,
+      "servings": 1,
+      "ingredients": [],
+      "notes": "Thaw overnight in the fridge; microwave covered with a splash of water.",
+      "nutrition": {
+        "perServing": {
+          "calories": 300,
+          "proteinG": 27,
+          "carbsG": 27,
+          "fatG": 9,
+          "saturatedFatG": 2,
+          "fiberG": 3,
+          "sodiumMg": 250,
+          "potassiumMg": 420
+        },
+        "servings": 1,
+        "servingDescription": "About 3/4 cup orzo with a chicken thigh and peppers (no feta)",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "Diamond Crystal kosher salt (1/2 tsp)",
+          "low-sodium broth (1 cup)",
+          "Mutti low-sodium tomatoes (1 cup)"
+        ],
+        "assumptions": [
+          "From the freezer: Wednesday 12/16's pot"
+        ],
+        "estimatedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "chicken-shawarma-lunch-wed",
+      "day": "Wed",
+      "slot": "lunch",
+      "role": "side",
+      "title": "Chicken shawarma pita (Monday's batch)",
+      "source": "The Mediterranean Dish",
+      "cuisine": "levantine",
+      "protein": "chicken",
+      "servings": 1,
+      "tags": [
+        "leftover"
+      ],
+      "ingredients": [],
+      "notes": "Rewarm the chicken, stuff a pita with arugula and tahini sauce.",
+      "nutrition": {
+        "perServing": {
+          "calories": 500,
+          "proteinG": 36,
+          "carbsG": 39,
+          "fatG": 24,
+          "saturatedFatG": 4,
+          "fiberG": 6,
+          "sodiumMg": 480,
+          "potassiumMg": 560
+        },
+        "servings": 1,
+        "servingDescription": "1 whole-wheat pita stuffed with about 4 oz chicken shawarma, onions and arugula",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "whole-wheat pita",
+          "chicken thighs",
+          "spice mix"
+        ],
+        "assumptions": [
+          "Same per-serving numbers as Monday's batch"
+        ],
+        "estimatedAt": "2026-12-19"
+      },
+      "sourceUrl": "https://www.themediterraneandish.com/chicken-shawarma-recipe/"
+    },
+    {
+      "id": "chicken-shawarma-lunch-thu",
+      "day": "Thu",
+      "slot": "lunch",
+      "role": "side",
+      "title": "Chicken shawarma pita (Monday's batch)",
+      "source": "The Mediterranean Dish",
+      "cuisine": "levantine",
+      "protein": "chicken",
+      "servings": 1,
+      "tags": [
+        "leftover"
+      ],
+      "ingredients": [],
+      "notes": "Rewarm the chicken, stuff a pita with arugula and tahini sauce.",
+      "nutrition": {
+        "perServing": {
+          "calories": 500,
+          "proteinG": 36,
+          "carbsG": 39,
+          "fatG": 24,
+          "saturatedFatG": 4,
+          "fiberG": 6,
+          "sodiumMg": 480,
+          "potassiumMg": 560
+        },
+        "servings": 1,
+        "servingDescription": "1 whole-wheat pita stuffed with about 4 oz chicken shawarma, onions and arugula",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "whole-wheat pita",
+          "chicken thighs",
+          "spice mix"
+        ],
+        "assumptions": [
+          "Same per-serving numbers as Monday's batch"
+        ],
+        "estimatedAt": "2026-12-19"
+      },
+      "sourceUrl": "https://www.themediterraneandish.com/chicken-shawarma-recipe/"
     }
   ]
 }

@@ -1,11 +1,23 @@
 {
   "weekOf": "2026-12-20",
-  "generatedAt": "2026-12-19T21:24:03.719Z",
+  "generatedAt": "2026-12-19T21:35:42.629Z",
   "targetServings": null,
   "sections": [
     {
       "category": "produce",
       "items": [
+        {
+          "item": "baby arugula",
+          "qty": 1,
+          "dim": "bag",
+          "unitLabel": "bag",
+          "category": "produce",
+          "fromMeals": [
+            "Chicken Shawarma"
+          ],
+          "hasUnquantified": false,
+          "unit": "bag"
+        },
         {
           "item": "bell peppers",
           "qty": 2,
@@ -17,18 +29,6 @@
           ],
           "hasUnquantified": false,
           "unit": ""
-        },
-        {
-          "item": "celery",
-          "qty": 2,
-          "dim": "rib",
-          "unitLabel": "rib",
-          "category": "produce",
-          "fromMeals": [
-            "Mediterranean-Style Fish Soup (cod)"
-          ],
-          "hasUnquantified": false,
-          "unit": "rib"
         },
         {
           "item": "English cucumber",
@@ -49,7 +49,6 @@
           "unitLabel": "bunch",
           "category": "produce",
           "fromMeals": [
-            "Mediterranean-Style Fish Soup (cod)",
             "Simple Shirazi Salad (half batch)"
           ],
           "hasUnquantified": false,
@@ -74,8 +73,8 @@
           "unitLabel": "bunch",
           "category": "produce",
           "fromMeals": [
-            "Mediterranean-Style Fish Soup (cod)",
             "Simple Shirazi Salad (half batch)",
+            "Sauteed Green Beans",
             "One Pan Greek Chicken and Orzo"
           ],
           "hasUnquantified": false,
@@ -83,39 +82,42 @@
         },
         {
           "item": "garlic",
-          "qty": 12,
+          "qty": 11,
           "dim": "clove",
           "unitLabel": "clove",
           "category": "produce",
           "fromMeals": [
-            "Mediterranean-Style Fish Soup (cod)",
+            "Tahini Sauce (half batch)",
             "One Pan Greek Chicken and Orzo",
+            "Sauteed Green Beans",
             "Classic Prime Rib for a Small Crowd"
           ],
           "hasUnquantified": false,
           "unit": "clove"
         },
         {
-          "item": "green onions",
+          "item": "green beans",
+          "qty": 1,
+          "dim": "lb",
+          "unitLabel": "lb",
+          "category": "produce",
+          "fromMeals": [
+            "Sauteed Green Beans"
+          ],
+          "hasUnquantified": false,
+          "unit": "lb"
+        },
+        {
+          "item": "lemon",
           "qty": 3,
           "dim": "",
           "unitLabel": "",
           "category": "produce",
           "fromMeals": [
-            "Mediterranean-Style Fish Soup (cod)"
-          ],
-          "hasUnquantified": false,
-          "unit": ""
-        },
-        {
-          "item": "lemon",
-          "qty": 1.5,
-          "dim": "",
-          "unitLabel": "",
-          "category": "produce",
-          "fromMeals": [
-            "Mediterranean-Style Fish Soup (cod)",
-            "One Pan Greek Chicken and Orzo"
+            "Chicken Shawarma",
+            "Tahini Sauce (half batch)",
+            "One Pan Greek Chicken and Orzo",
+            "Sauteed Green Beans"
           ],
           "hasUnquantified": false,
           "unit": ""
@@ -128,30 +130,6 @@
           "category": "produce",
           "fromMeals": [
             "Simple Shirazi Salad (half batch)"
-          ],
-          "hasUnquantified": false,
-          "unit": ""
-        },
-        {
-          "item": "red bell pepper",
-          "qty": 1,
-          "dim": "",
-          "unitLabel": "",
-          "category": "produce",
-          "fromMeals": [
-            "Mediterranean-Style Fish Soup (cod)"
-          ],
-          "hasUnquantified": false,
-          "unit": ""
-        },
-        {
-          "item": "red onion",
-          "qty": 1,
-          "dim": "",
-          "unitLabel": "",
-          "category": "produce",
-          "fromMeals": [
-            "Mediterranean-Style Fish Soup (cod)"
           ],
           "hasUnquantified": false,
           "unit": ""
@@ -193,13 +171,27 @@
           "unit": "lb"
         },
         {
-          "item": "yellow onion",
+          "item": "tomato",
           "qty": 1,
           "dim": "",
           "unitLabel": "",
           "category": "produce",
           "fromMeals": [
-            "One Pan Greek Chicken and Orzo"
+            "Sauteed Green Beans"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "yellow onion",
+          "qty": 2.5,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Chicken Shawarma",
+            "One Pan Greek Chicken and Orzo",
+            "Sauteed Green Beans"
           ],
           "hasUnquantified": false,
           "unit": ""
@@ -223,24 +215,24 @@
         },
         {
           "item": "boneless skinless chicken thighs",
+          "qty": 8,
+          "dim": "",
+          "unitLabel": "",
+          "category": "meat-seafood",
+          "fromMeals": [
+            "Chicken Shawarma"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "boneless skinless chicken thighs",
           "qty": 1.5,
           "dim": "lb",
           "unitLabel": "lb",
           "category": "meat-seafood",
           "fromMeals": [
             "One Pan Greek Chicken and Orzo"
-          ],
-          "hasUnquantified": false,
-          "unit": "lb"
-        },
-        {
-          "item": "cod fillets",
-          "qty": 1.5,
-          "dim": "lb",
-          "unitLabel": "lb",
-          "category": "meat-seafood",
-          "fromMeals": [
-            "Mediterranean-Style Fish Soup (cod)"
           ],
           "hasUnquantified": false,
           "unit": "lb"
@@ -281,16 +273,16 @@
       "category": "bakery",
       "items": [
         {
-          "item": "crusty whole-grain bread",
-          "qty": 1,
-          "dim": "loaf",
-          "unitLabel": "loaf",
+          "item": "whole-wheat pita pockets",
+          "qty": 6,
+          "dim": "",
+          "unitLabel": "",
           "category": "bakery",
           "fromMeals": [
-            "Mediterranean-Style Fish Soup (cod)"
+            "Chicken Shawarma"
           ],
           "hasUnquantified": false,
-          "unit": "loaf"
+          "unit": ""
         }
       ]
     },
@@ -308,6 +300,18 @@
           ],
           "hasUnquantified": false,
           "unit": "cup"
+        },
+        {
+          "item": "tahini",
+          "qty": 6,
+          "dim": "vol",
+          "unitLabel": "tbsp",
+          "category": "pantry",
+          "fromMeals": [
+            "Tahini Sauce (half batch)"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
         }
       ]
     },
@@ -327,18 +331,6 @@
           "unit": "cup"
         },
         {
-          "item": "low-sodium chicken or vegetable stock",
-          "qty": 4,
-          "dim": "vol",
-          "unitLabel": "cup",
-          "category": "canned",
-          "fromMeals": [
-            "Mediterranean-Style Fish Soup (cod)"
-          ],
-          "hasUnquantified": false,
-          "unit": "cup"
-        },
-        {
           "item": "Mutti low-sodium baby Roma tomatoes",
           "qty": 2,
           "dim": "vol",
@@ -349,18 +341,6 @@
           ],
           "hasUnquantified": false,
           "unit": "cup"
-        },
-        {
-          "item": "Mutti low-sodium tomatoes",
-          "qty": 2,
-          "dim": "can",
-          "unitLabel": "can",
-          "category": "canned",
-          "fromMeals": [
-            "Mediterranean-Style Fish Soup (cod)"
-          ],
-          "hasUnquantified": false,
-          "unit": "can"
         }
       ]
     },
@@ -368,13 +348,13 @@
       "category": "spices",
       "items": [
         {
-          "item": "Aleppo pepper flakes",
-          "qty": 0.5,
+          "item": "cayenne",
+          "qty": 0.25,
           "dim": "vol",
           "unitLabel": "tsp",
           "category": "spices",
           "fromMeals": [
-            "Mediterranean-Style Fish Soup (cod)"
+            "Chicken Shawarma"
           ],
           "hasUnquantified": false,
           "unit": "tsp"
@@ -404,38 +384,64 @@
           "unit": "tbsp"
         },
         {
-          "item": "ground coriander",
-          "qty": 2.5,
+          "item": "garlic powder",
+          "qty": 0.75,
+          "dim": "vol",
+          "unitLabel": "tbsp",
+          "category": "spices",
+          "fromMeals": [
+            "Chicken Shawarma"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "ground cloves",
+          "qty": 0.5,
           "dim": "vol",
           "unitLabel": "tsp",
           "category": "spices",
           "fromMeals": [
-            "Mediterranean-Style Fish Soup (cod)",
-            "One Pan Greek Chicken and Orzo"
+            "Chicken Shawarma"
           ],
           "hasUnquantified": false,
           "unit": "tsp"
         },
         {
-          "item": "ground cumin",
-          "qty": 0.33,
+          "item": "ground coriander",
+          "qty": 1.25,
           "dim": "vol",
-          "unitLabel": "tsp",
+          "unitLabel": "tbsp",
           "category": "spices",
           "fromMeals": [
-            "Mediterranean-Style Fish Soup (cod)"
+            "Chicken Shawarma",
+            "One Pan Greek Chicken and Orzo",
+            "Sauteed Green Beans"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "ground cumin",
+          "qty": 0.75,
+          "dim": "vol",
+          "unitLabel": "tbsp",
+          "category": "spices",
+          "fromMeals": [
+            "Chicken Shawarma"
           ],
           "hasUnquantified": false,
           "unit": "tbsp"
         },
         {
           "item": "paprika",
-          "qty": 0.5,
+          "qty": 2.5,
           "dim": "vol",
-          "unitLabel": "tsp",
+          "unitLabel": "tbsp",
           "category": "spices",
           "fromMeals": [
-            "Mediterranean-Style Fish Soup (cod)"
+            "Chicken Shawarma",
+            "Sauteed Green Beans"
           ],
           "hasUnquantified": false,
           "unit": "tsp"
@@ -466,12 +472,12 @@
         },
         {
           "item": "turmeric",
-          "qty": 0.25,
+          "qty": 0.75,
           "dim": "vol",
-          "unitLabel": "tsp",
+          "unitLabel": "tbsp",
           "category": "spices",
           "fromMeals": [
-            "Mediterranean-Style Fish Soup (cod)"
+            "Chicken Shawarma"
           ],
           "hasUnquantified": false,
           "unit": "tbsp"
@@ -494,18 +500,6 @@
           "unit": "tbsp"
         },
         {
-          "item": "dry white wine",
-          "qty": 0.5,
-          "dim": "vol",
-          "unitLabel": "cup",
-          "category": "other",
-          "fromMeals": [
-            "Mediterranean-Style Fish Soup (cod)"
-          ],
-          "hasUnquantified": false,
-          "unit": "cup"
-        },
-        {
           "item": "red wine or stock",
           "qty": 1,
           "dim": "vol",
@@ -522,6 +516,8 @@
   ],
   "excludedStaples": [
     "extra-virgin olive oil",
+    "table salt",
+    "cold water",
     "Diamond Crystal kosher salt",
     "kosher salt",
     "black pepper",
@@ -536,28 +532,10 @@
       "cookbook": false
     },
     {
-      "title": "Fish soup (Monday's pot)",
-      "day": "Tue",
-      "source": "The Mediterranean Dish",
-      "cookbook": false
-    },
-    {
-      "title": "Fish soup (Monday's pot)",
-      "day": "Wed",
-      "source": "The Mediterranean Dish",
-      "cookbook": false
-    },
-    {
       "title": "Glazed Carrots (doubled)",
       "day": "Thu",
       "source": "The Good Eats Cookbook (Alton Brown) — p.187",
       "cookbook": true
-    },
-    {
-      "title": "Greek chicken and orzo (from the freezer)",
-      "day": "Thu",
-      "source": "The Mediterranean Dish",
-      "cookbook": false
     },
     {
       "title": "Slow-Roasted Salmon",
@@ -570,7 +548,25 @@
       "day": "Fri",
       "source": "The Mediterranean Dish",
       "cookbook": false
+    },
+    {
+      "title": "Greek chicken and orzo (from the freezer)",
+      "day": "Tue",
+      "source": "The Mediterranean Dish",
+      "cookbook": false
+    },
+    {
+      "title": "Chicken shawarma pita (Monday's batch)",
+      "day": "Wed",
+      "source": "The Mediterranean Dish",
+      "cookbook": false
+    },
+    {
+      "title": "Chicken shawarma pita (Monday's batch)",
+      "day": "Thu",
+      "source": "The Mediterranean Dish",
+      "cookbook": false
     }
   ],
-  "totalItems": 39
+  "totalItems": 38
 }
