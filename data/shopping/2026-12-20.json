@@ -1,0 +1,576 @@
+{
+  "weekOf": "2026-12-20",
+  "generatedAt": "2026-12-19T21:24:03.719Z",
+  "targetServings": null,
+  "sections": [
+    {
+      "category": "produce",
+      "items": [
+        {
+          "item": "bell peppers",
+          "qty": 2,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "One Pan Greek Chicken and Orzo"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "celery",
+          "qty": 2,
+          "dim": "rib",
+          "unitLabel": "rib",
+          "category": "produce",
+          "fromMeals": [
+            "Mediterranean-Style Fish Soup (cod)"
+          ],
+          "hasUnquantified": false,
+          "unit": "rib"
+        },
+        {
+          "item": "English cucumber",
+          "qty": 0.5,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Simple Shirazi Salad (half batch)"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "fresh cilantro",
+          "qty": 1,
+          "dim": "bunch",
+          "unitLabel": "bunch",
+          "category": "produce",
+          "fromMeals": [
+            "Mediterranean-Style Fish Soup (cod)",
+            "Simple Shirazi Salad (half batch)"
+          ],
+          "hasUnquantified": false,
+          "unit": "bunch"
+        },
+        {
+          "item": "fresh dill",
+          "qty": 1,
+          "dim": "bunch",
+          "unitLabel": "bunch",
+          "category": "produce",
+          "fromMeals": [
+            "Simple Shirazi Salad (half batch)"
+          ],
+          "hasUnquantified": false,
+          "unit": "bunch"
+        },
+        {
+          "item": "fresh parsley",
+          "qty": 1,
+          "dim": "bunch",
+          "unitLabel": "bunch",
+          "category": "produce",
+          "fromMeals": [
+            "Mediterranean-Style Fish Soup (cod)",
+            "Simple Shirazi Salad (half batch)",
+            "One Pan Greek Chicken and Orzo"
+          ],
+          "hasUnquantified": false,
+          "unit": "bunch"
+        },
+        {
+          "item": "garlic",
+          "qty": 12,
+          "dim": "clove",
+          "unitLabel": "clove",
+          "category": "produce",
+          "fromMeals": [
+            "Mediterranean-Style Fish Soup (cod)",
+            "One Pan Greek Chicken and Orzo",
+            "Classic Prime Rib for a Small Crowd"
+          ],
+          "hasUnquantified": false,
+          "unit": "clove"
+        },
+        {
+          "item": "green onions",
+          "qty": 3,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Mediterranean-Style Fish Soup (cod)"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "lemon",
+          "qty": 1.5,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Mediterranean-Style Fish Soup (cod)",
+            "One Pan Greek Chicken and Orzo"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "limes",
+          "qty": 1,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Simple Shirazi Salad (half batch)"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "red bell pepper",
+          "qty": 1,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Mediterranean-Style Fish Soup (cod)"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "red onion",
+          "qty": 1,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Mediterranean-Style Fish Soup (cod)"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "red onion",
+          "qty": 2,
+          "dim": "vol",
+          "unitLabel": "tbsp",
+          "category": "produce",
+          "fromMeals": [
+            "Simple Shirazi Salad (half batch)"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "Roma tomatoes",
+          "qty": 2,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Simple Shirazi Salad (half batch)"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "russet potatoes",
+          "qty": 4,
+          "dim": "lb",
+          "unitLabel": "lb",
+          "category": "produce",
+          "fromMeals": [
+            "Ultra-Fluffy Mashed Potatoes (doubled)"
+          ],
+          "hasUnquantified": false,
+          "unit": "lb"
+        },
+        {
+          "item": "yellow onion",
+          "qty": 1,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "One Pan Greek Chicken and Orzo"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        }
+      ]
+    },
+    {
+      "category": "meat-seafood",
+      "items": [
+        {
+          "item": "bone-in prime rib roast",
+          "qty": 1,
+          "dim": "3-rib",
+          "unitLabel": "3-rib",
+          "category": "meat-seafood",
+          "fromMeals": [
+            "Classic Prime Rib for a Small Crowd"
+          ],
+          "hasUnquantified": false,
+          "unit": "3-rib"
+        },
+        {
+          "item": "boneless skinless chicken thighs",
+          "qty": 1.5,
+          "dim": "lb",
+          "unitLabel": "lb",
+          "category": "meat-seafood",
+          "fromMeals": [
+            "One Pan Greek Chicken and Orzo"
+          ],
+          "hasUnquantified": false,
+          "unit": "lb"
+        },
+        {
+          "item": "cod fillets",
+          "qty": 1.5,
+          "dim": "lb",
+          "unitLabel": "lb",
+          "category": "meat-seafood",
+          "fromMeals": [
+            "Mediterranean-Style Fish Soup (cod)"
+          ],
+          "hasUnquantified": false,
+          "unit": "lb"
+        }
+      ]
+    },
+    {
+      "category": "dairy",
+      "items": [
+        {
+          "item": "eggs",
+          "qty": 3,
+          "dim": "",
+          "unitLabel": "",
+          "category": "dairy",
+          "fromMeals": [
+            "Easy and Classic Yorkshire Pudding"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
+          "item": "whole milk",
+          "qty": 2,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "dairy",
+          "fromMeals": [
+            "Easy and Classic Yorkshire Pudding",
+            "Ultra-Fluffy Mashed Potatoes (doubled)"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        }
+      ]
+    },
+    {
+      "category": "bakery",
+      "items": [
+        {
+          "item": "crusty whole-grain bread",
+          "qty": 1,
+          "dim": "loaf",
+          "unitLabel": "loaf",
+          "category": "bakery",
+          "fromMeals": [
+            "Mediterranean-Style Fish Soup (cod)"
+          ],
+          "hasUnquantified": false,
+          "unit": "loaf"
+        }
+      ]
+    },
+    {
+      "category": "pantry",
+      "items": [
+        {
+          "item": "orzo",
+          "qty": 2,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "pantry",
+          "fromMeals": [
+            "One Pan Greek Chicken and Orzo"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        }
+      ]
+    },
+    {
+      "category": "canned",
+      "items": [
+        {
+          "item": "low-sodium chicken broth",
+          "qty": 2,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "canned",
+          "fromMeals": [
+            "One Pan Greek Chicken and Orzo"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        },
+        {
+          "item": "low-sodium chicken or vegetable stock",
+          "qty": 4,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "canned",
+          "fromMeals": [
+            "Mediterranean-Style Fish Soup (cod)"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        },
+        {
+          "item": "Mutti low-sodium baby Roma tomatoes",
+          "qty": 2,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "canned",
+          "fromMeals": [
+            "One Pan Greek Chicken and Orzo"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        },
+        {
+          "item": "Mutti low-sodium tomatoes",
+          "qty": 2,
+          "dim": "can",
+          "unitLabel": "can",
+          "category": "canned",
+          "fromMeals": [
+            "Mediterranean-Style Fish Soup (cod)"
+          ],
+          "hasUnquantified": false,
+          "unit": "can"
+        }
+      ]
+    },
+    {
+      "category": "spices",
+      "items": [
+        {
+          "item": "Aleppo pepper flakes",
+          "qty": 0.5,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Mediterranean-Style Fish Soup (cod)"
+          ],
+          "hasUnquantified": false,
+          "unit": "tsp"
+        },
+        {
+          "item": "dried mint",
+          "qty": 0.5,
+          "dim": "vol",
+          "unitLabel": "tbsp",
+          "category": "spices",
+          "fromMeals": [
+            "Simple Shirazi Salad (half batch)"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "dried oregano",
+          "qty": 1,
+          "dim": "vol",
+          "unitLabel": "tbsp",
+          "category": "spices",
+          "fromMeals": [
+            "One Pan Greek Chicken and Orzo"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "ground coriander",
+          "qty": 2.5,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Mediterranean-Style Fish Soup (cod)",
+            "One Pan Greek Chicken and Orzo"
+          ],
+          "hasUnquantified": false,
+          "unit": "tsp"
+        },
+        {
+          "item": "ground cumin",
+          "qty": 0.33,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Mediterranean-Style Fish Soup (cod)"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "paprika",
+          "qty": 0.5,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Mediterranean-Style Fish Soup (cod)"
+          ],
+          "hasUnquantified": false,
+          "unit": "tsp"
+        },
+        {
+          "item": "sumac",
+          "qty": null,
+          "dim": "",
+          "unitLabel": "",
+          "category": "spices",
+          "fromMeals": [
+            "Simple Shirazi Salad (half batch)"
+          ],
+          "hasUnquantified": true,
+          "unit": ""
+        },
+        {
+          "item": "sweet paprika",
+          "qty": 0.67,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "One Pan Greek Chicken and Orzo"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "turmeric",
+          "qty": 0.25,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "spices",
+          "fromMeals": [
+            "Mediterranean-Style Fish Soup (cod)"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        }
+      ]
+    },
+    {
+      "category": "other",
+      "items": [
+        {
+          "item": "beef drippings",
+          "qty": 3,
+          "dim": "vol",
+          "unitLabel": "tbsp",
+          "category": "other",
+          "fromMeals": [
+            "Easy and Classic Yorkshire Pudding"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
+          "item": "dry white wine",
+          "qty": 0.5,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "other",
+          "fromMeals": [
+            "Mediterranean-Style Fish Soup (cod)"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        },
+        {
+          "item": "red wine or stock",
+          "qty": 1,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "other",
+          "fromMeals": [
+            "Classic Prime Rib for a Small Crowd"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        }
+      ]
+    }
+  ],
+  "excludedStaples": [
+    "extra-virgin olive oil",
+    "Diamond Crystal kosher salt",
+    "kosher salt",
+    "black pepper",
+    "all-purpose flour",
+    "unsalted butter"
+  ],
+  "pendingScans": [
+    {
+      "title": "Greek chicken and orzo (from the freezer)",
+      "day": "Mon",
+      "source": "The Mediterranean Dish",
+      "cookbook": false
+    },
+    {
+      "title": "Fish soup (Monday's pot)",
+      "day": "Tue",
+      "source": "The Mediterranean Dish",
+      "cookbook": false
+    },
+    {
+      "title": "Fish soup (Monday's pot)",
+      "day": "Wed",
+      "source": "The Mediterranean Dish",
+      "cookbook": false
+    },
+    {
+      "title": "Glazed Carrots (doubled)",
+      "day": "Thu",
+      "source": "The Good Eats Cookbook (Alton Brown) — p.187",
+      "cookbook": true
+    },
+    {
+      "title": "Greek chicken and orzo (from the freezer)",
+      "day": "Thu",
+      "source": "The Mediterranean Dish",
+      "cookbook": false
+    },
+    {
+      "title": "Slow-Roasted Salmon",
+      "day": "Fri",
+      "source": "Salt, Fat, Acid, Heat (Samin Nosrat) — p.310",
+      "cookbook": true
+    },
+    {
+      "title": "Greek chicken and orzo (Wednesday's pot)",
+      "day": "Fri",
+      "source": "The Mediterranean Dish",
+      "cookbook": false
+    }
+  ],
+  "totalItems": 39
+}
