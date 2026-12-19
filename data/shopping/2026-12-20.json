@@ -1,6 +1,6 @@
 {
   "weekOf": "2026-12-20",
-  "generatedAt": "2026-12-19T21:35:42.629Z",
+  "generatedAt": "2026-12-19T21:37:27.031Z",
   "targetServings": null,
   "sections": [
     {
@@ -65,6 +65,18 @@
           ],
           "hasUnquantified": false,
           "unit": "bunch"
+        },
+        {
+          "item": "fresh herbs (parsley, dill or fennel fronds)",
+          "qty": 1,
+          "dim": "generous handful",
+          "unitLabel": "generous handful",
+          "category": "produce",
+          "fromMeals": [
+            "Slow-Roasted Salmon"
+          ],
+          "hasUnquantified": false,
+          "unit": "generous handful"
         },
         {
           "item": "fresh parsley",
@@ -233,6 +245,18 @@
           "category": "meat-seafood",
           "fromMeals": [
             "One Pan Greek Chicken and Orzo"
+          ],
+          "hasUnquantified": false,
+          "unit": "lb"
+        },
+        {
+          "item": "salmon fillet",
+          "qty": 2,
+          "dim": "lb",
+          "unitLabel": "lb",
+          "category": "meat-seafood",
+          "fromMeals": [
+            "Slow-Roasted Salmon"
           ],
           "hasUnquantified": false,
           "unit": "lb"
@@ -538,12 +562,6 @@
       "cookbook": true
     },
     {
-      "title": "Slow-Roasted Salmon",
-      "day": "Fri",
-      "source": "Salt, Fat, Acid, Heat (Samin Nosrat) — p.310",
-      "cookbook": true
-    },
-    {
       "title": "Greek chicken and orzo (Wednesday's pot)",
       "day": "Fri",
       "source": "The Mediterranean Dish",
@@ -568,5 +586,5 @@
       "cookbook": false
     }
   ],
-  "totalItems": 38
+  "totalItems": 40
 }

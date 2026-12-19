@@ -952,34 +952,64 @@
       "tags": [
         "holiday",
         "christmas",
-        "needs-scan"
+        "book"
       ],
       "activeTimeMin": 10,
       "totalTimeMin": 60,
-      "servings": 5,
-      "ingredients": [],
-      "notes": "Christmas Day, easy: a whole side of salmon (about 2 lb for 3-5 people) slow-roasted with herbs, about 10 minutes of hands-on work. Served with the leftover mash and carrots from the Eve. Buy the salmon Wednesday (stores close Christmas). Scan p.310.",
+      "servings": 6,
+      "ingredients": [
+        {
+          "item": "salmon fillet",
+          "qty": 2,
+          "unit": "lb",
+          "category": "meat-seafood",
+          "note": "one 2-lb side, skin removed (ask the counter to skin it); for 3-5 people"
+        },
+        {
+          "item": "fresh herbs (parsley, dill or fennel fronds)",
+          "qty": 1,
+          "unit": "generous handful",
+          "category": "produce",
+          "note": "the bed the fish roasts on"
+        },
+        {
+          "item": "kosher salt",
+          "unit": "",
+          "category": "spices",
+          "note": "both sides, as written (holiday)"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 1,
+          "unit": "tbsp",
+          "category": "pantry"
+        }
+      ],
+      "notes": "Christmas Day, easy. Oven 225°F. Lay a bed of herbs on a baking sheet. Pull the pin bones (tweezers or needle-nose pliers, at the angle they sit). Salt both sides, set the fish on the herbs, rub with 1 tbsp olive oil. Roast 40-50 min, until the thickest part just begins to flake when poked; it still looks translucent when done, so go by the flake. Break into big rustic pieces. Serve with the Eve's reheated mash and glazed carrots. Holiday: salted as written. The book suggests a herb salsa on top (Meyer Lemon Salsa p.366 or Kumquat Salsa p.363).",
       "nutrition": {
         "perServing": {
-          "calories": 400,
-          "proteinG": 34,
+          "calories": 330,
+          "proteinG": 30,
           "carbsG": 0,
-          "fatG": 28,
-          "saturatedFatG": 5,
+          "fatG": 22,
+          "saturatedFatG": 4,
           "fiberG": 0,
-          "sodiumMg": 350,
-          "potassiumMg": 700
+          "sodiumMg": 260,
+          "potassiumMg": 550
         },
-        "servings": 5,
-        "servingDescription": "About 6 oz salmon",
+        "servings": 6,
+        "servingDescription": "About 5 oz salmon, a sixth of the side",
         "method": "estimated",
-        "confidence": "low",
+        "confidence": "medium",
         "sodiumConfidence": "low",
         "sodiumDrivers": [
-          "salt on the salmon"
+          "salt on both sides (about 1 tsp Diamond Crystal)",
+          "salmon"
         ],
         "assumptions": [
-          "Placeholder until the page is scanned: a side of salmon roasted with olive oil and herbs, salted as written (holiday)"
+          "Scanned SFAH p.310: 2-lb skinless filet, 1 tbsp oil, serves 6",
+          "Salt unmeasured; about 1 tsp Diamond Crystal kosher for the side (holiday, as written)",
+          "Atlantic salmon, about 208 kcal per 100 g raw"
         ],
         "estimatedAt": "2026-12-19"
       }

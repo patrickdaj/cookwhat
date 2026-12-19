@@ -9,237 +9,1220 @@
   "dislikeFlags": "Curried Chicken Salad flagged (curry). The three broccoli pastas flagged (broccoli). Broccoli Rabe uses rapini (different - check).",
   "indexCoverage": "A-Z (complete)",
   "recipes": [
-    {"title": "Aaron's Tart Dough", "page": 93, "chapter": "Doughs"},
-    {"title": "Adas Polo o Morgh (Chicken with Lentil Rice)", "page": 334, "chapter": "Chicken", "fitsMenu": "chicken (favorite)"},
-    {"title": "Aioli (Garlic Mayonnaise)", "page": 374, "chapter": "Sauces & Dressings"},
-    {"title": "All-Butter Pie Dough", "page": 386, "chapter": "Doughs"},
-    {"title": "Almond and Cardamom Tea Cake", "page": 414, "chapter": "Desserts"},
-    {"title": "Almond Cream", "page": 423, "chapter": "Desserts"},
-    {"title": "Apricot and Almond Compote", "page": 407, "chapter": "Desserts"},
-    {"title": "Toasted Almond or Hazelnut Cream", "page": 424, "chapter": "Desserts"},
-    {"title": "Alterna-Slaw", "page": 225, "chapter": "Salads & Slaws"},
-    {"title": "Any-Other-Citrus Vinaigrette", "page": 238, "chapter": "Sauces & Dressings"},
-    {"title": "Apple and Frangipane Tart", "page": 397, "chapter": "Desserts"},
-    {"title": "Classic Apple Pie", "page": 388, "chapter": "Desserts"},
-    {"title": "Apricot Kernel (Noyau) Cream", "page": 424, "chapter": "Desserts"},
-    {"title": "Argentinian Chimichurri", "page": 369, "chapter": "Sauces & Dressings"},
-    {"title": "Artichoke Confit", "page": 257, "chapter": "Vegetables"},
-    {"title": "Asian Slaw", "page": 225, "chapter": "Salads & Slaws"},
-    {"title": "Asparagus and Feta with Mint Salad", "page": 235, "chapter": "Salads & Slaws"},
-    {"title": "Creamy Asparagus and Mint Pasta", "page": 291, "chapter": "Pasta"},
-    {"title": "Ata Lilo (Nigerian Pepper Sauce)", "page": 353, "chapter": "Sauces & Dressings"},
-    {"title": "Autumn Panzanella", "page": 232, "chapter": "Salads & Slaws"},
-    {"title": "Avocado and Citrus Salad", "page": 242, "chapter": "Salads & Slaws"},
-    {"title": "Avocado Salad with Heirloom Tomato and Cucumber", "page": 215, "chapter": "Salads & Slaws"},
-
-    {"title": "Balsamic Vinaigrette", "page": 238, "chapter": "Sauces & Dressings"},
-    {"title": "Basic Mayonnaise", "page": 303, "chapter": "Sauces & Dressings"},
-    {"title": "Basic Pepper Paste", "page": 377, "chapter": "Sauces & Dressings"},
-    {"title": "Basil Pesto", "page": 383, "chapter": "Sauces & Dressings"},
-    {"title": "Basil Salsa Verde", "page": 360, "chapter": "Sauces & Dressings"},
-    {"title": "Bay Leaf Cream", "page": 424, "chapter": "Desserts"},
-    {"title": "Bean Salad", "page": 232, "chapter": "Salads & Slaws"},
-    {"title": "Fava Bean and Kale Soup", "page": 287, "chapter": "Soups"},
-    {"title": "Garlicky Green Beans", "page": 259, "chapter": "Vegetables"},
-    {"title": "Pasta with Beans and Broccoli", "page": 296, "chapter": "Pasta", "flag": "contains broccoli (dislike)"},
-    {"title": "Simmered Beans", "page": 280, "chapter": "Vegetables", "flag": "bean-heavy (keep beans low)"},
-    {"title": "Tender Beans", "page": 248, "chapter": "Vegetables", "flag": "bean-heavy (keep beans low)"},
-    {"title": "Tuscan Bean and Kale Soup", "page": 274, "chapter": "Soups", "flag": "bean-heavy (keep beans low)"},
-    {"title": "Tuscan Bread, Bean, and Kale Soup (Ribollita)", "page": 258, "chapter": "Soups", "flag": "bean-heavy (keep beans low)"},
-    {"title": "Tuscan Pasta and Bean Soup (Pasta e Fagioli)", "page": 275, "chapter": "Soups", "flag": "bean-heavy (keep beans low)"},
-    {"title": "Beef Stock", "page": 271, "chapter": "Stocks"},
-    {"title": "Pasta al Ragu", "page": 297, "chapter": "Pasta"},
-    {"title": "Beer-Battered Fish", "page": 312, "chapter": "Fish & Seafood", "fitsMenu": "fish (favorite)"},
-    {"title": "Persian Beet Yogurt (Mast-o-Laboo)", "page": 373, "chapter": "Sauces & Dressings"},
-    {"title": "Bittersweet Chocolate Pudding", "page": 416, "chapter": "Desserts"},
-    {"title": "Blue Cheese Dressing", "page": 249, "chapter": "Sauces & Dressings"},
-    {"title": "Boozy Cream", "page": 423, "chapter": "Desserts"},
-    {"title": "Borani Esfenaj (Persian Spinach Yogurt)", "page": 372, "chapter": "Sauces & Dressings"},
-    {"title": "Bread Crumb Salsa", "page": 360, "chapter": "Sauces & Dressings"},
-    {"title": "Bread Tahdig", "page": 287, "chapter": "Sides"},
-    {"title": "Breaded Fish or Shrimp", "page": 339, "chapter": "Fish & Seafood", "fitsMenu": "fish/shrimp (favorite)"},
-    {"title": "Bright Cabbage Slaw", "page": 348, "chapter": "Salads & Slaws"},
-    {"title": "Pasta with Broccoli and Bread Crumbs", "page": 295, "chapter": "Pasta", "flag": "contains broccoli (dislike)"},
-    {"title": "Pasta with Sausage and Broccoli", "page": 296, "chapter": "Pasta", "flag": "contains broccoli (dislike)"},
-    {"title": "Broccoli Rabe, Spicy, with Ricotta Salata", "page": 264, "chapter": "Vegetables", "flag": "broccoli rabe (rapini) - different from broccoli, but check"},
-    {"title": "Brown Butter Vinaigrette", "page": 234, "chapter": "Sauces & Dressings"},
-    {"title": "Butternut Squash and Brussels Sprouts in Agrodolce", "page": 262, "chapter": "Vegetables"},
-    {"title": "Buttermilk Biscuits", "page": 392, "chapter": "Breads"},
-    {"title": "Buttermilk-Marinated Roast Chicken", "page": 340, "chapter": "Chicken", "fitsMenu": "chicken (favorite); the book's signature recipe"},
-    {"title": "Buttermilk Panna Cotta", "page": 418, "chapter": "Desserts"},
-
-    {"title": "Caesar Dressing", "page": 247, "chapter": "Sauces & Dressings"},
-    {"title": "Caesar Salad", "page": 48, "chapter": "Salads & Slaws"},
-    {"title": "Caprese Salad", "page": 229, "chapter": "Salads & Slaws"},
-    {"title": "Caramel Cream", "page": 389, "chapter": "Desserts"},
-    {"title": "Salted Caramel Sauce", "page": 426, "chapter": "Desserts"},
-    {"title": "Caramelized Onion Tart", "page": 399, "chapter": "Mains & Tarts"},
-    {"title": "Cardamom Panna Cotta", "page": 419, "chapter": "Desserts"},
-    {"title": "Indian Carrot Raita", "page": 370, "chapter": "Sauces & Dressings"},
-    {"title": "Shaved Carrot Salad with Ginger and Lime", "page": 226, "chapter": "Salads & Slaws"},
-    {"title": "Catalan Pepper Sauce (Romesco)", "page": 379, "chapter": "Sauces & Dressings"},
-    {"title": "Persian Herb and Greens Frittata (Kuku Sabzi)", "page": 306, "chapter": "Eggs"},
-    {"title": "Charmoula", "page": 367, "chapter": "Sauces & Dressings"},
-    {"title": "Cheesy Torn Croutons", "page": 237, "chapter": "Sides"},
-    {"title": "Chicken and Garlic Soup", "page": 332, "chapter": "Soups", "fitsMenu": "chicken (favorite)"},
-    {"title": "Chicken Confit", "page": 326, "chapter": "Chicken", "fitsMenu": "chicken (favorite)"},
-    {"title": "Chicken Pot Pie", "page": 322, "chapter": "Chicken", "fitsMenu": "chicken (favorite)"},
-    {"title": "Chicken Stock", "page": 271, "chapter": "Stocks"},
-    {"title": "Chicken with Vinegar", "page": 336, "chapter": "Chicken", "fitsMenu": "chicken (favorite); french"},
-    {"title": "Classic Fried Chicken", "page": 321, "chapter": "Chicken", "fitsMenu": "chicken (favorite)"},
-    {"title": "Crispiest Spatchcocked Chicken", "page": 316, "chapter": "Chicken", "fitsMenu": "chicken (favorite)"},
-    {"title": "Curried Chicken Salad", "page": 343, "chapter": "Salads & Slaws", "flag": "curry (dislike)"},
-    {"title": "Finger-Lickin' Pan-Fried Chicken", "page": 328, "chapter": "Chicken", "fitsMenu": "chicken (favorite)"},
-    {"title": "Glazed Five-Spice Chicken", "page": 338, "chapter": "Chicken", "fitsMenu": "chicken (favorite)"},
-    {"title": "Indian-Spiced Fried Chicken", "page": 321, "chapter": "Chicken", "fitsMenu": "chicken (favorite)"},
-    {"title": "Persian Roast Chicken", "page": 341, "chapter": "Chicken", "fitsMenu": "chicken (favorite)"},
-    {"title": "Personal Pot Pies", "page": 324, "chapter": "Chicken"},
-    {"title": "Poultry Ragu", "page": 299, "chapter": "Pasta", "fitsMenu": "chicken (favorite)"},
-    {"title": "Sage- and Honey-Smoked Chicken", "page": 330, "chapter": "Chicken", "fitsMenu": "chicken (favorite)"},
-    {"title": "Sicilian Chicken Salad", "page": 342, "chapter": "Salads & Slaws", "fitsMenu": "chicken (favorite)"},
-    {"title": "Spicy Fried Chicken", "page": 320, "chapter": "Chicken", "fitsMenu": "chicken (favorite)"},
-    {"title": "Vietnamese Chicken Soup (Pho Ga)", "page": 333, "chapter": "Soups", "fitsMenu": "chicken (favorite)"},
-    {"title": "Chipotle Mayonnaise", "page": 377, "chapter": "Sauces & Dressings"},
-    {"title": "Chocolate-Caramel Meringue Fool", "page": 421, "chapter": "Desserts"},
-    {"title": "Chocolate-Cardamom Pudding", "page": 424, "chapter": "Desserts"},
-    {"title": "Chocolate Cream", "page": 424, "chapter": "Desserts"},
-    {"title": "Chocolate Midnight Cake", "page": 180, "chapter": "Desserts"},
-    {"title": "Chocolate Pudding Pie", "page": 391, "chapter": "Desserts"},
-    {"title": "Lori's Chocolate Midnight Cake", "page": 410, "chapter": "Desserts"},
-    {"title": "Mexican Chocolate Pudding", "page": 417, "chapter": "Desserts"},
-    {"title": "Indian Coconut-Cilantro Chutney", "page": 368, "chapter": "Sauces & Dressings"},
-    {"title": "Citrus Panna Cotta", "page": 419, "chapter": "Desserts"},
-    {"title": "Citrus Salmon", "page": 311, "chapter": "Fish & Seafood", "fitsMenu": "salmon/fish (favorite)"},
-    {"title": "Citrus Vinaigrette", "page": 219, "chapter": "Sauces & Dressings"},
-    {"title": "Pasta alle Vongole", "page": 300, "chapter": "Pasta", "fitsMenu": "seafood; italian"},
-    {"title": "White Wine and Red Clam Sauce", "page": 302, "chapter": "Pasta", "fitsMenu": "seafood; italian"},
-    {"title": "Classic Egg Drop Soup", "page": 274, "chapter": "Soups"},
-    {"title": "Classic French Herb Salsa", "page": 362, "chapter": "Sauces & Dressings"},
-    {"title": "Classic Italian Salsa Verde", "page": 361, "chapter": "Sauces & Dressings"},
-    {"title": "Classic Pumpkin Pie", "page": 390, "chapter": "Desserts"},
-    {"title": "Classic Sandwich Mayo", "page": 374, "chapter": "Sauces & Dressings"},
-    {"title": "Classic Southern Slaw", "page": 224, "chapter": "Salads & Slaws"},
-    {"title": "Classic Torn Croutons", "page": 237, "chapter": "Sides"},
-    {"title": "Coconut Cream", "page": 424, "chapter": "Desserts"},
-    {"title": "Coffee Cream", "page": 423, "chapter": "Desserts"},
-    {"title": "Coffee Granita", "page": 405, "chapter": "Desserts"},
-    {"title": "Cherry Tomato Confit", "page": 256, "chapter": "Vegetables"},
-    {"title": "Duck Confit", "page": 327, "chapter": "Poultry"},
-    {"title": "Pork Confit", "page": 327, "chapter": "Meat"},
-    {"title": "Tomato Confit", "page": 140, "chapter": "Vegetables"},
-    {"title": "Tuna Confit", "page": 314, "chapter": "Fish & Seafood", "fitsMenu": "fish (favorite)"},
-    {"title": "Turkey Confit", "page": 327, "chapter": "Poultry"},
-    {"title": "Silky Sweet Corn Soup", "page": 276, "chapter": "Soups"},
-    {"title": "Creamy Herb Dressings", "page": 248, "chapter": "Sauces & Dressings"},
-    {"title": "Tomato, Basil, and Cucumber Salad", "page": 231, "chapter": "Salads & Slaws"},
-    {"title": "Vietnamese Cucumber Salad", "page": 227, "chapter": "Salads & Slaws"},
-
-    {"title": "Fritto Misto", "page": 313, "chapter": "Fish & Seafood", "fitsMenu": "seafood; italian"},
-    {"title": "Fruit Cobbler", "page": 393, "chapter": "Desserts"},
-    {"title": "Gluten-Free Batter", "page": 313, "chapter": "Doughs"},
-    {"title": "Shortcakes", "page": 393, "chapter": "Desserts"},
-    {"title": "Earl Grey Cream", "page": 424, "chapter": "Desserts"},
-    {"title": "Eight-Minute Eggs", "page": 221, "chapter": "Eggs"},
-    {"title": "Roman Egg Drop Soup (Stracciatella)", "page": 273, "chapter": "Soups", "fitsMenu": "italian"},
-    {"title": "Fattoush", "page": 232, "chapter": "Salads & Slaws", "fitsMenu": "mediterranean"},
-    {"title": "Fava Bean and Dill Rice", "page": 287, "chapter": "Sides"},
-    {"title": "Shaved Fennel and Radishes Salad", "page": 228, "chapter": "Salads & Slaws"},
-    {"title": "Meyer Lemon and Feta Relish", "page": 366, "chapter": "Sauces & Dressings"},
-    {"title": "Indian-Spiced Slow-Roasted Salmon", "page": 311, "chapter": "Fish & Seafood", "fitsMenu": "salmon/fish (favorite)"},
-    {"title": "Pasta with Clams and Sausage", "page": 301, "chapter": "Pasta", "fitsMenu": "seafood; italian"},
-    {"title": "Pasta with Mussels", "page": 301, "chapter": "Pasta", "fitsMenu": "seafood; italian"},
-    {"title": "Slow-Roasted Salmon", "page": 310, "chapter": "Fish & Seafood", "fitsMenu": "salmon/fish (favorite)"},
-    {"title": "Soy-Glazed Salmon", "page": 311, "chapter": "Fish & Seafood", "fitsMenu": "salmon/fish (favorite)"},
-    {"title": "Fresh Ginger and Molasses Cake", "page": 412, "chapter": "Desserts"},
-    {"title": "Fried Sage Salsa Verde", "page": 361, "chapter": "Sauces & Dressings"},
-    {"title": "Fruit Compote", "page": 407, "chapter": "Desserts"},
-    {"title": "Goma-Ae (Japanese Sesame Seed Dressing)", "page": 251, "chapter": "Sauces & Dressings", "fitsMenu": "japanese"},
-    {"title": "Grain Salad", "page": 232, "chapter": "Salads & Slaws"},
-    {"title": "Nekisia's Olive Oil and Sea Salt Granola", "page": 402, "chapter": "Breakfast"},
-    {"title": "Greek Salad", "page": 230, "chapter": "Salads & Slaws", "fitsMenu": "mediterranean"},
-    {"title": "Green Goddess Dressing", "page": 250, "chapter": "Sauces & Dressings"},
-    {"title": "Harissa (North African Pepper Sauce)", "page": 379, "chapter": "Sauces & Dressings"},
-    {"title": "Herb Mayonnaise", "page": 374, "chapter": "Sauces & Dressings"},
-    {"title": "Herbed Rice", "page": 287, "chapter": "Sides"},
-    {"title": "Herbed Yogurt", "page": 287, "chapter": "Sauces & Dressings"},
-    {"title": "Honey-Mustard Vinaigrette", "page": 240, "chapter": "Sauces & Dressings"},
-    {"title": "Japanese-ish Herb Salsa", "page": 365, "chapter": "Sauces & Dressings", "fitsMenu": "japanese"},
-    {"title": "Kufte Kebabs", "page": 356, "chapter": "Meat"},
-    {"title": "Kumquat Salsa", "page": 311, "chapter": "Sauces & Dressings"},
-    {"title": "Kumquat Vinaigrette", "page": 244, "chapter": "Sauces & Dressings"},
-    {"title": "Lebanese Pepper and Walnut Spread (Muhammara)", "page": 379, "chapter": "Sauces & Dressings", "fitsMenu": "mediterranean"},
-    {"title": "Lemon-Anchovy Vinaigrette", "page": 242, "chapter": "Sauces & Dressings"},
-    {"title": "Lemon Cream", "page": 423, "chapter": "Desserts"},
-    {"title": "Lemon Vinaigrette", "page": 242, "chapter": "Sauces & Dressings"},
-    {"title": "Meyer Lemon and Olive Relish", "page": 366, "chapter": "Sauces & Dressings"},
-    {"title": "Meyer Lemon Salsa", "page": 311, "chapter": "Sauces & Dressings"},
-    {"title": "Lime Vinaigrette", "page": 226, "chapter": "Sauces & Dressings"},
-    {"title": "Peanut-Lime Dressing", "page": 253, "chapter": "Sauces & Dressings"},
-    {"title": "Marshmallowy Meringues", "page": 420, "chapter": "Desserts"},
-    {"title": "Rouille (Pepper Mayonnaise)", "page": 377, "chapter": "Sauces & Dressings"},
-    {"title": "Mexi Slaw", "page": 225, "chapter": "Salads & Slaws", "fitsMenu": "mexican"},
-    {"title": "Mexican-ish Herb Salsa", "page": 363, "chapter": "Sauces & Dressings", "fitsMenu": "mexican"},
-    {"title": "Mint Salsa Verde", "page": 361, "chapter": "Sauces & Dressings"},
-    {"title": "Snap Peas with Chilies and Mint", "page": 260, "chapter": "Vegetables"},
-    {"title": "Miso-Mustard Dressing", "page": 252, "chapter": "Sauces & Dressings", "fitsMenu": "japanese"},
-    {"title": "Moroccan Kofta", "page": 357, "chapter": "Meat", "fitsMenu": "mediterranean"},
-    {"title": "Orange Cream", "page": 423, "chapter": "Desserts"},
-    {"title": "Orange-Flower Cream", "page": 423, "chapter": "Desserts"},
-    {"title": "Orange Granita", "page": 405, "chapter": "Desserts"},
-
-    {"title": "Parmesan Vinaigrette", "page": 241, "chapter": "Sauces & Dressings"},
-    {"title": "Pasta Alfredo", "page": 291, "chapter": "Pasta", "fitsMenu": "italian"},
-    {"title": "Pasta alla Pomarola", "page": 293, "chapter": "Pasta", "fitsMenu": "italian"},
-    {"title": "Pasta alla Puttanesca", "page": 294, "chapter": "Pasta", "fitsMenu": "italian"},
-    {"title": "Pasta all'Amatriciana", "page": 294, "chapter": "Pasta", "fitsMenu": "italian"},
-    {"title": "Pasta Cacio e Pepe", "page": 290, "chapter": "Pasta", "fitsMenu": "italian"},
-    {"title": "Pavlovas", "page": 420, "chapter": "Desserts"},
-    {"title": "Peach and Vanilla Bean Compote", "page": 407, "chapter": "Desserts"},
-    {"title": "Peach Leaf Cream", "page": 424, "chapter": "Desserts"},
-    {"title": "Persian Herb and Cucumber Yogurt", "page": 334, "chapter": "Sauces & Dressings"},
-    {"title": "Persian-ish Rice", "page": 285, "chapter": "Sides"},
-    {"title": "Persian Pavlovas", "page": 421, "chapter": "Desserts"},
-    {"title": "Persian Shirazi Salad", "page": 215, "chapter": "Salads & Slaws", "fitsMenu": "mediterranean"},
-    {"title": "Polenta", "page": 283, "chapter": "Sides"},
-    {"title": "Boneless Pork Loin", "page": 347, "chapter": "Meat"},
-    {"title": "Pork Braised with Chilies", "page": 348, "chapter": "Meat"},
-    {"title": "Pork Schnitzel", "page": 329, "chapter": "Meat"},
-    {"title": "Pound Cake", "page": 95, "chapter": "Desserts"},
-    {"title": "Pumpkin Seed Salsa", "page": 363, "chapter": "Sauces & Dressings"},
-    {"title": "Roasted Radicchio and Roquefort Salad", "page": 234, "chapter": "Salads & Slaws"},
-    {"title": "Recaito", "page": 353, "chapter": "Sauces & Dressings"},
-    {"title": "Red Wine Vinaigrette", "page": 230, "chapter": "Sauces & Dressings"},
-    {"title": "Saffron Rice", "page": 287, "chapter": "Sides"},
-    {"title": "Steamed Jasmine Rice", "page": 338, "chapter": "Sides"},
-    {"title": "Rice Wine Vinaigrette", "page": 246, "chapter": "Sauces & Dressings"},
-    {"title": "Ricotta and Tomato Salad Toasts", "page": 230, "chapter": "Salads & Slaws"},
-    {"title": "Roasted Squash, Sage, and Hazelnut Salad", "page": 232, "chapter": "Salads & Slaws"},
-    {"title": "Rose Cream", "page": 423, "chapter": "Desserts"},
-    {"title": "Rose-Scented Berries", "page": 421, "chapter": "Desserts"},
-    {"title": "Tahini Dressing", "page": 251, "chapter": "Sauces & Dressings"},
-    {"title": "Summer Tomato and Herb Salad", "page": 229, "chapter": "Salads & Slaws"},
-    {"title": "Salmoriglio (Sicilian Oregano Sauce)", "page": 369, "chapter": "Sauces & Dressings", "fitsMenu": "italian"},
-    {"title": "Basic Salsa Verde", "page": 360, "chapter": "Sauces & Dressings"},
-    {"title": "Southeast Asian-ish Herb Salsa", "page": 364, "chapter": "Sauces & Dressings"},
-    {"title": "Tartar Sauce", "page": 374, "chapter": "Sauces & Dressings"},
-    {"title": "Yogurt Sauce", "page": 370, "chapter": "Sauces & Dressings"},
-    {"title": "Sausage Ragu", "page": 299, "chapter": "Pasta"},
-    {"title": "Scrambled Eggs", "page": 304, "chapter": "Eggs"},
-    {"title": "Shortbread Cookies", "page": 90, "chapter": "Desserts"},
-    {"title": "Spatchcocked Thanksgiving Turkey", "page": 347, "chapter": "Poultry"},
-    {"title": "Spiced Cream", "page": 423, "chapter": "Desserts"},
-
-    {"title": "Spicy-Brined Turkey Breast", "page": 346, "chapter": "Poultry"},
-    {"title": "Sponge Cake", "page": 95, "chapter": "Desserts"},
-    {"title": "Spring Panzanella", "page": 235, "chapter": "Salads & Slaws"},
-    {"title": "Summer Panzanella", "page": 231, "chapter": "Salads & Slaws"},
-    {"title": "Winter Panzanella", "page": 234, "chapter": "Salads & Slaws"},
-    {"title": "Strawberry Compote", "page": 393, "chapter": "Desserts"},
-    {"title": "Tangy Whipped Cream", "page": 425, "chapter": "Desserts"},
-    {"title": "Ten-Minute Eggs", "page": 305, "chapter": "Eggs"},
-    {"title": "Toasted Coconut Cream", "page": 424, "chapter": "Desserts"},
-    {"title": "Tomato Vinaigrette", "page": 229, "chapter": "Sauces & Dressings"},
-    {"title": "Turkish Kofte", "page": 357, "chapter": "Meat"},
-    {"title": "Vanilla Scented Cream", "page": 423, "chapter": "Desserts"}
+    {
+      "title": "Aaron's Tart Dough",
+      "page": 93,
+      "chapter": "Doughs"
+    },
+    {
+      "title": "Adas Polo o Morgh (Chicken with Lentil Rice)",
+      "page": 334,
+      "chapter": "Chicken",
+      "fitsMenu": "chicken (favorite)"
+    },
+    {
+      "title": "Aioli (Garlic Mayonnaise)",
+      "page": 374,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "All-Butter Pie Dough",
+      "page": 386,
+      "chapter": "Doughs"
+    },
+    {
+      "title": "Almond and Cardamom Tea Cake",
+      "page": 414,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Almond Cream",
+      "page": 423,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Apricot and Almond Compote",
+      "page": 407,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Toasted Almond or Hazelnut Cream",
+      "page": 424,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Alterna-Slaw",
+      "page": 225,
+      "chapter": "Salads & Slaws"
+    },
+    {
+      "title": "Any-Other-Citrus Vinaigrette",
+      "page": 238,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Apple and Frangipane Tart",
+      "page": 397,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Classic Apple Pie",
+      "page": 388,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Apricot Kernel (Noyau) Cream",
+      "page": 424,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Argentinian Chimichurri",
+      "page": 369,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Artichoke Confit",
+      "page": 257,
+      "chapter": "Vegetables"
+    },
+    {
+      "title": "Asian Slaw",
+      "page": 225,
+      "chapter": "Salads & Slaws"
+    },
+    {
+      "title": "Asparagus and Feta with Mint Salad",
+      "page": 235,
+      "chapter": "Salads & Slaws"
+    },
+    {
+      "title": "Creamy Asparagus and Mint Pasta",
+      "page": 291,
+      "chapter": "Pasta"
+    },
+    {
+      "title": "Ata Lilo (Nigerian Pepper Sauce)",
+      "page": 353,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Autumn Panzanella",
+      "page": 232,
+      "chapter": "Salads & Slaws"
+    },
+    {
+      "title": "Avocado and Citrus Salad",
+      "page": 242,
+      "chapter": "Salads & Slaws"
+    },
+    {
+      "title": "Avocado Salad with Heirloom Tomato and Cucumber",
+      "page": 215,
+      "chapter": "Salads & Slaws"
+    },
+    {
+      "title": "Balsamic Vinaigrette",
+      "page": 238,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Basic Mayonnaise",
+      "page": 303,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Basic Pepper Paste",
+      "page": 377,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Basil Pesto",
+      "page": 383,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Basil Salsa Verde",
+      "page": 360,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Bay Leaf Cream",
+      "page": 424,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Bean Salad",
+      "page": 232,
+      "chapter": "Salads & Slaws"
+    },
+    {
+      "title": "Fava Bean and Kale Soup",
+      "page": 287,
+      "chapter": "Soups"
+    },
+    {
+      "title": "Garlicky Green Beans",
+      "page": 259,
+      "chapter": "Vegetables"
+    },
+    {
+      "title": "Pasta with Beans and Broccoli",
+      "page": 296,
+      "chapter": "Pasta",
+      "flag": "contains broccoli (dislike)"
+    },
+    {
+      "title": "Simmered Beans",
+      "page": 280,
+      "chapter": "Vegetables",
+      "flag": "bean-heavy (keep beans low)"
+    },
+    {
+      "title": "Tender Beans",
+      "page": 248,
+      "chapter": "Vegetables",
+      "flag": "bean-heavy (keep beans low)"
+    },
+    {
+      "title": "Tuscan Bean and Kale Soup",
+      "page": 274,
+      "chapter": "Soups",
+      "flag": "bean-heavy (keep beans low)"
+    },
+    {
+      "title": "Tuscan Bread, Bean, and Kale Soup (Ribollita)",
+      "page": 258,
+      "chapter": "Soups",
+      "flag": "bean-heavy (keep beans low)"
+    },
+    {
+      "title": "Tuscan Pasta and Bean Soup (Pasta e Fagioli)",
+      "page": 275,
+      "chapter": "Soups",
+      "flag": "bean-heavy (keep beans low)"
+    },
+    {
+      "title": "Beef Stock",
+      "page": 271,
+      "chapter": "Stocks"
+    },
+    {
+      "title": "Pasta al Ragu",
+      "page": 297,
+      "chapter": "Pasta"
+    },
+    {
+      "title": "Beer-Battered Fish",
+      "page": 312,
+      "chapter": "Fish & Seafood",
+      "fitsMenu": "fish (favorite)"
+    },
+    {
+      "title": "Persian Beet Yogurt (Mast-o-Laboo)",
+      "page": 373,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Bittersweet Chocolate Pudding",
+      "page": 416,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Blue Cheese Dressing",
+      "page": 249,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Boozy Cream",
+      "page": 423,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Borani Esfenaj (Persian Spinach Yogurt)",
+      "page": 372,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Bread Crumb Salsa",
+      "page": 360,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Bread Tahdig",
+      "page": 287,
+      "chapter": "Sides"
+    },
+    {
+      "title": "Breaded Fish or Shrimp",
+      "page": 339,
+      "chapter": "Fish & Seafood",
+      "fitsMenu": "fish/shrimp (favorite)"
+    },
+    {
+      "title": "Bright Cabbage Slaw",
+      "page": 348,
+      "chapter": "Salads & Slaws"
+    },
+    {
+      "title": "Pasta with Broccoli and Bread Crumbs",
+      "page": 295,
+      "chapter": "Pasta",
+      "flag": "contains broccoli (dislike)"
+    },
+    {
+      "title": "Pasta with Sausage and Broccoli",
+      "page": 296,
+      "chapter": "Pasta",
+      "flag": "contains broccoli (dislike)"
+    },
+    {
+      "title": "Broccoli Rabe, Spicy, with Ricotta Salata",
+      "page": 264,
+      "chapter": "Vegetables",
+      "flag": "broccoli rabe (rapini) - different from broccoli, but check"
+    },
+    {
+      "title": "Brown Butter Vinaigrette",
+      "page": 234,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Butternut Squash and Brussels Sprouts in Agrodolce",
+      "page": 262,
+      "chapter": "Vegetables"
+    },
+    {
+      "title": "Buttermilk Biscuits",
+      "page": 392,
+      "chapter": "Breads"
+    },
+    {
+      "title": "Buttermilk-Marinated Roast Chicken",
+      "page": 340,
+      "chapter": "Chicken",
+      "fitsMenu": "chicken (favorite); the book's signature recipe"
+    },
+    {
+      "title": "Buttermilk Panna Cotta",
+      "page": 418,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Caesar Dressing",
+      "page": 247,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Caesar Salad",
+      "page": 48,
+      "chapter": "Salads & Slaws"
+    },
+    {
+      "title": "Caprese Salad",
+      "page": 229,
+      "chapter": "Salads & Slaws"
+    },
+    {
+      "title": "Caramel Cream",
+      "page": 389,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Salted Caramel Sauce",
+      "page": 426,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Caramelized Onion Tart",
+      "page": 399,
+      "chapter": "Mains & Tarts"
+    },
+    {
+      "title": "Cardamom Panna Cotta",
+      "page": 419,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Indian Carrot Raita",
+      "page": 370,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Shaved Carrot Salad with Ginger and Lime",
+      "page": 226,
+      "chapter": "Salads & Slaws"
+    },
+    {
+      "title": "Catalan Pepper Sauce (Romesco)",
+      "page": 379,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Persian Herb and Greens Frittata (Kuku Sabzi)",
+      "page": 306,
+      "chapter": "Eggs"
+    },
+    {
+      "title": "Charmoula",
+      "page": 367,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Cheesy Torn Croutons",
+      "page": 237,
+      "chapter": "Sides"
+    },
+    {
+      "title": "Chicken and Garlic Soup",
+      "page": 332,
+      "chapter": "Soups",
+      "fitsMenu": "chicken (favorite)"
+    },
+    {
+      "title": "Chicken Confit",
+      "page": 326,
+      "chapter": "Chicken",
+      "fitsMenu": "chicken (favorite)"
+    },
+    {
+      "title": "Chicken Pot Pie",
+      "page": 322,
+      "chapter": "Chicken",
+      "fitsMenu": "chicken (favorite)"
+    },
+    {
+      "title": "Chicken Stock",
+      "page": 271,
+      "chapter": "Stocks"
+    },
+    {
+      "title": "Chicken with Vinegar",
+      "page": 336,
+      "chapter": "Chicken",
+      "fitsMenu": "chicken (favorite); french"
+    },
+    {
+      "title": "Classic Fried Chicken",
+      "page": 321,
+      "chapter": "Chicken",
+      "fitsMenu": "chicken (favorite)"
+    },
+    {
+      "title": "Crispiest Spatchcocked Chicken",
+      "page": 316,
+      "chapter": "Chicken",
+      "fitsMenu": "chicken (favorite)"
+    },
+    {
+      "title": "Curried Chicken Salad",
+      "page": 343,
+      "chapter": "Salads & Slaws",
+      "flag": "curry (dislike)"
+    },
+    {
+      "title": "Finger-Lickin' Pan-Fried Chicken",
+      "page": 328,
+      "chapter": "Chicken",
+      "fitsMenu": "chicken (favorite)"
+    },
+    {
+      "title": "Glazed Five-Spice Chicken",
+      "page": 338,
+      "chapter": "Chicken",
+      "fitsMenu": "chicken (favorite)"
+    },
+    {
+      "title": "Indian-Spiced Fried Chicken",
+      "page": 321,
+      "chapter": "Chicken",
+      "fitsMenu": "chicken (favorite)"
+    },
+    {
+      "title": "Persian Roast Chicken",
+      "page": 341,
+      "chapter": "Chicken",
+      "fitsMenu": "chicken (favorite)"
+    },
+    {
+      "title": "Personal Pot Pies",
+      "page": 324,
+      "chapter": "Chicken"
+    },
+    {
+      "title": "Poultry Ragu",
+      "page": 299,
+      "chapter": "Pasta",
+      "fitsMenu": "chicken (favorite)"
+    },
+    {
+      "title": "Sage- and Honey-Smoked Chicken",
+      "page": 330,
+      "chapter": "Chicken",
+      "fitsMenu": "chicken (favorite)"
+    },
+    {
+      "title": "Sicilian Chicken Salad",
+      "page": 342,
+      "chapter": "Salads & Slaws",
+      "fitsMenu": "chicken (favorite)"
+    },
+    {
+      "title": "Spicy Fried Chicken",
+      "page": 320,
+      "chapter": "Chicken",
+      "fitsMenu": "chicken (favorite)"
+    },
+    {
+      "title": "Vietnamese Chicken Soup (Pho Ga)",
+      "page": 333,
+      "chapter": "Soups",
+      "fitsMenu": "chicken (favorite)"
+    },
+    {
+      "title": "Chipotle Mayonnaise",
+      "page": 377,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Chocolate-Caramel Meringue Fool",
+      "page": 421,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Chocolate-Cardamom Pudding",
+      "page": 424,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Chocolate Cream",
+      "page": 424,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Chocolate Midnight Cake",
+      "page": 180,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Chocolate Pudding Pie",
+      "page": 391,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Lori's Chocolate Midnight Cake",
+      "page": 410,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Mexican Chocolate Pudding",
+      "page": 417,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Indian Coconut-Cilantro Chutney",
+      "page": 368,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Citrus Panna Cotta",
+      "page": 419,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Citrus Salmon",
+      "page": 311,
+      "chapter": "Fish & Seafood",
+      "fitsMenu": "salmon/fish (favorite)"
+    },
+    {
+      "title": "Citrus Vinaigrette",
+      "page": 219,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Pasta alle Vongole",
+      "page": 300,
+      "chapter": "Pasta",
+      "fitsMenu": "seafood; italian"
+    },
+    {
+      "title": "White Wine and Red Clam Sauce",
+      "page": 302,
+      "chapter": "Pasta",
+      "fitsMenu": "seafood; italian"
+    },
+    {
+      "title": "Classic Egg Drop Soup",
+      "page": 274,
+      "chapter": "Soups"
+    },
+    {
+      "title": "Classic French Herb Salsa",
+      "page": 362,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Classic Italian Salsa Verde",
+      "page": 361,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Classic Pumpkin Pie",
+      "page": 390,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Classic Sandwich Mayo",
+      "page": 374,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Classic Southern Slaw",
+      "page": 224,
+      "chapter": "Salads & Slaws"
+    },
+    {
+      "title": "Classic Torn Croutons",
+      "page": 237,
+      "chapter": "Sides"
+    },
+    {
+      "title": "Coconut Cream",
+      "page": 424,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Coffee Cream",
+      "page": 423,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Coffee Granita",
+      "page": 405,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Cherry Tomato Confit",
+      "page": 256,
+      "chapter": "Vegetables"
+    },
+    {
+      "title": "Duck Confit",
+      "page": 327,
+      "chapter": "Poultry"
+    },
+    {
+      "title": "Pork Confit",
+      "page": 327,
+      "chapter": "Meat"
+    },
+    {
+      "title": "Tomato Confit",
+      "page": 140,
+      "chapter": "Vegetables"
+    },
+    {
+      "title": "Tuna Confit",
+      "page": 314,
+      "chapter": "Fish & Seafood",
+      "fitsMenu": "fish (favorite)"
+    },
+    {
+      "title": "Turkey Confit",
+      "page": 327,
+      "chapter": "Poultry"
+    },
+    {
+      "title": "Silky Sweet Corn Soup",
+      "page": 276,
+      "chapter": "Soups"
+    },
+    {
+      "title": "Creamy Herb Dressings",
+      "page": 248,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Tomato, Basil, and Cucumber Salad",
+      "page": 231,
+      "chapter": "Salads & Slaws"
+    },
+    {
+      "title": "Vietnamese Cucumber Salad",
+      "page": 227,
+      "chapter": "Salads & Slaws"
+    },
+    {
+      "title": "Fritto Misto",
+      "page": 313,
+      "chapter": "Fish & Seafood",
+      "fitsMenu": "seafood; italian"
+    },
+    {
+      "title": "Fruit Cobbler",
+      "page": 393,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Gluten-Free Batter",
+      "page": 313,
+      "chapter": "Doughs"
+    },
+    {
+      "title": "Shortcakes",
+      "page": 393,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Earl Grey Cream",
+      "page": 424,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Eight-Minute Eggs",
+      "page": 221,
+      "chapter": "Eggs"
+    },
+    {
+      "title": "Roman Egg Drop Soup (Stracciatella)",
+      "page": 273,
+      "chapter": "Soups",
+      "fitsMenu": "italian"
+    },
+    {
+      "title": "Fattoush",
+      "page": 232,
+      "chapter": "Salads & Slaws",
+      "fitsMenu": "mediterranean"
+    },
+    {
+      "title": "Fava Bean and Dill Rice",
+      "page": 287,
+      "chapter": "Sides"
+    },
+    {
+      "title": "Shaved Fennel and Radishes Salad",
+      "page": 228,
+      "chapter": "Salads & Slaws"
+    },
+    {
+      "title": "Meyer Lemon and Feta Relish",
+      "page": 366,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Indian-Spiced Slow-Roasted Salmon",
+      "page": 311,
+      "chapter": "Fish & Seafood",
+      "fitsMenu": "salmon/fish (favorite)"
+    },
+    {
+      "title": "Pasta with Clams and Sausage",
+      "page": 301,
+      "chapter": "Pasta",
+      "fitsMenu": "seafood; italian"
+    },
+    {
+      "title": "Pasta with Mussels",
+      "page": 301,
+      "chapter": "Pasta",
+      "fitsMenu": "seafood; italian"
+    },
+    {
+      "title": "Slow-Roasted Salmon",
+      "page": 310,
+      "chapter": "Fish & Seafood",
+      "fitsMenu": "salmon/fish (favorite)",
+      "scanned": true,
+      "makes": "Serves 6",
+      "captured": {
+        "ingredients": [
+          "1 generous handful of fine herbs, such as parsley, cilantro, dill, or fennel fronds, or 3 fig leaves",
+          "1 (2-pound) salmon filet, skin removed",
+          "Salt",
+          "Extra-virgin olive oil"
+        ],
+        "steps": [
+          "Preheat the oven to 225°F. Make a bed of herbs (or lay out the fig leaves) in the center of a baking sheet.",
+          "Pull the pin bones: lay the filet skin-side down, run your fingers head to tail to find the line of bones (about two-thirds of the way down), and tug each out with tweezers or needle-nose pliers at the angle it sits, dipping the tweezers in cold water to release each bone. Run your fingers over it once more.",
+          "Season both sides with salt and tuck the fish into the bed of herbs. Drizzle 1 tablespoon olive oil over the fish and rub it in evenly.",
+          "Roast 40 to 50 minutes, until the fish begins to flake in the thickest part when poked with a knife or finger. It will still look translucent when it's cooked.",
+          "Break into large, rustic pieces and spoon herb salsa of any kind on top generously (Kumquat Salsa p.363 or Meyer Lemon Salsa p.366). Serve with white beans or potatoes and Shaved Fennel and Radishes (p.228)."
+        ],
+        "tips": [
+          "The gentle 225°F heat makes salmon almost impossible to overcook; salmon's high fat content suits it best, but steelhead trout works too.",
+          "Done looks different: it stays translucent even when cooked. Go by the flake test in the thickest part, not the color.",
+          "Grill option: set the baking sheet on the grates over indirect heat with the lid closed.",
+          "Citrus variation: rub with 1 tbsp citrus zest mixed with 2 tbsp olive oil, roast on parchment over thin blood orange or Meyer lemon slices instead of herbs."
+        ],
+        "makes": "Serves 6"
+      }
+    },
+    {
+      "title": "Soy-Glazed Salmon",
+      "page": 311,
+      "chapter": "Fish & Seafood",
+      "fitsMenu": "salmon/fish (favorite)"
+    },
+    {
+      "title": "Fresh Ginger and Molasses Cake",
+      "page": 412,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Fried Sage Salsa Verde",
+      "page": 361,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Fruit Compote",
+      "page": 407,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Goma-Ae (Japanese Sesame Seed Dressing)",
+      "page": 251,
+      "chapter": "Sauces & Dressings",
+      "fitsMenu": "japanese"
+    },
+    {
+      "title": "Grain Salad",
+      "page": 232,
+      "chapter": "Salads & Slaws"
+    },
+    {
+      "title": "Nekisia's Olive Oil and Sea Salt Granola",
+      "page": 402,
+      "chapter": "Breakfast"
+    },
+    {
+      "title": "Greek Salad",
+      "page": 230,
+      "chapter": "Salads & Slaws",
+      "fitsMenu": "mediterranean"
+    },
+    {
+      "title": "Green Goddess Dressing",
+      "page": 250,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Harissa (North African Pepper Sauce)",
+      "page": 379,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Herb Mayonnaise",
+      "page": 374,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Herbed Rice",
+      "page": 287,
+      "chapter": "Sides"
+    },
+    {
+      "title": "Herbed Yogurt",
+      "page": 287,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Honey-Mustard Vinaigrette",
+      "page": 240,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Japanese-ish Herb Salsa",
+      "page": 365,
+      "chapter": "Sauces & Dressings",
+      "fitsMenu": "japanese"
+    },
+    {
+      "title": "Kufte Kebabs",
+      "page": 356,
+      "chapter": "Meat"
+    },
+    {
+      "title": "Kumquat Salsa",
+      "page": 311,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Kumquat Vinaigrette",
+      "page": 244,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Lebanese Pepper and Walnut Spread (Muhammara)",
+      "page": 379,
+      "chapter": "Sauces & Dressings",
+      "fitsMenu": "mediterranean"
+    },
+    {
+      "title": "Lemon-Anchovy Vinaigrette",
+      "page": 242,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Lemon Cream",
+      "page": 423,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Lemon Vinaigrette",
+      "page": 242,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Meyer Lemon and Olive Relish",
+      "page": 366,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Meyer Lemon Salsa",
+      "page": 311,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Lime Vinaigrette",
+      "page": 226,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Peanut-Lime Dressing",
+      "page": 253,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Marshmallowy Meringues",
+      "page": 420,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Rouille (Pepper Mayonnaise)",
+      "page": 377,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Mexi Slaw",
+      "page": 225,
+      "chapter": "Salads & Slaws",
+      "fitsMenu": "mexican"
+    },
+    {
+      "title": "Mexican-ish Herb Salsa",
+      "page": 363,
+      "chapter": "Sauces & Dressings",
+      "fitsMenu": "mexican"
+    },
+    {
+      "title": "Mint Salsa Verde",
+      "page": 361,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Snap Peas with Chilies and Mint",
+      "page": 260,
+      "chapter": "Vegetables"
+    },
+    {
+      "title": "Miso-Mustard Dressing",
+      "page": 252,
+      "chapter": "Sauces & Dressings",
+      "fitsMenu": "japanese"
+    },
+    {
+      "title": "Moroccan Kofta",
+      "page": 357,
+      "chapter": "Meat",
+      "fitsMenu": "mediterranean"
+    },
+    {
+      "title": "Orange Cream",
+      "page": 423,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Orange-Flower Cream",
+      "page": 423,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Orange Granita",
+      "page": 405,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Parmesan Vinaigrette",
+      "page": 241,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Pasta Alfredo",
+      "page": 291,
+      "chapter": "Pasta",
+      "fitsMenu": "italian"
+    },
+    {
+      "title": "Pasta alla Pomarola",
+      "page": 293,
+      "chapter": "Pasta",
+      "fitsMenu": "italian"
+    },
+    {
+      "title": "Pasta alla Puttanesca",
+      "page": 294,
+      "chapter": "Pasta",
+      "fitsMenu": "italian"
+    },
+    {
+      "title": "Pasta all'Amatriciana",
+      "page": 294,
+      "chapter": "Pasta",
+      "fitsMenu": "italian"
+    },
+    {
+      "title": "Pasta Cacio e Pepe",
+      "page": 290,
+      "chapter": "Pasta",
+      "fitsMenu": "italian"
+    },
+    {
+      "title": "Pavlovas",
+      "page": 420,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Peach and Vanilla Bean Compote",
+      "page": 407,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Peach Leaf Cream",
+      "page": 424,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Persian Herb and Cucumber Yogurt",
+      "page": 334,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Persian-ish Rice",
+      "page": 285,
+      "chapter": "Sides"
+    },
+    {
+      "title": "Persian Pavlovas",
+      "page": 421,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Persian Shirazi Salad",
+      "page": 215,
+      "chapter": "Salads & Slaws",
+      "fitsMenu": "mediterranean"
+    },
+    {
+      "title": "Polenta",
+      "page": 283,
+      "chapter": "Sides"
+    },
+    {
+      "title": "Boneless Pork Loin",
+      "page": 347,
+      "chapter": "Meat"
+    },
+    {
+      "title": "Pork Braised with Chilies",
+      "page": 348,
+      "chapter": "Meat"
+    },
+    {
+      "title": "Pork Schnitzel",
+      "page": 329,
+      "chapter": "Meat"
+    },
+    {
+      "title": "Pound Cake",
+      "page": 95,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Pumpkin Seed Salsa",
+      "page": 363,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Roasted Radicchio and Roquefort Salad",
+      "page": 234,
+      "chapter": "Salads & Slaws"
+    },
+    {
+      "title": "Recaito",
+      "page": 353,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Red Wine Vinaigrette",
+      "page": 230,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Saffron Rice",
+      "page": 287,
+      "chapter": "Sides"
+    },
+    {
+      "title": "Steamed Jasmine Rice",
+      "page": 338,
+      "chapter": "Sides"
+    },
+    {
+      "title": "Rice Wine Vinaigrette",
+      "page": 246,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Ricotta and Tomato Salad Toasts",
+      "page": 230,
+      "chapter": "Salads & Slaws"
+    },
+    {
+      "title": "Roasted Squash, Sage, and Hazelnut Salad",
+      "page": 232,
+      "chapter": "Salads & Slaws"
+    },
+    {
+      "title": "Rose Cream",
+      "page": 423,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Rose-Scented Berries",
+      "page": 421,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Tahini Dressing",
+      "page": 251,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Summer Tomato and Herb Salad",
+      "page": 229,
+      "chapter": "Salads & Slaws"
+    },
+    {
+      "title": "Salmoriglio (Sicilian Oregano Sauce)",
+      "page": 369,
+      "chapter": "Sauces & Dressings",
+      "fitsMenu": "italian"
+    },
+    {
+      "title": "Basic Salsa Verde",
+      "page": 360,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Southeast Asian-ish Herb Salsa",
+      "page": 364,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Tartar Sauce",
+      "page": 374,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Yogurt Sauce",
+      "page": 370,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Sausage Ragu",
+      "page": 299,
+      "chapter": "Pasta"
+    },
+    {
+      "title": "Scrambled Eggs",
+      "page": 304,
+      "chapter": "Eggs"
+    },
+    {
+      "title": "Shortbread Cookies",
+      "page": 90,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Spatchcocked Thanksgiving Turkey",
+      "page": 347,
+      "chapter": "Poultry"
+    },
+    {
+      "title": "Spiced Cream",
+      "page": 423,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Spicy-Brined Turkey Breast",
+      "page": 346,
+      "chapter": "Poultry"
+    },
+    {
+      "title": "Sponge Cake",
+      "page": 95,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Spring Panzanella",
+      "page": 235,
+      "chapter": "Salads & Slaws"
+    },
+    {
+      "title": "Summer Panzanella",
+      "page": 231,
+      "chapter": "Salads & Slaws"
+    },
+    {
+      "title": "Winter Panzanella",
+      "page": 234,
+      "chapter": "Salads & Slaws"
+    },
+    {
+      "title": "Strawberry Compote",
+      "page": 393,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Tangy Whipped Cream",
+      "page": 425,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Ten-Minute Eggs",
+      "page": 305,
+      "chapter": "Eggs"
+    },
+    {
+      "title": "Toasted Coconut Cream",
+      "page": 424,
+      "chapter": "Desserts"
+    },
+    {
+      "title": "Tomato Vinaigrette",
+      "page": 229,
+      "chapter": "Sauces & Dressings"
+    },
+    {
+      "title": "Turkish Kofte",
+      "page": 357,
+      "chapter": "Meat"
+    },
+    {
+      "title": "Vanilla Scented Cream",
+      "page": 423,
+      "chapter": "Desserts"
+    }
   ]
 }

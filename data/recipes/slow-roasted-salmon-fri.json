@@ -1,0 +1,37 @@
+{
+  "mealId": "slow-roasted-salmon-fri",
+  "fetchedAt": "2026-12-19",
+  "source": "Salt, Fat, Acid, Heat (Samin Nosrat) — p.310",
+  "url": "",
+  "name": "Slow-Roasted Salmon",
+  "description": "A side of salmon roasted at 225°F on a bed of herbs: gentle heat that makes it almost impossible to overcook.",
+  "recipeIngredient": [
+    "1 generous handful of fine herbs, such as parsley, cilantro, dill, or fennel fronds, or 3 fig leaves",
+    "1 (2-pound) salmon filet, skin removed",
+    "Salt",
+    "Extra-virgin olive oil"
+  ],
+  "recipeInstructions": [
+    "Preheat the oven to 225°F. Make a bed of herbs (or lay out the fig leaves) in the center of a baking sheet.",
+    "Pull the pin bones: lay the filet skin-side down, run your fingers head to tail to find the line of bones (about two-thirds of the way down), and tug each out with tweezers or needle-nose pliers at the angle it sits, dipping the tweezers in cold water to release each bone. Run your fingers over it once more.",
+    "Season both sides with salt and tuck the fish into the bed of herbs. Drizzle 1 tablespoon olive oil over the fish and rub it in evenly.",
+    "Roast 40 to 50 minutes, until the fish begins to flake in the thickest part when poked with a knife or finger. It will still look translucent when it's cooked.",
+    "Break into large, rustic pieces and spoon herb salsa of any kind on top generously (Kumquat Salsa p.363 or Meyer Lemon Salsa p.366). Serve with white beans or potatoes and Shaved Fennel and Radishes (p.228)."
+  ],
+  "prepTime": "10 min",
+  "cookTime": "40-50 min",
+  "totalTime": "about 1 hr",
+  "recipeYield": "Serves 6",
+  "image": null,
+  "author": "Samin Nosrat",
+  "ai": {
+    "cliffNotes": "A 2-lb skinless salmon side, salted, rubbed with olive oil and slow-roasted on a bed of fresh herbs at 225°F for 40-50 minutes, then broken into rustic pieces under a herb salsa.",
+    "keyTips": [
+      "Low heat is the whole trick: at 225°F the window between done and overdone is wide, so it's forgiving for a holiday table.",
+      "It looks translucent even when cooked; check that the thickest part starts to flake when poked.",
+      "Pull the pin bones before seasoning; run your fingers over the fillet a second time to catch stragglers.",
+      "Ask the fish counter to skin the side; the recipe calls for it skinless.",
+      "Finish with a bright herb salsa (Meyer Lemon p.366 or Kumquat p.363) for contrast with the rich fish."
+    ]
+  }
+}
