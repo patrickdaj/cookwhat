@@ -282,150 +282,146 @@
       }
     },
     {
-      "id": "shish-tawook-wed",
+      "id": "one-pan-chicken-orzo-wed",
       "day": "Wed",
       "slot": "dinner",
       "role": "main",
-      "title": "Shish Tawook",
+      "title": "One Pan Greek Chicken and Orzo",
       "source": "The Mediterranean Dish",
-      "sourceUrl": "https://www.themediterraneandish.com/shish-tawook/",
-      "cuisine": "levantine",
+      "sourceUrl": "https://www.themediterraneandish.com/greek-baked-chicken-orzo-recipe/",
+      "cuisine": "greek",
       "protein": "chicken",
       "tags": [
         "weeknight",
-        "marinate-ahead",
+        "batch",
+        "redo",
         "freezes"
       ],
-      "activeTimeMin": 25,
-      "totalTimeMin": 265,
+      "activeTimeMin": 30,
+      "totalTimeMin": 55,
       "servings": 6,
       "ingredients": [
         {
-          "item": "plain Greek yogurt",
-          "qty": 0.75,
-          "unit": "cup",
-          "category": "dairy",
-          "note": "from your tub"
-        },
-        {
-          "item": "lemon",
-          "qty": 2,
-          "unit": "",
-          "category": "produce",
-          "note": "1/4 cup juice plus the zest of 1"
-        },
-        {
-          "item": "extra-virgin olive oil",
-          "qty": 0.25,
-          "unit": "cup",
-          "category": "pantry",
-          "note": ""
-        },
-        {
-          "item": "tomato paste",
-          "qty": 2,
-          "unit": "tbsp",
-          "category": "canned",
-          "note": ""
-        },
-        {
-          "item": "garlic",
-          "qty": 8,
-          "unit": "clove",
-          "category": "produce",
-          "note": ""
-        },
-        {
-          "item": "paprika",
-          "qty": 1,
-          "unit": "tsp",
-          "category": "spices",
-          "note": ""
-        },
-        {
-          "item": "allspice",
-          "qty": 1,
-          "unit": "tsp",
-          "category": "spices",
-          "note": ""
+          "item": "boneless skinless chicken thighs",
+          "qty": 1.5,
+          "unit": "lb",
+          "category": "meat-seafood"
         },
         {
           "item": "dried oregano",
-          "qty": 0.75,
-          "unit": "tsp",
+          "qty": 1,
+          "unit": "tbsp",
           "category": "spices",
-          "note": ""
+          "note": "2 tsp for the chicken + 1 tsp in the pot"
         },
         {
-          "item": "cinnamon",
-          "qty": 0.5,
-          "unit": "tsp",
-          "category": "spices",
-          "note": ""
-        },
-        {
-          "item": "nutmeg",
-          "qty": 0.5,
-          "unit": "tsp",
-          "category": "spices",
-          "note": ""
-        },
-        {
-          "item": "ground ginger",
-          "qty": 0.5,
-          "unit": "tsp",
-          "category": "spices",
-          "note": ""
-        },
-        {
-          "item": "cayenne",
-          "qty": 0.25,
-          "unit": "tsp",
-          "category": "spices",
-          "note": "half the recipe's 1/2 tsp, for Jami"
-        },
-        {
-          "item": "boneless skinless chicken thighs",
+          "item": "sweet paprika",
           "qty": 2,
-          "unit": "lb",
-          "category": "meat-seafood",
-          "note": "cut in large pieces"
+          "unit": "tsp",
+          "category": "spices",
+          "note": "1 tsp chicken + 1 tsp pot"
         },
         {
-          "item": "whole-wheat pita",
-          "qty": 4,
+          "item": "ground coriander",
+          "qty": 1,
+          "unit": "tsp",
+          "category": "spices"
+        },
+        {
+          "item": "Diamond Crystal kosher salt",
+          "qty": 0.5,
+          "unit": "tsp",
+          "category": "spices",
+          "note": "on the chicken; half the recipe's 1 tsp, none in the pot"
+        },
+        {
+          "item": "lemon",
+          "qty": 0.5,
           "unit": "",
-          "category": "bakery",
-          "note": "the carb; warm before serving"
+          "category": "produce",
+          "note": "juiced"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 3,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": "plus a drizzle to finish"
+        },
+        {
+          "item": "bell peppers",
+          "qty": 2,
+          "unit": "",
+          "category": "produce",
+          "note": "any color, sliced into rounds"
+        },
+        {
+          "item": "yellow onion",
+          "qty": 1,
+          "unit": "",
+          "category": "produce",
+          "note": "large, chopped"
+        },
+        {
+          "item": "garlic",
+          "qty": 6,
+          "unit": "clove",
+          "category": "produce",
+          "note": "minced"
+        },
+        {
+          "item": "Mutti low-sodium baby Roma tomatoes",
+          "qty": 2,
+          "unit": "cup",
+          "category": "canned",
+          "note": "or no-salt-added plum tomatoes, with juice"
+        },
+        {
+          "item": "low-sodium chicken broth",
+          "qty": 2,
+          "unit": "cup",
+          "category": "canned"
+        },
+        {
+          "item": "orzo",
+          "qty": 2,
+          "unit": "cup",
+          "category": "pantry"
+        },
+        {
+          "item": "fresh parsley",
+          "qty": null,
+          "unit": "",
+          "category": "produce",
+          "note": "to garnish"
         }
       ],
-      "notes": "Marinate in the morning (4 hours or up to overnight). Thread on skewers and grill over medium 15-20 min, turning every 5-7 min; or no grill: broil on a foil-lined sheet 6 inches from the heat, about 12-15 min, turning once, or sear in the cast iron. Six servings: dinner for two, your Friday lunch, 3 for the freezer (lunches). Cayenne halved (1/4 tsp). Salted light (none in the marinade): Jami, salt at the table.",
+      "notes": "A redo of last Wednesday's pot, the full recipe this time (2 cups orzo). One 5-quart Dutch oven, about 55 min, oven 350°F. Toss the chicken with 2 tsp oregano, 1 tsp paprika, the coriander, 1/2 tsp kosher salt, pepper, lemon juice and a drizzle of oil. Brown in 2 tbsp oil 8-10 min (not cooked through); plate it. Sear the pepper rounds; plate them. Onion 5 min, garlic 30 sec, then tomatoes, broth, orzo and the remaining oregano and paprika; bring to a simmer. Chicken back in, peppers on top, bake uncovered 20-25 min. Drizzle of oil and parsley. Six servings: dinner for two, your Friday lunch, 3 for the freezer (lunches). Salted light (1/2 tsp kosher on the chicken, none in the pot): Jami, salt at the table.",
       "nutrition": {
         "perServing": {
-          "calories": 460,
-          "proteinG": 37,
-          "carbsG": 40,
-          "fatG": 18,
-          "saturatedFatG": 4,
-          "fiberG": 6,
-          "sodiumMg": 450,
-          "potassiumMg": 560
+          "calories": 300,
+          "proteinG": 27,
+          "carbsG": 27,
+          "fatG": 9,
+          "saturatedFatG": 2,
+          "fiberG": 3,
+          "sodiumMg": 250,
+          "potassiumMg": 420
         },
         "servings": 6,
-        "servingDescription": "About 5 oz grilled chicken with 1 whole-wheat pita",
+        "servingDescription": "About 3/4 cup orzo with a chicken thigh and peppers",
         "method": "estimated",
         "confidence": "medium",
         "sodiumConfidence": "medium",
         "sodiumDrivers": [
-          "whole-wheat pita",
-          "tomato paste",
-          "Greek yogurt"
+          "Diamond Crystal kosher salt (1/2 tsp)",
+          "low-sodium broth (1 cup)",
+          "Mutti low-sodium tomatoes (1 cup)"
         ],
         "assumptions": [
-          "No added salt (recipe salts to taste)",
-          "About a third of the marinade clings and is eaten",
-          "1 whole-wheat pita per plate, about 340 mg",
-          "Published 298 kcal and 190 mg is the chicken with salt, no pita"
+          "6 servings: dinner for two, your Fri lunch, 3 to freeze",
+          "Half the recipe's salt, low-sodium broth and tomatoes, no feta",
+          "Published 380 kcal and 998 mg uses full salt and regular broth"
         ],
         "estimatedAt": "2026-12-19"
       }
@@ -984,46 +980,44 @@
       }
     },
     {
-      "id": "shish-tawook-lunch-fri",
+      "id": "chicken-orzo-lunch-fri",
       "day": "Fri",
       "slot": "lunch",
       "role": "side",
-      "title": "Shish tawook with pita (Wednesday's batch)",
+      "title": "Greek chicken and orzo (Wednesday's pot)",
       "source": "The Mediterranean Dish",
-      "sourceUrl": "https://www.themediterraneandish.com/shish-tawook/",
-      "cuisine": "levantine",
+      "sourceUrl": "https://www.themediterraneandish.com/greek-baked-chicken-orzo-recipe/",
+      "cuisine": "greek",
       "protein": "chicken",
+      "servings": 1,
       "tags": [
         "leftover"
       ],
-      "activeTimeMin": null,
-      "totalTimeMin": null,
-      "servings": 1,
       "ingredients": [],
-      "notes": "Cold or rewarmed, in a pita.",
+      "notes": "Reheat with a splash of water.",
       "nutrition": {
         "perServing": {
-          "calories": 460,
-          "proteinG": 37,
-          "carbsG": 40,
-          "fatG": 18,
-          "saturatedFatG": 4,
-          "fiberG": 6,
-          "sodiumMg": 450,
-          "potassiumMg": 560
+          "calories": 300,
+          "proteinG": 27,
+          "carbsG": 27,
+          "fatG": 9,
+          "saturatedFatG": 2,
+          "fiberG": 3,
+          "sodiumMg": 250,
+          "potassiumMg": 420
         },
         "servings": 1,
-        "servingDescription": "About 5 oz grilled chicken with 1 whole-wheat pita",
+        "servingDescription": "About 3/4 cup orzo with a chicken thigh and peppers",
         "method": "estimated",
         "confidence": "medium",
         "sodiumConfidence": "medium",
         "sodiumDrivers": [
-          "whole-wheat pita",
-          "tomato paste",
-          "Greek yogurt"
+          "Diamond Crystal kosher salt (1/2 tsp)",
+          "low-sodium broth (1 cup)",
+          "Mutti low-sodium tomatoes (1 cup)"
         ],
         "assumptions": [
-          "Same per-serving numbers as Wednesday's batch"
+          "Same per-serving numbers as Wednesday's pot"
         ],
         "estimatedAt": "2026-12-19"
       }
