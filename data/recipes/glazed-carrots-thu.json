@@ -1,0 +1,40 @@
+{
+  "mealId": "glazed-carrots-thu",
+  "fetchedAt": "2026-12-19",
+  "source": "The Food Lab (J. Kenji López-Alt) — p.453",
+  "url": "",
+  "name": "Glazed Carrots with Almonds",
+  "description": "Carrots simmered in stock with butter, sugar and a pinch of cornstarch, then boiled down to a glossy glaze and finished with herbs, toasted almonds and lemon.",
+  "recipeIngredient": [
+    "1 1/2 pounds large carrots, peeled and cut into 1-inch disks or faux tournée (see \"Knife Skills: How to Cut Carrots,\" page 454)",
+    "1/2 teaspoon cornstarch",
+    "1 1/2 cups homemade or low-sodium canned chicken stock",
+    "2 tablespoons unsalted butter",
+    "2 tablespoons sugar",
+    "Kosher salt",
+    "2 tablespoons finely minced fresh parsley or chives",
+    "1/4 cup toasted slivered almonds",
+    "1/2 teaspoon lemon zest and 1 teaspoon lemon juice (from 1 lemon)",
+    "Freshly ground black pepper"
+  ],
+  "recipeInstructions": [
+    "Toss the carrots with the cornstarch in a 12-inch heavy-bottomed stainless steel skillet until no clumps of starch remain. Add the stock, butter, sugar and 1 teaspoon salt and bring to a boil over high heat, then reduce to a simmer and cook, stirring occasionally, until the carrots are almost tender (little resistance when poked with a cake tester or knife tip), about 10 minutes.",
+    "Increase the heat to high and boil, tossing occasionally, until the sauce is reduced to a shiny glaze. Remove from the heat, add the herbs, almonds, lemon zest and lemon juice, and toss to combine. Season to taste with salt and pepper and serve."
+  ],
+  "prepTime": "10 min",
+  "cookTime": "15-20 min",
+  "totalTime": "about 30 min",
+  "recipeYield": "Serves 4 to 6",
+  "image": null,
+  "author": "J. Kenji López-Alt",
+  "ai": {
+    "cliffNotes": "Toss carrot disks with a little cornstarch, simmer in stock with butter, sugar and salt until almost tender, boil hard to a shiny glaze, then toss with parsley, toasted almonds and lemon off the heat.",
+    "keyTips": [
+      "The 1/2 tsp cornstarch is the trick: it thickens the reduced liquid into a glaze that coats instead of separating.",
+      "Stop simmering when the carrots are almost tender; they finish while the glaze reduces.",
+      "One batch per 12-inch skillet; a crowded double batch steams and takes far longer to reduce.",
+      "Add herbs, almonds and lemon off the heat to keep them bright and crunchy.",
+      "Toast the almonds ahead (dry skillet, 3-4 min) so it's one less thing on Christmas Eve."
+    ]
+  }
+}

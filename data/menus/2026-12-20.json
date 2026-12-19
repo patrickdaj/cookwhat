@@ -813,8 +813,8 @@
       "day": "Thu",
       "slot": "dinner",
       "role": "side",
-      "title": "Glazed Carrots (doubled)",
-      "source": "The Good Eats Cookbook (Alton Brown) — p.187",
+      "title": "Glazed Carrots with Almonds (doubled)",
+      "source": "The Food Lab (J. Kenji López-Alt) — p.453",
       "sourceUrl": "",
       "cuisine": "american",
       "protein": "vegetarian",
@@ -823,35 +823,101 @@
         "christmas-eve",
         "weekend",
         "covers-fri",
-        "needs-scan"
+        "book"
       ],
-      "activeTimeMin": 15,
-      "totalTimeMin": 25,
+      "activeTimeMin": 20,
+      "totalTimeMin": 30,
       "servings": 10,
-      "ingredients": [],
-      "notes": "Book pick. Scan p.187 and I'll fill in the ingredients and steps. Doubled for Christmas Day too.",
+      "ingredients": [
+        {
+          "item": "large carrots",
+          "qty": 3,
+          "unit": "lb",
+          "category": "produce",
+          "note": "peeled, cut into 1-inch disks"
+        },
+        {
+          "item": "cornstarch",
+          "qty": 1,
+          "unit": "tsp",
+          "category": "baking"
+        },
+        {
+          "item": "low-sodium chicken stock",
+          "qty": 3,
+          "unit": "cup",
+          "category": "pantry"
+        },
+        {
+          "item": "unsalted butter",
+          "qty": 4,
+          "unit": "tbsp",
+          "category": "dairy"
+        },
+        {
+          "item": "sugar",
+          "qty": 4,
+          "unit": "tbsp",
+          "category": "baking"
+        },
+        {
+          "item": "kosher salt",
+          "qty": 2,
+          "unit": "tsp",
+          "category": "spices",
+          "note": "1 tsp per batch, as written (holiday)"
+        },
+        {
+          "item": "fresh parsley",
+          "qty": 4,
+          "unit": "tbsp",
+          "category": "produce",
+          "note": "finely minced (or chives)"
+        },
+        {
+          "item": "slivered almonds",
+          "qty": 0.5,
+          "unit": "cup",
+          "category": "pantry",
+          "note": "toasted"
+        },
+        {
+          "item": "lemon",
+          "qty": 2,
+          "category": "produce",
+          "note": "1 tsp zest + 2 tsp juice total"
+        },
+        {
+          "item": "black pepper",
+          "category": "spices"
+        }
+      ],
+      "notes": "Food Lab p.453, doubled to cover Christmas Day. A 12-inch skillet holds one batch (1 1/2 lb), so cook two batches back to back, or make one batch Christmas Eve and the second fresh Christmas Day (about 20 min). Per batch: toss carrots with 1/2 tsp cornstarch until no clumps, add 1 1/2 cups stock, 2 tbsp butter, 2 tbsp sugar, 1 tsp kosher salt; boil, then simmer about 10 min until almost tender. Boil hard to a shiny glaze. Off heat, toss in 2 tbsp parsley, 1/4 cup toasted almonds, 1/2 tsp lemon zest and 1 tsp juice. Holiday: salted as written. Fits the Eve timeline: start at 5:30 when the roast comes out.",
       "nutrition": {
         "perServing": {
-          "calories": 120,
-          "proteinG": 1,
-          "carbsG": 16,
-          "fatG": 6,
-          "saturatedFatG": 4,
-          "fiberG": 3,
-          "sodiumMg": 200,
-          "potassiumMg": 350
+          "calories": 150,
+          "proteinG": 3,
+          "carbsG": 19,
+          "fatG": 8,
+          "saturatedFatG": 3,
+          "fiberG": 5,
+          "sodiumMg": 360,
+          "potassiumMg": 480
         },
         "servings": 10,
-        "servingDescription": "About 1/2 cup carrots",
+        "servingDescription": "About 1/2 cup glazed carrots with almonds",
         "method": "estimated",
-        "confidence": "low",
-        "sodiumConfidence": "low",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
         "sodiumDrivers": [
-          "glaze",
+          "kosher salt (2 tsp for the double batch)",
+          "low-sodium stock",
           "carrots"
         ],
         "assumptions": [
-          "Placeholder until the page is scanned: a typical butter and sugar glaze, holiday as written"
+          "Scanned Food Lab p.453, doubled: 3 lb carrots, 3 cups low-sodium stock (about 140 mg/cup), 4 tbsp butter, 4 tbsp sugar, 1/2 cup almonds",
+          "2 tsp Diamond Crystal kosher (about 2,240 mg), the measured salt as written for the holiday; no extra to-taste salt counted",
+          "Divided over 10 servings (book: 4-6 per batch)"
         ],
         "estimatedAt": "2026-12-19"
       }

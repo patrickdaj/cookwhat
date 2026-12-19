@@ -1522,7 +1522,35 @@
     {
       "title": "Glazed Carrots with Almonds",
       "page": 453,
-      "chapter": "Vegetables"
+      "chapter": "Vegetables",
+      "scanned": true,
+      "makes": "Serves 4 to 6",
+      "captured": {
+        "ingredients": [
+          "1 1/2 pounds large carrots, peeled and cut into 1-inch disks or faux tournée (see \"Knife Skills: How to Cut Carrots,\" page 454)",
+          "1/2 teaspoon cornstarch",
+          "1 1/2 cups homemade or low-sodium canned chicken stock",
+          "2 tablespoons unsalted butter",
+          "2 tablespoons sugar",
+          "Kosher salt",
+          "2 tablespoons finely minced fresh parsley or chives",
+          "1/4 cup toasted slivered almonds",
+          "1/2 teaspoon lemon zest and 1 teaspoon lemon juice (from 1 lemon)",
+          "Freshly ground black pepper"
+        ],
+        "steps": [
+          "Toss the carrots with the cornstarch in a 12-inch heavy-bottomed stainless steel skillet until no clumps of starch remain. Add the stock, butter, sugar and 1 teaspoon salt and bring to a boil over high heat, then reduce to a simmer and cook, stirring occasionally, until the carrots are almost tender (little resistance when poked with a cake tester or knife tip), about 10 minutes.",
+          "Increase the heat to high and boil, tossing occasionally, until the sauce is reduced to a shiny glaze. Remove from the heat, add the herbs, almonds, lemon zest and lemon juice, and toss to combine. Season to taste with salt and pepper and serve."
+        ],
+        "tips": [
+          "Tossing the raw carrots with a little cornstarch first is what makes the reduced stock-butter-sugar liquid turn into a glossy glaze that clings instead of a greasy puddle.",
+          "Pull the heat back once the carrots are almost tender, not fully: they finish cooking while the liquid boils down to the glaze.",
+          "Use a stainless (not nonstick) 12-inch skillet: the wide pan lets the liquid reduce fast, and you can see the glaze color.",
+          "Herbs, almonds and lemon go in off the heat so they stay fresh and crunchy.",
+          "Variation, Glazed Pearl Onions: swap the carrots for peeled pearl or cipollini onions and leave out the almonds."
+        ],
+        "makes": "Serves 4 to 6"
+      }
     },
     {
       "title": "Glazed Pearl Onions",

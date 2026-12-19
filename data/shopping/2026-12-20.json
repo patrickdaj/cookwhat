@@ -1,6 +1,6 @@
 {
   "weekOf": "2026-12-20",
-  "generatedAt": "2026-12-19T21:37:27.031Z",
+  "generatedAt": "2026-12-19T21:40:09.020Z",
   "targetServings": null,
   "sections": [
     {
@@ -87,6 +87,7 @@
           "fromMeals": [
             "Simple Shirazi Salad (half batch)",
             "Sauteed Green Beans",
+            "Glazed Carrots with Almonds (doubled)",
             "One Pan Greek Chicken and Orzo"
           ],
           "hasUnquantified": false,
@@ -120,8 +121,20 @@
           "unit": "lb"
         },
         {
-          "item": "lemon",
+          "item": "large carrots",
           "qty": 3,
+          "dim": "lb",
+          "unitLabel": "lb",
+          "category": "produce",
+          "fromMeals": [
+            "Glazed Carrots with Almonds (doubled)"
+          ],
+          "hasUnquantified": false,
+          "unit": "lb"
+        },
+        {
+          "item": "lemon",
+          "qty": 5,
           "dim": "",
           "unitLabel": "",
           "category": "produce",
@@ -129,7 +142,8 @@
             "Chicken Shawarma",
             "Tahini Sauce (half batch)",
             "One Pan Greek Chicken and Orzo",
-            "Sauteed Green Beans"
+            "Sauteed Green Beans",
+            "Glazed Carrots with Almonds (doubled)"
           ],
           "hasUnquantified": false,
           "unit": ""
@@ -314,6 +328,18 @@
       "category": "pantry",
       "items": [
         {
+          "item": "low-sodium chicken stock",
+          "qty": 3,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "pantry",
+          "fromMeals": [
+            "Glazed Carrots with Almonds (doubled)"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        },
+        {
           "item": "orzo",
           "qty": 2,
           "dim": "vol",
@@ -321,6 +347,18 @@
           "category": "pantry",
           "fromMeals": [
             "One Pan Greek Chicken and Orzo"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        },
+        {
+          "item": "slivered almonds",
+          "qty": 0.5,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "pantry",
+          "fromMeals": [
+            "Glazed Carrots with Almonds (doubled)"
           ],
           "hasUnquantified": false,
           "unit": "cup"
@@ -536,6 +574,23 @@
           "unit": "cup"
         }
       ]
+    },
+    {
+      "category": "baking",
+      "items": [
+        {
+          "item": "cornstarch",
+          "qty": 0.33,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "baking",
+          "fromMeals": [
+            "Glazed Carrots with Almonds (doubled)"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        }
+      ]
     }
   ],
   "excludedStaples": [
@@ -546,7 +601,8 @@
     "kosher salt",
     "black pepper",
     "all-purpose flour",
-    "unsalted butter"
+    "unsalted butter",
+    "sugar"
   ],
   "pendingScans": [
     {
@@ -554,12 +610,6 @@
       "day": "Mon",
       "source": "The Mediterranean Dish",
       "cookbook": false
-    },
-    {
-      "title": "Glazed Carrots (doubled)",
-      "day": "Thu",
-      "source": "The Good Eats Cookbook (Alton Brown) — p.187",
-      "cookbook": true
     },
     {
       "title": "Greek chicken and orzo (Wednesday's pot)",
@@ -586,5 +636,5 @@
       "cookbook": false
     }
   ],
-  "totalItems": 40
+  "totalItems": 44
 }
