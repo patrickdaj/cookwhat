@@ -1,0 +1,1032 @@
+{
+  "weekOf": "2026-12-20",
+  "createdAt": "2026-12-19T04:05:21.575Z",
+  "status": "draft",
+  "servingsDefault": 4,
+  "nutritionSchemaVersion": 1,
+  "meals": [
+    {
+      "id": "fish-soup-mon",
+      "day": "Mon",
+      "slot": "dinner",
+      "role": "main",
+      "title": "Mediterranean-Style Fish Soup (cod)",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/fish-soup-recipe/",
+      "cuisine": "mediterranean",
+      "protein": "cod",
+      "tags": [
+        "weeknight",
+        "batch",
+        "covers-tue"
+      ],
+      "activeTimeMin": 20,
+      "totalTimeMin": 40,
+      "servings": 5,
+      "ingredients": [
+        {
+          "item": "ground coriander",
+          "qty": 1.5,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "ground cumin",
+          "qty": 1,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "Aleppo pepper flakes",
+          "qty": 0.5,
+          "unit": "tsp",
+          "category": "spices",
+          "note": "half the recipe's 1 tsp, for Jami; extra at the table"
+        },
+        {
+          "item": "turmeric",
+          "qty": 0.75,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "paprika",
+          "qty": 0.5,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "cod fillets",
+          "qty": 1.5,
+          "unit": "lb",
+          "category": "meat-seafood",
+          "note": "skinless, cut in 1 1/2-inch pieces; the recipe's suggested fish"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 3,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "red onion",
+          "qty": 1,
+          "unit": "",
+          "category": "produce",
+          "note": ""
+        },
+        {
+          "item": "red bell pepper",
+          "qty": 1,
+          "unit": "",
+          "category": "produce",
+          "note": ""
+        },
+        {
+          "item": "celery",
+          "qty": 2,
+          "unit": "rib",
+          "category": "produce",
+          "note": ""
+        },
+        {
+          "item": "garlic",
+          "qty": 4,
+          "unit": "clove",
+          "category": "produce",
+          "note": ""
+        },
+        {
+          "item": "Mutti low-sodium tomatoes",
+          "qty": 2,
+          "unit": "can",
+          "category": "canned",
+          "note": "in place of one 28-oz can, with the juice"
+        },
+        {
+          "item": "dry white wine",
+          "qty": 0.5,
+          "unit": "cup",
+          "category": "other",
+          "note": ""
+        },
+        {
+          "item": "low-sodium chicken or vegetable stock",
+          "qty": 4,
+          "unit": "cup",
+          "category": "canned",
+          "note": ""
+        },
+        {
+          "item": "fresh parsley",
+          "qty": 1,
+          "unit": "cup",
+          "category": "produce",
+          "note": "packed, chopped"
+        },
+        {
+          "item": "fresh cilantro",
+          "qty": 1,
+          "unit": "cup",
+          "category": "produce",
+          "note": "packed, chopped"
+        },
+        {
+          "item": "green onions",
+          "qty": 3,
+          "unit": "",
+          "category": "produce",
+          "note": ""
+        },
+        {
+          "item": "lemon",
+          "qty": 1,
+          "unit": "",
+          "category": "produce",
+          "note": "juiced"
+        },
+        {
+          "item": "crusty whole-grain bread",
+          "qty": 1,
+          "unit": "loaf",
+          "category": "bakery",
+          "note": "1 slice a bowl, the carb"
+        }
+      ],
+      "notes": "Batch of 5: dinner for two, your Tuesday dinner (Jami's out), and Tue and Wed lunches. Mix the spices; toss the cod with 2-3 tsp of them and pepper (no salt) and chill. Onion, pepper, celery and garlic in the oil 5 min, then the rest of the spices, tomatoes, wine and stock; simmer 20 min partly covered. Fish in for 4-5 min, then herbs, green onions and lemon. For the leftovers, rewarm gently so the cod doesn't break up. Aleppo halved (1/2 tsp), more at the table. Salted light (none in the pot): Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 330,
+          "proteinG": 31,
+          "carbsG": 30,
+          "fatG": 10,
+          "saturatedFatG": 1,
+          "fiberG": 5,
+          "sodiumMg": 470,
+          "potassiumMg": 1300
+        },
+        "servings": 5,
+        "servingDescription": "About 2 cups soup with 1 slice whole-grain bread",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "low-sodium stock (4 cups)",
+          "Mutti low-sodium tomatoes",
+          "whole-grain bread (1 slice)"
+        ],
+        "assumptions": [
+          "No added salt (recipe salts to taste)",
+          "Low-sodium stock at about 140 mg a cup",
+          "Mutti low-sodium tomatoes in place of the 28-oz can",
+          "1 slice whole-grain bread per bowl, about 170 mg",
+          "Published 207 kcal is the soup alone"
+        ],
+        "estimatedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "chicken-orzo-lunch-mon",
+      "day": "Mon",
+      "slot": "lunch",
+      "role": "side",
+      "title": "Greek chicken and orzo (from the freezer)",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/greek-baked-chicken-orzo-recipe/",
+      "cuisine": "greek",
+      "protein": "chicken",
+      "tags": [
+        "freezer",
+        "leftover"
+      ],
+      "activeTimeMin": null,
+      "totalTimeMin": null,
+      "servings": 1,
+      "ingredients": [],
+      "notes": "Thaw overnight in the fridge; microwave covered with a splash of water.",
+      "nutrition": {
+        "perServing": {
+          "calories": 300,
+          "proteinG": 27,
+          "carbsG": 27,
+          "fatG": 9,
+          "saturatedFatG": 2,
+          "fiberG": 3,
+          "sodiumMg": 250,
+          "potassiumMg": 420
+        },
+        "servings": 1,
+        "servingDescription": "About 3/4 cup orzo with a chicken thigh and peppers (no feta)",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "Diamond Crystal kosher salt (1/2 tsp)",
+          "low-sodium broth (1 cup)",
+          "Mutti low-sodium tomatoes (1 cup)"
+        ],
+        "assumptions": [
+          "From the freezer: Wednesday 12/16's pot"
+        ],
+        "estimatedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "fish-soup-lunch-tue",
+      "day": "Tue",
+      "slot": "lunch",
+      "role": "side",
+      "title": "Fish soup (Monday's pot)",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/fish-soup-recipe/",
+      "cuisine": "mediterranean",
+      "protein": "cod",
+      "tags": [
+        "leftover"
+      ],
+      "activeTimeMin": null,
+      "totalTimeMin": null,
+      "servings": 1,
+      "ingredients": [],
+      "notes": "Rewarm gently.",
+      "nutrition": {
+        "perServing": {
+          "calories": 330,
+          "proteinG": 31,
+          "carbsG": 30,
+          "fatG": 10,
+          "saturatedFatG": 1,
+          "fiberG": 5,
+          "sodiumMg": 470,
+          "potassiumMg": 1300
+        },
+        "servings": 1,
+        "servingDescription": "About 2 cups soup with 1 slice whole-grain bread",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "low-sodium stock (4 cups)",
+          "Mutti low-sodium tomatoes",
+          "whole-grain bread (1 slice)"
+        ],
+        "assumptions": [
+          "Same per-serving numbers as Monday's pot"
+        ],
+        "estimatedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "shish-tawook-wed",
+      "day": "Wed",
+      "slot": "dinner",
+      "role": "main",
+      "title": "Shish Tawook",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/shish-tawook/",
+      "cuisine": "levantine",
+      "protein": "chicken",
+      "tags": [
+        "weeknight",
+        "marinate-ahead",
+        "freezes"
+      ],
+      "activeTimeMin": 25,
+      "totalTimeMin": 265,
+      "servings": 6,
+      "ingredients": [
+        {
+          "item": "plain Greek yogurt",
+          "qty": 0.75,
+          "unit": "cup",
+          "category": "dairy",
+          "note": "from your tub"
+        },
+        {
+          "item": "lemon",
+          "qty": 2,
+          "unit": "",
+          "category": "produce",
+          "note": "1/4 cup juice plus the zest of 1"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 0.25,
+          "unit": "cup",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "tomato paste",
+          "qty": 2,
+          "unit": "tbsp",
+          "category": "canned",
+          "note": ""
+        },
+        {
+          "item": "garlic",
+          "qty": 8,
+          "unit": "clove",
+          "category": "produce",
+          "note": ""
+        },
+        {
+          "item": "paprika",
+          "qty": 1,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "allspice",
+          "qty": 1,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "dried oregano",
+          "qty": 0.75,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "cinnamon",
+          "qty": 0.5,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "nutmeg",
+          "qty": 0.5,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "ground ginger",
+          "qty": 0.5,
+          "unit": "tsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "cayenne",
+          "qty": 0.25,
+          "unit": "tsp",
+          "category": "spices",
+          "note": "half the recipe's 1/2 tsp, for Jami"
+        },
+        {
+          "item": "boneless skinless chicken thighs",
+          "qty": 2,
+          "unit": "lb",
+          "category": "meat-seafood",
+          "note": "cut in large pieces"
+        },
+        {
+          "item": "whole-wheat pita",
+          "qty": 4,
+          "unit": "",
+          "category": "bakery",
+          "note": "the carb; warm before serving"
+        }
+      ],
+      "notes": "Marinate in the morning (4 hours or up to overnight). Thread on skewers and grill over medium 15-20 min, turning every 5-7 min; or no grill: broil on a foil-lined sheet 6 inches from the heat, about 12-15 min, turning once, or sear in the cast iron. Six servings: dinner for two, your Friday lunch, 3 for the freezer (lunches). Cayenne halved (1/4 tsp). Salted light (none in the marinade): Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 460,
+          "proteinG": 37,
+          "carbsG": 40,
+          "fatG": 18,
+          "saturatedFatG": 4,
+          "fiberG": 6,
+          "sodiumMg": 450,
+          "potassiumMg": 560
+        },
+        "servings": 6,
+        "servingDescription": "About 5 oz grilled chicken with 1 whole-wheat pita",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "whole-wheat pita",
+          "tomato paste",
+          "Greek yogurt"
+        ],
+        "assumptions": [
+          "No added salt (recipe salts to taste)",
+          "About a third of the marinade clings and is eaten",
+          "1 whole-wheat pita per plate, about 340 mg",
+          "Published 298 kcal and 190 mg is the chicken with salt, no pita"
+        ],
+        "estimatedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "fish-soup-lunch-wed",
+      "day": "Wed",
+      "slot": "lunch",
+      "role": "side",
+      "title": "Fish soup (Monday's pot)",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/fish-soup-recipe/",
+      "cuisine": "mediterranean",
+      "protein": "cod",
+      "tags": [
+        "leftover"
+      ],
+      "activeTimeMin": null,
+      "totalTimeMin": null,
+      "servings": 1,
+      "ingredients": [],
+      "notes": "Rewarm gently.",
+      "nutrition": {
+        "perServing": {
+          "calories": 330,
+          "proteinG": 31,
+          "carbsG": 30,
+          "fatG": 10,
+          "saturatedFatG": 1,
+          "fiberG": 5,
+          "sodiumMg": 470,
+          "potassiumMg": 1300
+        },
+        "servings": 1,
+        "servingDescription": "About 2 cups soup with 1 slice whole-grain bread",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "low-sodium stock (4 cups)",
+          "Mutti low-sodium tomatoes",
+          "whole-grain bread (1 slice)"
+        ],
+        "assumptions": [
+          "Same per-serving numbers as Monday's pot"
+        ],
+        "estimatedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "shirazi-salad-wed",
+      "day": "Wed",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Simple Shirazi Salad (half batch)",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/shirazi-salad-recipe/",
+      "cuisine": "levantine",
+      "protein": "vegetarian",
+      "tags": [
+        "weeknight",
+        "quick"
+      ],
+      "activeTimeMin": 15,
+      "totalTimeMin": 15,
+      "servings": 2,
+      "ingredients": [
+        {
+          "item": "Roma tomatoes",
+          "qty": 2,
+          "unit": "",
+          "category": "produce",
+          "note": ""
+        },
+        {
+          "item": "English cucumber",
+          "qty": 0.5,
+          "unit": "",
+          "category": "produce",
+          "note": "or 2 Persian cucumbers"
+        },
+        {
+          "item": "red onion",
+          "qty": 2,
+          "unit": "tbsp",
+          "category": "produce",
+          "note": "finely chopped"
+        },
+        {
+          "item": "fresh parsley",
+          "qty": 1,
+          "unit": "tbsp",
+          "category": "produce",
+          "note": ""
+        },
+        {
+          "item": "fresh cilantro",
+          "qty": 1,
+          "unit": "tbsp",
+          "category": "produce",
+          "note": ""
+        },
+        {
+          "item": "fresh dill",
+          "qty": 1,
+          "unit": "tbsp",
+          "category": "produce",
+          "note": ""
+        },
+        {
+          "item": "dried mint",
+          "qty": 0.5,
+          "unit": "tbsp",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "limes",
+          "qty": 1,
+          "unit": "",
+          "category": "produce",
+          "note": "about 2 tbsp juice"
+        },
+        {
+          "item": "extra-virgin olive oil",
+          "qty": 1.5,
+          "unit": "tbsp",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "sumac",
+          "qty": null,
+          "unit": "",
+          "category": "spices",
+          "note": "optional"
+        }
+      ],
+      "notes": "Half batch. Dice small, dress with lime and oil just before dinner. No salt: Jami, salt at the table.",
+      "nutrition": {
+        "perServing": {
+          "calories": 130,
+          "proteinG": 2,
+          "carbsG": 9,
+          "fatG": 10,
+          "saturatedFatG": 1,
+          "fiberG": 2,
+          "sodiumMg": 10,
+          "potassiumMg": 400
+        },
+        "servings": 2,
+        "servingDescription": "About 3/4 cup salad",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "high",
+        "sodiumDrivers": [
+          "tomatoes"
+        ],
+        "assumptions": [
+          "Half batch, no salt",
+          "Published 298 mg is with salt to taste"
+        ],
+        "estimatedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "prime-rib-thu",
+      "day": "Thu",
+      "slot": "dinner",
+      "role": "main",
+      "title": "Classic Prime Rib for a Small Crowd",
+      "source": "NYT Cooking",
+      "sourceUrl": "https://cooking.nytimes.com/recipes/9615-classic-prime-rib-for-a-small-crowd",
+      "cuisine": "american",
+      "protein": "beef",
+      "tags": [
+        "holiday",
+        "christmas-eve",
+        "weekend"
+      ],
+      "activeTimeMin": 20,
+      "totalTimeMin": 120,
+      "servings": 6,
+      "ingredients": [
+        {
+          "item": "bone-in prime rib roast",
+          "qty": 1,
+          "unit": "3-rib",
+          "category": "meat-seafood",
+          "note": "about 5-6 lb, trimmed of excess but not all fat; order it early"
+        },
+        {
+          "item": "kosher salt",
+          "qty": null,
+          "unit": "",
+          "category": "spices",
+          "note": "as written"
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": "",
+          "category": "spices",
+          "note": ""
+        },
+        {
+          "item": "garlic",
+          "qty": 2,
+          "unit": "clove",
+          "category": "produce",
+          "note": "optional"
+        },
+        {
+          "item": "red wine or stock",
+          "qty": 1,
+          "unit": "cup",
+          "category": "other",
+          "note": "for the pan juices"
+        }
+      ],
+      "notes": "Your 5-star redo from New Year's. A 3-rib roast covers 3-5 people with leftovers. Holiday: cooked as written, no salt cuts. Save the drippings for the Yorkshire puddings.",
+      "nutrition": {
+        "perServing": {
+          "calories": 850,
+          "proteinG": 55,
+          "carbsG": 1,
+          "fatG": 68,
+          "saturatedFatG": 28,
+          "fiberG": 0,
+          "sodiumMg": 700,
+          "potassiumMg": 750
+        },
+        "servings": 6,
+        "servingDescription": "About 8 oz sliced prime rib with jus",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "low",
+        "sodiumDrivers": [
+          "kosher salt on the roast",
+          "pan jus",
+          "beef"
+        ],
+        "assumptions": [
+          "Holiday, salted as written: about 1 tbsp Diamond Crystal over the roast",
+          "Some of the exterior fat left on the plate",
+          "Published 1,255 kcal assumes the whole portion with all its fat"
+        ],
+        "estimatedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "yorkshire-puddings-thu",
+      "day": "Thu",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Easy and Classic Yorkshire Pudding",
+      "source": "The Kitchn",
+      "sourceUrl": "https://www.thekitchn.com/yorkshire-pudding-recipe-22997692",
+      "cuisine": "british",
+      "protein": "vegetarian",
+      "tags": [
+        "holiday",
+        "christmas-eve",
+        "weekend"
+      ],
+      "activeTimeMin": 10,
+      "totalTimeMin": 45,
+      "servings": 6,
+      "ingredients": [
+        {
+          "item": "all-purpose flour",
+          "qty": 1,
+          "unit": "cup",
+          "category": "pantry",
+          "note": ""
+        },
+        {
+          "item": "whole milk",
+          "qty": 1,
+          "unit": "cup",
+          "category": "dairy",
+          "note": ""
+        },
+        {
+          "item": "eggs",
+          "qty": 3,
+          "unit": "",
+          "category": "dairy",
+          "note": ""
+        },
+        {
+          "item": "kosher salt",
+          "qty": 1.5,
+          "unit": "tsp",
+          "category": "spices",
+          "note": "as written"
+        },
+        {
+          "item": "beef drippings",
+          "qty": 3,
+          "unit": "tbsp",
+          "category": "other",
+          "note": "from the roast; or oil"
+        }
+      ],
+      "notes": "Batter rests at least 20 min while the oven heats to 450°F (run it once the roast is out and resting). Drippings into a 12-cup muffin tin (or a 10-inch skillet), heat the pan 5 min, pour in the batter, bake 20-25 min until puffed and deep golden. Don't open the door. Hot fat and a hot pan are what make them rise.",
+      "nutrition": {
+        "perServing": {
+          "calories": 200,
+          "proteinG": 7,
+          "carbsG": 17,
+          "fatG": 10,
+          "saturatedFatG": 4,
+          "fiberG": 1,
+          "sodiumMg": 330,
+          "potassiumMg": 120
+        },
+        "servings": 6,
+        "servingDescription": "2 muffin-tin puddings",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "kosher salt (1 1/2 tsp)",
+          "eggs",
+          "milk"
+        ],
+        "assumptions": [
+          "Holiday, as written",
+          "12 puddings in a muffin tin, 2 each",
+          "Diamond Crystal salt assumed"
+        ],
+        "estimatedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "glazed-carrots-thu",
+      "day": "Thu",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Glazed Carrots (doubled)",
+      "source": "The Good Eats Cookbook (Alton Brown) — p.187",
+      "sourceUrl": "",
+      "cuisine": "american",
+      "protein": "vegetarian",
+      "tags": [
+        "holiday",
+        "christmas-eve",
+        "weekend",
+        "covers-fri",
+        "needs-scan"
+      ],
+      "activeTimeMin": 15,
+      "totalTimeMin": 25,
+      "servings": 10,
+      "ingredients": [],
+      "notes": "Book pick. Scan p.187 and I'll fill in the ingredients and steps. Doubled for Christmas Day too.",
+      "nutrition": {
+        "perServing": {
+          "calories": 120,
+          "proteinG": 1,
+          "carbsG": 16,
+          "fatG": 6,
+          "saturatedFatG": 4,
+          "fiberG": 3,
+          "sodiumMg": 200,
+          "potassiumMg": 350
+        },
+        "servings": 10,
+        "servingDescription": "About 1/2 cup carrots",
+        "method": "estimated",
+        "confidence": "low",
+        "sodiumConfidence": "low",
+        "sodiumDrivers": [
+          "glaze",
+          "carrots"
+        ],
+        "assumptions": [
+          "Placeholder until the page is scanned: a typical butter and sugar glaze, holiday as written"
+        ],
+        "estimatedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "chicken-orzo-lunch-thu",
+      "day": "Thu",
+      "slot": "lunch",
+      "role": "side",
+      "title": "Greek chicken and orzo (from the freezer)",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/greek-baked-chicken-orzo-recipe/",
+      "cuisine": "greek",
+      "protein": "chicken",
+      "tags": [
+        "freezer",
+        "leftover"
+      ],
+      "activeTimeMin": null,
+      "totalTimeMin": null,
+      "servings": 1,
+      "ingredients": [],
+      "notes": "Thaw overnight in the fridge; microwave covered with a splash of water.",
+      "nutrition": {
+        "perServing": {
+          "calories": 300,
+          "proteinG": 27,
+          "carbsG": 27,
+          "fatG": 9,
+          "saturatedFatG": 2,
+          "fiberG": 3,
+          "sodiumMg": 250,
+          "potassiumMg": 420
+        },
+        "servings": 1,
+        "servingDescription": "About 3/4 cup orzo with a chicken thigh and peppers (no feta)",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "Diamond Crystal kosher salt (1/2 tsp)",
+          "low-sodium broth (1 cup)",
+          "Mutti low-sodium tomatoes (1 cup)"
+        ],
+        "assumptions": [
+          "From the freezer: Wednesday 12/16's pot"
+        ],
+        "estimatedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "ultra-fluffy-mash-thu",
+      "day": "Thu",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Ultra-Fluffy Mashed Potatoes (doubled)",
+      "source": "Serious Eats",
+      "sourceUrl": "https://www.seriouseats.com/ultra-fluffy-mashed-potatoes-recipe",
+      "cuisine": "american",
+      "protein": "vegetarian",
+      "tags": [
+        "holiday",
+        "christmas-eve",
+        "weekend",
+        "covers-fri"
+      ],
+      "activeTimeMin": 20,
+      "totalTimeMin": 45,
+      "servings": 10,
+      "ingredients": [
+        {
+          "item": "russet potatoes",
+          "qty": 4,
+          "unit": "lb",
+          "category": "produce",
+          "note": "doubled"
+        },
+        {
+          "item": "kosher salt",
+          "qty": null,
+          "unit": "",
+          "category": "spices",
+          "note": "as written"
+        },
+        {
+          "item": "whole milk",
+          "qty": 1,
+          "unit": "cup",
+          "category": "dairy",
+          "note": "plus more as needed"
+        },
+        {
+          "item": "unsalted butter",
+          "qty": 12,
+          "unit": "tbsp",
+          "category": "dairy",
+          "note": "room temperature, in pats"
+        },
+        {
+          "item": "black pepper",
+          "qty": null,
+          "unit": "",
+          "category": "spices",
+          "note": ""
+        }
+      ],
+      "notes": "Your 4-star redo. Doubled so the second half covers Christmas Day dinner; reheat covered at 350°F or in the microwave with a splash of milk.",
+      "nutrition": {
+        "perServing": {
+          "calories": 260,
+          "proteinG": 5,
+          "carbsG": 34,
+          "fatG": 12,
+          "saturatedFatG": 8,
+          "fiberG": 4,
+          "sodiumMg": 450,
+          "potassiumMg": 870
+        },
+        "servings": 10,
+        "servingDescription": "About 3/4 cup",
+        "method": "estimated",
+        "confidence": "high",
+        "sodiumConfidence": "low",
+        "sodiumDrivers": [
+          "kosher salt in the water and the mash"
+        ],
+        "assumptions": [
+          "Published per-serving numbers (Serious Eats), holiday as written",
+          "Doubled: half Christmas Eve, half Christmas Day"
+        ],
+        "estimatedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "slow-roasted-salmon-fri",
+      "day": "Fri",
+      "slot": "dinner",
+      "role": "main",
+      "title": "Slow-Roasted Salmon",
+      "source": "Salt, Fat, Acid, Heat (Samin Nosrat) — p.310",
+      "sourceUrl": "",
+      "cuisine": "american",
+      "protein": "salmon",
+      "tags": [
+        "holiday",
+        "christmas",
+        "needs-scan"
+      ],
+      "activeTimeMin": 10,
+      "totalTimeMin": 60,
+      "servings": 5,
+      "ingredients": [],
+      "notes": "Christmas Day, easy: a whole side of salmon (about 2 lb for 3-5 people) slow-roasted with herbs, about 10 minutes of hands-on work. Served with the leftover mash and carrots from the Eve. Buy the salmon Wednesday (stores close Christmas). Scan p.310.",
+      "nutrition": {
+        "perServing": {
+          "calories": 400,
+          "proteinG": 34,
+          "carbsG": 0,
+          "fatG": 28,
+          "saturatedFatG": 5,
+          "fiberG": 0,
+          "sodiumMg": 350,
+          "potassiumMg": 700
+        },
+        "servings": 5,
+        "servingDescription": "About 6 oz salmon",
+        "method": "estimated",
+        "confidence": "low",
+        "sodiumConfidence": "low",
+        "sodiumDrivers": [
+          "salt on the salmon"
+        ],
+        "assumptions": [
+          "Placeholder until the page is scanned: a side of salmon roasted with olive oil and herbs, salted as written (holiday)"
+        ],
+        "estimatedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "shish-tawook-lunch-fri",
+      "day": "Fri",
+      "slot": "lunch",
+      "role": "side",
+      "title": "Shish tawook with pita (Wednesday's batch)",
+      "source": "The Mediterranean Dish",
+      "sourceUrl": "https://www.themediterraneandish.com/shish-tawook/",
+      "cuisine": "levantine",
+      "protein": "chicken",
+      "tags": [
+        "leftover"
+      ],
+      "activeTimeMin": null,
+      "totalTimeMin": null,
+      "servings": 1,
+      "ingredients": [],
+      "notes": "Cold or rewarmed, in a pita.",
+      "nutrition": {
+        "perServing": {
+          "calories": 460,
+          "proteinG": 37,
+          "carbsG": 40,
+          "fatG": 18,
+          "saturatedFatG": 4,
+          "fiberG": 6,
+          "sodiumMg": 450,
+          "potassiumMg": 560
+        },
+        "servings": 1,
+        "servingDescription": "About 5 oz grilled chicken with 1 whole-wheat pita",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "whole-wheat pita",
+          "tomato paste",
+          "Greek yogurt"
+        ],
+        "assumptions": [
+          "Same per-serving numbers as Wednesday's batch"
+        ],
+        "estimatedAt": "2026-12-19"
+      }
+    }
+  ]
+}
