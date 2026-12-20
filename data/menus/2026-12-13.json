@@ -718,7 +718,7 @@
       "day": "Sat",
       "slot": "dinner",
       "role": "main",
-      "title": "Shrimp Pasta (half batch)",
+      "title": "Shrimp Pasta with Zucchini (half batch)",
       "source": "The Mediterranean Dish",
       "sourceUrl": "https://www.themediterraneandish.com/shrimp-pasta-recipe/",
       "cuisine": "italian",
@@ -750,7 +750,8 @@
           "item": "extra-virgin olive oil",
           "unit": "tbsp",
           "category": "pantry",
-          "qty": 2
+          "qty": 3,
+          "note": "1 tbsp for the zucchini"
         },
         {
           "item": "red onion",
@@ -804,22 +805,29 @@
           "category": "produce",
           "qty": 2,
           "note": "chopped; a bit more than half the recipe's 2-3, for more veg"
+        },
+        {
+          "item": "zucchini",
+          "qty": 2,
+          "unit": "",
+          "category": "produce",
+          "note": "1/2-inch half-moons, browned first (ATK p.230 method); 1 is fine for a lighter veg"
         }
       ],
-      "notes": "Half batch with 3/4 lb shrimp. Boil the spaghetti in unsalted water; save 1/2 cup pasta water. Sear the shrimp in 1 tbsp oil 2-3 min a side; plate. A little more oil, onion, garlic and oregano 2 min; wine, reduce by half; lemon juice and zest. Parsley and tomatoes 30-40 sec, pasta in with a splash of pasta water, shrimp back in 30 sec. No Parmesan (Jami). Heat on the side: Aleppo at the table. No salt in the water or the pan (the recipe's 'generously' and pinch skipped): salted light, Jami, salt at the table.",
+      "notes": "Half batch with 3/4 lb shrimp, zucchini folded in so it's one pan. Boil the spaghetti in unsalted water; save 1/2 cup pasta water. Brown the zucchini half-moons first in 1 tbsp oil in a hot skillet, single layer, 5-6 min until spotty brown (two batches if crowded); plate. Sear the shrimp in 1 tbsp oil 2-3 min a side; plate. A little more oil, onion, garlic and oregano 2 min; wine, reduce by half; lemon juice and zest. Parsley, tomatoes and the zucchini 30-40 sec, pasta in with a splash of pasta water, shrimp back in 30 sec. No Parmesan (Jami). Heat on the side: Aleppo at the table. No salt in the water or the pan (the recipe's 'generously' and pinch skipped): salted light, Jami, salt at the table.",
       "nutrition": {
         "perServing": {
-          "calories": 650,
-          "proteinG": 42,
-          "carbsG": 70,
-          "fatG": 15,
-          "saturatedFatG": 2,
-          "fiberG": 5,
-          "sodiumMg": 220,
-          "potassiumMg": 830
+          "calories": 760,
+          "proteinG": 45,
+          "carbsG": 77,
+          "fatG": 23,
+          "saturatedFatG": 3,
+          "fiberG": 7,
+          "sodiumMg": 240,
+          "potassiumMg": 1390
         },
         "servings": 2,
-        "servingDescription": "About 2 cups pasta with 6 oz shrimp",
+        "servingDescription": "Half the pan: about 1 1/2 cups pasta with 6 oz shrimp and a zucchini",
         "method": "estimated",
         "confidence": "medium",
         "sodiumConfidence": "medium",
@@ -832,88 +840,10 @@
           "Half batch, 3/4 lb shrimp, 6 oz spaghetti",
           "No salt in the pasta water or the pan, no Parmesan",
           "Untreated shrimp; a bag with added sodium can double the total",
-          "Published 513 kcal is a quarter of the full batch with 1 lb shrimp"
+          "Published 513 kcal is a quarter of the full batch with 1 lb shrimp",
+          "Zucchini folded in (2 zucchini, 1 extra tbsp oil), replacing the separate ATK zucchini side"
         ],
-        "estimatedAt": "2026-12-19"
-      }
-    },
-    {
-      "id": "sauteed-zucchini-sat",
-      "day": "Sat",
-      "slot": "dinner",
-      "role": "side",
-      "title": "Sautéed Zucchini with Garlic and Herbs (ATK p.230 method, half-moons)",
-      "source": "The Complete Mediterranean Cookbook (America's Test Kitchen) — p.230",
-      "sourceUrl": "",
-      "cuisine": "italian",
-      "protein": "vegetarian",
-      "tags": [
-        "book",
-        "veg",
-        "quick"
-      ],
-      "activeTimeMin": 10,
-      "totalTimeMin": 10,
-      "servings": 2,
-      "ingredients": [
-        {
-          "item": "zucchini",
-          "qty": 2,
-          "unit": "",
-          "category": "produce",
-          "note": "1/2-inch half-moons"
-        },
-        {
-          "item": "extra-virgin olive oil",
-          "qty": 1.5,
-          "unit": "tbsp",
-          "category": "pantry"
-        },
-        {
-          "item": "garlic",
-          "qty": 1,
-          "unit": "clove",
-          "category": "produce",
-          "note": "minced"
-        },
-        {
-          "item": "white wine vinegar",
-          "qty": 1,
-          "unit": "tsp",
-          "category": "pantry"
-        },
-        {
-          "item": "fresh parsley",
-          "qty": 2,
-          "unit": "tbsp",
-          "category": "produce",
-          "note": "chopped"
-        }
-      ],
-      "notes": "Hot skillet, oil, single layer, 5-6 min until browned in spots; toss with garlic, vinegar and parsley. No salt: Jami, salt at the table.",
-      "nutrition": {
-        "perServing": {
-          "calories": 120,
-          "proteinG": 3,
-          "carbsG": 7,
-          "fatG": 10,
-          "saturatedFatG": 1,
-          "fiberG": 2,
-          "sodiumMg": 20,
-          "potassiumMg": 560
-        },
-        "servings": 2,
-        "servingDescription": "About 1 cup zucchini",
-        "method": "estimated",
-        "confidence": "high",
-        "sodiumConfidence": "high",
-        "sodiumDrivers": [
-          "zucchini"
-        ],
-        "assumptions": [
-          "No added salt"
-        ],
-        "estimatedAt": "2026-12-19"
+        "estimatedAt": "2026-12-20"
       }
     },
     {

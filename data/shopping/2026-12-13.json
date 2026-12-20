@@ -1,6 +1,6 @@
 {
   "weekOf": "2026-12-13",
-  "generatedAt": "2026-12-15T14:32:15.999Z",
+  "generatedAt": "2026-12-20T00:06:10.437Z",
   "targetServings": null,
   "sections": [
     {
@@ -39,7 +39,7 @@
           "unitLabel": "bunch",
           "category": "produce",
           "fromMeals": [
-            "Toasted Orzo Pasta (no Parmesan)",
+            "Greek Lemon Rice (half batch, no orzo)",
             "Simple Mediterranean Cucumber Salad",
             "Tzatziki Sauce"
           ],
@@ -69,12 +69,13 @@
             "Roasted Pork Tenderloin with Herb and Pistachio Salsa",
             "Kisir (Turkish Bulgur Salad)",
             "Garlic and Herb Boiled Potatoes",
+            "Shrimp Pasta with Zucchini (half batch)",
             "Spinach-Ricotta Stuffed Shells (for Elizabeth)",
             "Sauteed Green Beans",
-            "Toasted Orzo Pasta (no Parmesan)",
             "Sautéed Zucchini with Garlic and Herbs (ATK p.230 method, half-moons)",
             "Oven Baked Salmon in Foil",
-            "One Pan Greek Chicken and Orzo"
+            "One Pan Greek Chicken and Orzo",
+            "Greek Lemon Rice (half batch, no orzo)"
           ],
           "hasUnquantified": false,
           "unit": "bunch"
@@ -117,7 +118,7 @@
         },
         {
           "item": "garlic",
-          "qty": 39.5,
+          "qty": 40.5,
           "dim": "clove",
           "unitLabel": "clove",
           "category": "produce",
@@ -127,10 +128,11 @@
             "Oven Baked Salmon in Foil",
             "Garlic and Herb Boiled Potatoes",
             "One Pan Greek Chicken and Orzo",
+            "Shrimp Pasta with Zucchini (half batch)",
             "Spinach-Ricotta Stuffed Shells (for Elizabeth)",
             "Mediterranean Baked Fish with Tomatoes and Capers (cod)",
             "Sauteed Green Beans",
-            "Toasted Orzo Pasta (no Parmesan)",
+            "Greek Lemon Rice (half batch, no orzo)",
             "Sautéed Zucchini with Garlic and Herbs (ATK p.230 method, half-moons)",
             "Greek Turkey Burgers (no feta)",
             "Tzatziki Sauce"
@@ -177,7 +179,7 @@
         },
         {
           "item": "lemon",
-          "qty": 6.25,
+          "qty": 7.25,
           "dim": "",
           "unitLabel": "",
           "category": "produce",
@@ -186,10 +188,11 @@
             "Kisir (Turkish Bulgur Salad)",
             "Oven Baked Salmon in Foil",
             "One Pan Greek Chicken and Orzo",
+            "Shrimp Pasta with Zucchini (half batch)",
             "Spinach-Ricotta Stuffed Shells (for Elizabeth)",
             "Mediterranean Baked Fish with Tomatoes and Capers (cod)",
             "Sauteed Green Beans",
-            "Toasted Orzo Pasta (no Parmesan)",
+            "Greek Lemon Rice (half batch, no orzo)",
             "Simple Mediterranean Cucumber Salad"
           ],
           "hasUnquantified": false,
@@ -209,11 +212,12 @@
         },
         {
           "item": "red onion",
-          "qty": 0.75,
+          "qty": 1,
           "dim": "",
           "unitLabel": "",
           "category": "produce",
           "fromMeals": [
+            "Shrimp Pasta with Zucchini (half batch)",
             "Mediterranean Baked Fish with Tomatoes and Capers (cod)",
             "Greek Turkey Burgers (no feta)"
           ],
@@ -261,14 +265,27 @@
           "unit": ""
         },
         {
+          "item": "vine-ripe tomatoes",
+          "qty": 2,
+          "dim": "",
+          "unitLabel": "",
+          "category": "produce",
+          "fromMeals": [
+            "Shrimp Pasta with Zucchini (half batch)"
+          ],
+          "hasUnquantified": false,
+          "unit": ""
+        },
+        {
           "item": "yellow onion",
-          "qty": 1.5,
+          "qty": 2,
           "dim": "",
           "unitLabel": "",
           "category": "produce",
           "fromMeals": [
             "One Pan Greek Chicken and Orzo",
-            "Sauteed Green Beans"
+            "Sauteed Green Beans",
+            "Greek Lemon Rice (half batch, no orzo)"
           ],
           "hasUnquantified": false,
           "unit": ""
@@ -287,12 +304,13 @@
         },
         {
           "item": "zucchini",
-          "qty": 4,
+          "qty": 6,
           "dim": "",
           "unitLabel": "",
           "category": "produce",
           "fromMeals": [
             "Sautéed Zucchini with Garlic and Herbs (ATK ribbon recipe, cut in half-moons)",
+            "Shrimp Pasta with Zucchini (half batch)",
             "Sautéed Zucchini with Garlic and Herbs (ATK p.230 method, half-moons)"
           ],
           "hasUnquantified": false,
@@ -347,6 +365,18 @@
           "category": "meat-seafood",
           "fromMeals": [
             "Greek Turkey Burgers (no feta)"
+          ],
+          "hasUnquantified": false,
+          "unit": "lb"
+        },
+        {
+          "item": "large shrimp",
+          "qty": 0.75,
+          "dim": "lb",
+          "unitLabel": "lb",
+          "category": "meat-seafood",
+          "fromMeals": [
+            "Shrimp Pasta with Zucchini (half batch)"
           ],
           "hasUnquantified": false,
           "unit": "lb"
@@ -463,6 +493,18 @@
       "category": "pantry",
       "items": [
         {
+          "item": "basmati rice",
+          "qty": 1,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "pantry",
+          "fromMeals": [
+            "Greek Lemon Rice (half batch, no orzo)"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        },
+        {
           "item": "cider vinegar",
           "qty": 0.25,
           "dim": "vol",
@@ -535,26 +577,13 @@
           "unit": ""
         },
         {
-          "item": "oil-packed sun-dried tomatoes",
-          "qty": 2.5,
-          "dim": "vol",
-          "unitLabel": "tbsp",
-          "category": "pantry",
-          "fromMeals": [
-            "Toasted Orzo Pasta (no Parmesan)"
-          ],
-          "hasUnquantified": false,
-          "unit": "tbsp"
-        },
-        {
           "item": "orzo",
-          "qty": 2.75,
+          "qty": 1,
           "dim": "vol",
           "unitLabel": "cup",
           "category": "pantry",
           "fromMeals": [
-            "One Pan Greek Chicken and Orzo",
-            "Toasted Orzo Pasta (no Parmesan)"
+            "One Pan Greek Chicken and Orzo"
           ],
           "hasUnquantified": false,
           "unit": "cup"
@@ -582,6 +611,18 @@
           ],
           "hasUnquantified": false,
           "unit": "tbsp"
+        },
+        {
+          "item": "spaghetti",
+          "qty": 6,
+          "dim": "oz",
+          "unitLabel": "oz",
+          "category": "pantry",
+          "fromMeals": [
+            "Shrimp Pasta with Zucchini (half batch)"
+          ],
+          "hasUnquantified": false,
+          "unit": "oz"
         },
         {
           "item": "white vinegar",
@@ -627,19 +668,20 @@
         },
         {
           "item": "low-sodium chicken broth",
-          "qty": 2,
+          "qty": 2.25,
           "dim": "vol",
           "unitLabel": "cup",
           "category": "canned",
           "fromMeals": [
-            "One Pan Greek Chicken and Orzo"
+            "One Pan Greek Chicken and Orzo",
+            "Greek Lemon Rice (half batch, no orzo)"
           ],
           "hasUnquantified": false,
           "unit": "cup"
         },
         {
           "item": "Mutti low-sodium baby Roma tomatoes",
-          "qty": 2,
+          "qty": 1,
           "dim": "vol",
           "unitLabel": "cup",
           "category": "canned",
@@ -691,6 +733,18 @@
           "unit": "tsp"
         },
         {
+          "item": "Aleppo pepper",
+          "qty": null,
+          "dim": "",
+          "unitLabel": "",
+          "category": "spices",
+          "fromMeals": [
+            "Shrimp Pasta with Zucchini (half batch)"
+          ],
+          "hasUnquantified": true,
+          "unit": ""
+        },
+        {
           "item": "dried Greek oregano",
           "qty": 1.33,
           "dim": "vol",
@@ -705,12 +759,13 @@
         },
         {
           "item": "dried oregano",
-          "qty": 1.5,
+          "qty": 1.67,
           "dim": "vol",
           "unitLabel": "tbsp",
           "category": "spices",
           "fromMeals": [
             "One Pan Greek Chicken and Orzo",
+            "Shrimp Pasta with Zucchini (half batch)",
             "Spinach-Ricotta Stuffed Shells (for Elizabeth)",
             "Simple Mediterranean Cucumber Salad"
           ],
@@ -825,6 +880,18 @@
           "unit": ""
         },
         {
+          "item": "dry white wine",
+          "qty": 0.5,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "other",
+          "fromMeals": [
+            "Shrimp Pasta with Zucchini (half batch)"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        },
+        {
           "item": "single-serve freezer containers",
           "qty": 8,
           "dim": "",
@@ -859,5 +926,5 @@
       "cookbook": true
     }
   ],
-  "totalItems": 62
+  "totalItems": 67
 }
