@@ -1,6 +1,6 @@
 {
   "weekOf": "2026-12-20",
-  "generatedAt": "2026-12-19T21:44:41.629Z",
+  "generatedAt": "2026-12-23T21:31:43.900Z",
   "targetServings": null,
   "sections": [
     {
@@ -83,7 +83,7 @@
         },
         {
           "item": "garlic",
-          "qty": 7,
+          "qty": 8,
           "dim": "clove",
           "unitLabel": "clove",
           "category": "produce",
@@ -227,15 +227,15 @@
       "items": [
         {
           "item": "bone-in prime rib roast",
-          "qty": 1,
-          "dim": "3-rib",
-          "unitLabel": "3-rib",
+          "qty": 8.9,
+          "dim": "lb",
+          "unitLabel": "lb",
           "category": "meat-seafood",
           "fromMeals": [
             "Classic Prime Rib for a Small Crowd"
           ],
           "hasUnquantified": false,
-          "unit": "3-rib"
+          "unit": "lb"
         },
         {
           "item": "boneless skinless chicken thighs",

@@ -654,28 +654,28 @@
       "ingredients": [
         {
           "item": "bone-in prime rib roast",
-          "qty": 1,
-          "unit": "3-rib",
+          "qty": 8.9,
+          "unit": "lb",
           "category": "meat-seafood",
-          "note": "about 5-6 lb, trimmed of excess but not all fat; order it early"
+          "note": "about 4 ribs (bought)"
         },
         {
           "item": "kosher salt",
-          "qty": null,
-          "unit": "",
+          "qty": 3,
+          "unit": "tbsp",
           "category": "spices",
-          "note": "as written"
+          "note": "Diamond Crystal (or 1 1/2 tbsp Morton), about 1 tsp DC per lb; dry-brine the night before"
         },
         {
           "item": "black pepper",
-          "qty": null,
-          "unit": "",
+          "qty": 2,
+          "unit": "tbsp",
           "category": "spices",
-          "note": ""
+          "note": "coarsely ground"
         },
         {
           "item": "garlic",
-          "qty": 2,
+          "qty": 3,
           "unit": "clove",
           "category": "produce",
           "note": "optional"
@@ -688,7 +688,7 @@
           "note": "for the pan juices"
         }
       ],
-      "notes": "Your 5-star redo from New Year's. A 3-rib roast covers 3-5 people with leftovers. Holiday: cooked as written, no salt cuts. Save the drippings for the Yorkshire puddings.",
+      "notes": "Your 5-star redo from New Year's. 8.9-lb bone-in roast (about 4 ribs): serves 8-9, or 3-5 with plenty of leftovers. Wed night: 3 tbsp Diamond Crystal kosher salt (or 1 1/2 tbsp Morton) and 2 tbsp coarse pepper all over, uncovered on a rack in the fridge overnight (Serious Eats' dry-brine and air-dry tip). Thu: out of the fridge 12:30; garlic slivers in; 15 min at 450F, then 350F about 1 3/4-2 hr to 120-125F in the thickest part; rest under foil. Holiday: cooked as written, no salt cuts. Save the drippings for the Yorkshire puddings.",
       "nutrition": {
         "perServing": {
           "calories": 850,
@@ -713,7 +713,8 @@
         "assumptions": [
           "Holiday, salted as written: about 1 tbsp Diamond Crystal over the roast",
           "Some of the exterior fat left on the plate",
-          "Published 1,255 kcal assumes the whole portion with all its fat"
+          "Published 1,255 kcal assumes the whole portion with all its fat",
+          "Roast is 8.9 lb bone-in; dry-brined with 3 tbsp Diamond Crystal (about 25 g salt), most of it staying on the meat; per-serving numbers unchanged"
         ],
         "estimatedAt": "2026-12-19"
       }
