@@ -1,6 +1,6 @@
 {
   "weekOf": "2026-12-20",
-  "generatedAt": "2026-12-24T03:16:23.349Z",
+  "generatedAt": "2026-12-24T03:19:17.114Z",
   "targetServings": null,
   "sections": [
     {
@@ -37,7 +37,7 @@
           "unitLabel": "bunch",
           "category": "produce",
           "fromMeals": [
-            "Horseradish Sauce"
+            "Horseradish Sauce (doubled)"
           ],
           "hasUnquantified": false,
           "unit": "bunch"
@@ -292,12 +292,12 @@
         },
         {
           "item": "sour cream",
-          "qty": 0.5,
+          "qty": 1,
           "dim": "vol",
           "unitLabel": "cup",
           "category": "dairy",
           "fromMeals": [
-            "Horseradish Sauce"
+            "Horseradish Sauce (doubled)"
           ],
           "hasUnquantified": false,
           "unit": "cup"
@@ -322,12 +322,12 @@
       "items": [
         {
           "item": "apple cider vinegar",
-          "qty": 0.33,
+          "qty": 0.67,
           "dim": "vol",
           "unitLabel": "tsp",
           "category": "pantry",
           "fromMeals": [
-            "Horseradish Sauce"
+            "Horseradish Sauce (doubled)"
           ],
           "hasUnquantified": false,
           "unit": "tbsp"
@@ -346,15 +346,15 @@
         },
         {
           "item": "mayonnaise",
-          "qty": 2,
+          "qty": 0.25,
           "dim": "vol",
           "unitLabel": "tbsp",
           "category": "pantry",
           "fromMeals": [
-            "Horseradish Sauce"
+            "Horseradish Sauce (doubled)"
           ],
           "hasUnquantified": false,
-          "unit": "tbsp"
+          "unit": "cup"
         },
         {
           "item": "slivered almonds",
@@ -544,15 +544,15 @@
         },
         {
           "item": "prepared horseradish",
-          "qty": 2,
+          "qty": 0.25,
           "dim": "vol",
           "unitLabel": "tbsp",
           "category": "other",
           "fromMeals": [
-            "Horseradish Sauce"
+            "Horseradish Sauce (doubled)"
           ],
           "hasUnquantified": false,
-          "unit": "tbsp"
+          "unit": "cup"
         },
         {
           "item": "red wine or stock",

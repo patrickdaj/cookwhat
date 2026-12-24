@@ -1006,14 +1006,14 @@
       "day": "Thu",
       "slot": "dinner",
       "role": "side",
-      "title": "Horseradish Sauce",
+      "title": "Horseradish Sauce (doubled)",
       "source": "Natasha's Kitchen (from your Paprika)",
       "sourceUrl": "https://natashaskitchen.com/horseradish-sauce-recipe/",
       "cuisine": "american",
       "protein": "vegetarian",
       "activeTimeMin": 5,
       "totalTimeMin": 5,
-      "servings": 12,
+      "servings": 24,
       "tags": [
         "holiday",
         "christmas-eve",
@@ -1023,50 +1023,50 @@
       "ingredients": [
         {
           "item": "sour cream",
-          "qty": 0.5,
+          "qty": 1.0,
           "unit": "cup",
           "category": "dairy"
         },
         {
           "item": "prepared horseradish",
-          "qty": 2,
+          "qty": 4,
           "unit": "tbsp",
           "category": "other",
           "note": "drained; add more if you like it hot"
         },
         {
           "item": "mayonnaise",
-          "qty": 2,
+          "qty": 4,
           "unit": "tbsp",
           "category": "pantry"
         },
         {
           "item": "apple cider vinegar",
-          "qty": 1,
+          "qty": 2,
           "unit": "tsp",
           "category": "pantry"
         },
         {
           "item": "salt",
-          "qty": 0.25,
+          "qty": 0.5,
           "unit": "tsp",
           "category": "spices"
         },
         {
           "item": "black pepper",
-          "qty": 0.125,
+          "qty": 0.25,
           "unit": "tsp",
           "category": "spices"
         },
         {
           "item": "fresh chives",
-          "qty": 1,
+          "qty": 2,
           "unit": "tbsp",
           "category": "produce",
           "note": "finely chopped (green onion tops work)"
         }
       ],
-      "notes": "Stir everything together in the morning so it mellows in the fridge; keeps about 2 weeks, so it covers prime rib leftovers. Holiday: as written. Taste and add horseradish a teaspoon at a time if you want more bite.",
+      "notes": "Doubled for the 8.9-lb roast: about 1 1/2 cups, enough for the Eve and leftover prime rib. Stir everything together in the morning so it mellows in the fridge; keeps about 2 weeks, so it covers prime rib leftovers. Holiday: as written. Taste and add horseradish a teaspoon at a time if you want more bite.",
       "nutrition": {
         "perServing": {
           "calories": 35,
@@ -1078,7 +1078,7 @@
           "sodiumMg": 70,
           "potassiumMg": 20
         },
-        "servings": 12,
+        "servings": 24,
         "servingDescription": "About 1 tablespoon",
         "method": "estimated",
         "confidence": "medium",
@@ -1090,8 +1090,8 @@
         ],
         "assumptions": [
           "Full-fat sour cream and regular mayo",
-          "1/4 tsp table salt as written (holiday)",
-          "12 servings of about 1 tbsp"
+          "1/2 tsp table salt (doubled recipe, as written)",
+          "24 servings of about 1 tbsp"
         ],
         "estimatedAt": "2026-12-23"
       }
