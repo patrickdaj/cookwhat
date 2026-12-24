@@ -724,9 +724,9 @@
       "day": "Thu",
       "slot": "dinner",
       "role": "side",
-      "title": "Easy and Classic Yorkshire Pudding",
-      "source": "The Kitchn",
-      "sourceUrl": "https://www.thekitchn.com/yorkshire-pudding-recipe-22997692",
+      "title": "The Best Yorkshire Puddings",
+      "source": "Serious Eats",
+      "sourceUrl": "https://www.seriouseats.com/the-best-yorkshire-pudding-popover-recipe",
       "cuisine": "british",
       "protein": "vegetarian",
       "tags": [
@@ -739,69 +739,77 @@
       "servings": 6,
       "ingredients": [
         {
+          "item": "eggs",
+          "qty": 4,
+          "unit": "large",
+          "category": "dairy",
+          "note": "200 g"
+        },
+        {
           "item": "all-purpose flour",
-          "qty": 1,
-          "unit": "cup",
+          "qty": 150,
+          "unit": "g",
           "category": "pantry",
-          "note": ""
+          "note": "about 1 cup plus 2 tsp"
         },
         {
           "item": "whole milk",
-          "qty": 1,
-          "unit": "cup",
+          "qty": 175,
+          "unit": "g",
           "category": "dairy",
-          "note": ""
-        },
-        {
-          "item": "eggs",
-          "qty": 3,
-          "unit": "",
-          "category": "dairy",
-          "note": ""
+          "note": "3/4 cup"
         },
         {
           "item": "kosher salt",
-          "qty": 1,
-          "unit": "tsp",
+          "qty": 2,
+          "unit": "g",
           "category": "spices",
-          "note": "cut from 1 1/2 tsp because the drippings are salty"
+          "note": "about 1/2 tsp"
+        },
+        {
+          "item": "water",
+          "qty": 25,
+          "unit": "g",
+          "category": "other",
+          "note": "1 tbsp plus 2 tsp"
         },
         {
           "item": "beef drippings",
-          "qty": 3,
-          "unit": "tbsp",
+          "qty": 100,
+          "unit": "ml",
           "category": "other",
-          "note": "from the roast; or oil"
+          "note": "about 1/2 cup; top up with vegetable oil if the roast gives less"
         }
       ],
-      "notes": "Whisk at 2:00 and refrigerate; out at 4:30. Batter rests at least 20 min while the oven heats to 450°F (run it once the roast is out and resting). Drippings into a 12-cup muffin tin (or a 10-inch skillet), heat the pan 5 min, pour in the batter, bake 20-25 min until puffed and deep golden. Don't open the door. Hot fat and a hot pan are what make them rise.",
+      "notes": "Serious Eats (Kenji), his pick for the Eve. Batter is best rested overnight, so whisk it Thursday morning and refrigerate; out at 4:30. Fat: 100 ml (about 1/2 cup) beef drippings, about 1 1/2 tsp per cup of a 12-cup tin; save that much when pouring off the roast fat and top up with vegetable oil. Holiday: salted as written. Oven temperature and bake time: per the Serious Eats directions (still to confirm on the page).",
       "nutrition": {
         "perServing": {
           "calories": 200,
-          "proteinG": 7,
-          "carbsG": 17,
-          "fatG": 10,
+          "proteinG": 8,
+          "carbsG": 20,
+          "fatG": 9,
           "saturatedFatG": 4,
           "fiberG": 1,
-          "sodiumMg": 330,
+          "sodiumMg": 220,
           "potassiumMg": 120
         },
         "servings": 6,
-        "servingDescription": "2 muffin-tin puddings",
+        "servingDescription": "2 Yorkshire puddings (from a 12-cup tin)",
         "method": "estimated",
         "confidence": "medium",
         "sodiumConfidence": "medium",
         "sodiumDrivers": [
-          "kosher salt (1 1/2 tsp)",
+          "2 g kosher salt in the batter",
           "eggs",
-          "milk"
+          "beef drippings from the dry-brined roast"
         ],
         "assumptions": [
-          "Holiday, as written",
-          "12 puddings in a muffin tin, 2 each",
-          "Diamond Crystal salt assumed"
+          "12 puddings, 2 per serving",
+          "About 30 g of the 100 ml drippings absorbed; the rest stays in the tin",
+          "2 g kosher salt as written (holiday)",
+          "Drippings carry some of the roast's dry-brine salt (about 200 mg total)"
         ],
-        "estimatedAt": "2026-12-19"
+        "estimatedAt": "2026-12-24"
       }
     },
     {

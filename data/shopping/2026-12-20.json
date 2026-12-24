@@ -1,6 +1,6 @@
 {
   "weekOf": "2026-12-20",
-  "generatedAt": "2026-12-24T17:30:22.888Z",
+  "generatedAt": "2026-12-24T17:41:38.816Z",
   "targetServings": null,
   "sections": [
     {
@@ -280,15 +280,15 @@
       "items": [
         {
           "item": "eggs",
-          "qty": 3,
-          "dim": "",
-          "unitLabel": "",
+          "qty": 4,
+          "dim": "large",
+          "unitLabel": "large",
           "category": "dairy",
           "fromMeals": [
-            "Easy and Classic Yorkshire Pudding"
+            "The Best Yorkshire Puddings"
           ],
           "hasUnquantified": false,
-          "unit": ""
+          "unit": "large"
         },
         {
           "item": "sour cream",
@@ -304,12 +304,23 @@
         },
         {
           "item": "whole milk",
-          "qty": 2,
+          "qty": 175,
+          "dim": "g",
+          "unitLabel": "g",
+          "category": "dairy",
+          "fromMeals": [
+            "The Best Yorkshire Puddings"
+          ],
+          "hasUnquantified": false,
+          "unit": "g"
+        },
+        {
+          "item": "whole milk",
+          "qty": 1,
           "dim": "vol",
           "unitLabel": "cup",
           "category": "dairy",
           "fromMeals": [
-            "Easy and Classic Yorkshire Pudding",
             "Ultra-Fluffy Mashed Potatoes (doubled)"
           ],
           "hasUnquantified": false,
@@ -532,15 +543,15 @@
       "items": [
         {
           "item": "beef drippings",
-          "qty": 3,
-          "dim": "vol",
-          "unitLabel": "tbsp",
+          "qty": 100,
+          "dim": "ml",
+          "unitLabel": "ml",
           "category": "other",
           "fromMeals": [
-            "Easy and Classic Yorkshire Pudding"
+            "The Best Yorkshire Puddings"
           ],
           "hasUnquantified": false,
-          "unit": "tbsp"
+          "unit": "ml"
         },
         {
           "item": "prepared horseradish",
@@ -593,6 +604,7 @@
     "kosher salt",
     "black pepper",
     "all-purpose flour",
+    "water",
     "unsalted butter",
     "sugar",
     "salt"
@@ -635,5 +647,5 @@
       "cookbook": false
     }
   ],
-  "totalItems": 44
+  "totalItems": 45
 }
