@@ -1,0 +1,39 @@
+{
+  "mealId": "horseradish-sauce-thu",
+  "fetchedAt": "2026-12-24",
+  "source": "paprika",
+  "url": "https://natashaskitchen.com/horseradish-sauce-recipe/",
+  "name": "Horseradish Sauce (doubled)",
+  "description": "",
+  "recipeIngredient": [
+    "1 cup sour cream",
+    "1/4 cup prepared horseradish, drained",
+    "1/4 cup mayo",
+    "2 tsp apple cider vinegar",
+    "1/2 tsp salt",
+    "1/4 tsp black pepper",
+    "2 Tbsp chives, finely chopped"
+  ],
+  "recipeInstructions": [
+    "In a small mixing bowl, stir all of the ingredients together. Cover and refrigerate at least a couple of hours so the flavors blend; it keeps about 2 weeks."
+  ],
+  "prepTime": "2 min",
+  "cookTime": "2 min",
+  "totalTime": null,
+  "recipeYield": "About 1 1/2 cups (24 tbsp servings)",
+  "image": "https://natashaskitchen.com/wp-content/uploads/2019/02/Horseradish-Sauce-4.jpg",
+  "author": "natashaskitchen.com",
+  "categories": [],
+  "rating": null,
+  "notes": "If you enjoy a stronger horseradish sauce, add more prepared horseradish to taste.",
+  "nutrition": "35kcal calories 3g fat | Calories: 35",
+  "ai": {
+    "cliffNotes": "Sour cream, drained prepared horseradish, a little mayo and cider vinegar, salt, pepper and chives, stirred together. Doubled for an 8.9-lb prime rib and its leftovers.",
+    "keyTips": [
+      "Drain the horseradish so the sauce stays thick.",
+      "Make it in the morning: a few hours in the fridge mellows the raw bite and lets the chives bloom.",
+      "Taste and add horseradish a teaspoon at a time for more heat (the recipe's own note).",
+      "Green onion tops stand in for chives."
+    ]
+  }
+}
