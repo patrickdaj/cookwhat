@@ -1,6 +1,6 @@
 {
   "weekOf": "2026-12-20",
-  "generatedAt": "2026-12-23T21:31:43.900Z",
+  "generatedAt": "2026-12-24T03:16:23.349Z",
   "targetServings": null,
   "sections": [
     {
@@ -29,6 +29,18 @@
           ],
           "hasUnquantified": false,
           "unit": ""
+        },
+        {
+          "item": "fresh chives",
+          "qty": 1,
+          "dim": "bunch",
+          "unitLabel": "bunch",
+          "category": "produce",
+          "fromMeals": [
+            "Horseradish Sauce"
+          ],
+          "hasUnquantified": false,
+          "unit": "bunch"
         },
         {
           "item": "fresh cilantro",
@@ -279,6 +291,18 @@
           "unit": ""
         },
         {
+          "item": "sour cream",
+          "qty": 0.5,
+          "dim": "vol",
+          "unitLabel": "cup",
+          "category": "dairy",
+          "fromMeals": [
+            "Horseradish Sauce"
+          ],
+          "hasUnquantified": false,
+          "unit": "cup"
+        },
+        {
           "item": "whole milk",
           "qty": 2,
           "dim": "vol",
@@ -297,6 +321,18 @@
       "category": "pantry",
       "items": [
         {
+          "item": "apple cider vinegar",
+          "qty": 0.33,
+          "dim": "vol",
+          "unitLabel": "tsp",
+          "category": "pantry",
+          "fromMeals": [
+            "Horseradish Sauce"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
           "item": "low-sodium chicken stock",
           "qty": 3,
           "dim": "vol",
@@ -307,6 +343,18 @@
           ],
           "hasUnquantified": false,
           "unit": "cup"
+        },
+        {
+          "item": "mayonnaise",
+          "qty": 2,
+          "dim": "vol",
+          "unitLabel": "tbsp",
+          "category": "pantry",
+          "fromMeals": [
+            "Horseradish Sauce"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
         },
         {
           "item": "slivered almonds",
@@ -495,6 +543,18 @@
           "unit": "tbsp"
         },
         {
+          "item": "prepared horseradish",
+          "qty": 2,
+          "dim": "vol",
+          "unitLabel": "tbsp",
+          "category": "other",
+          "fromMeals": [
+            "Horseradish Sauce"
+          ],
+          "hasUnquantified": false,
+          "unit": "tbsp"
+        },
+        {
           "item": "red wine or stock",
           "qty": 1,
           "dim": "vol",
@@ -534,7 +594,8 @@
     "black pepper",
     "all-purpose flour",
     "unsalted butter",
-    "sugar"
+    "sugar",
+    "salt"
   ],
   "pendingScans": [
     {
@@ -574,5 +635,5 @@
       "cookbook": false
     }
   ],
-  "totalItems": 39
+  "totalItems": 44
 }

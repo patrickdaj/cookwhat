@@ -1002,6 +1002,101 @@
       }
     },
     {
+      "id": "horseradish-sauce-thu",
+      "day": "Thu",
+      "slot": "dinner",
+      "role": "side",
+      "title": "Horseradish Sauce",
+      "source": "Natasha's Kitchen (from your Paprika)",
+      "sourceUrl": "https://natashaskitchen.com/horseradish-sauce-recipe/",
+      "cuisine": "american",
+      "protein": "vegetarian",
+      "activeTimeMin": 5,
+      "totalTimeMin": 5,
+      "servings": 12,
+      "tags": [
+        "holiday",
+        "christmas-eve",
+        "make-ahead",
+        "covers-fri"
+      ],
+      "ingredients": [
+        {
+          "item": "sour cream",
+          "qty": 0.5,
+          "unit": "cup",
+          "category": "dairy"
+        },
+        {
+          "item": "prepared horseradish",
+          "qty": 2,
+          "unit": "tbsp",
+          "category": "other",
+          "note": "drained; add more if you like it hot"
+        },
+        {
+          "item": "mayonnaise",
+          "qty": 2,
+          "unit": "tbsp",
+          "category": "pantry"
+        },
+        {
+          "item": "apple cider vinegar",
+          "qty": 1,
+          "unit": "tsp",
+          "category": "pantry"
+        },
+        {
+          "item": "salt",
+          "qty": 0.25,
+          "unit": "tsp",
+          "category": "spices"
+        },
+        {
+          "item": "black pepper",
+          "qty": 0.125,
+          "unit": "tsp",
+          "category": "spices"
+        },
+        {
+          "item": "fresh chives",
+          "qty": 1,
+          "unit": "tbsp",
+          "category": "produce",
+          "note": "finely chopped (green onion tops work)"
+        }
+      ],
+      "notes": "Stir everything together in the morning so it mellows in the fridge; keeps about 2 weeks, so it covers prime rib leftovers. Holiday: as written. Taste and add horseradish a teaspoon at a time if you want more bite.",
+      "nutrition": {
+        "perServing": {
+          "calories": 35,
+          "proteinG": 0,
+          "carbsG": 1,
+          "fatG": 4,
+          "saturatedFatG": 1,
+          "fiberG": 0,
+          "sodiumMg": 70,
+          "potassiumMg": 20
+        },
+        "servings": 12,
+        "servingDescription": "About 1 tablespoon",
+        "method": "estimated",
+        "confidence": "medium",
+        "sodiumConfidence": "medium",
+        "sodiumDrivers": [
+          "1/4 tsp salt",
+          "mayonnaise",
+          "prepared horseradish"
+        ],
+        "assumptions": [
+          "Full-fat sour cream and regular mayo",
+          "1/4 tsp table salt as written (holiday)",
+          "12 servings of about 1 tbsp"
+        ],
+        "estimatedAt": "2026-12-23"
+      }
+    },
+    {
       "id": "slow-roasted-salmon-fri",
       "day": "Fri",
       "slot": "dinner",
